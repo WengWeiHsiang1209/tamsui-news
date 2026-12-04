@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-04T10:58+08:00",
+ "updated": "2026-12-04T21:46+08:00",
  "alerts": [],
  "news": [
+  {
+   "title": "清導溝助排水護生態 新北志推中心攜手捷普企業共創濕地永續",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BSFVYRkpmQ054X3dBeElQRVJkdWhzM2VOdURxY2lfVW9YSy1SS29QVXBMZ2dEelFXTER6MS0tOWZkcWYxVmhJX1ZLdGx5QkxxRkE?oc=5",
+   "source": "中華新聞雲／中華日報",
+   "time": "2026-12-04T12:18+08:00",
+   "places": [
+    "新北"
+   ]
+  },
   {
    "title": "薔琵颱風逼近！北市23日停班停課 台北股匯休市一天",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JNWJaa3VURDBkU0ZxajgxR0ZSSXZVcmF6eFV3Q3RadU1yc0I0VFdjSWZEZ19DVU9UMG9PdnNLZE1vTXROTXo5NzEwUjVKVTVaVGhiR2RSTGQ0UDZIRlowaXFMQ3I?oc=5",
@@ -13,12 +22,49 @@
    ]
   },
   {
+   "title": "石門水庫「爆滿」蓄水率100%！沙德爾逼近 北水分署急做這件事",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01QnBmZllTMEpUb0stMXdRREdpMlZiZnhWemVpdXVkMFJUUk94NU1teTZkaUVTWU9maUZPQzRxZXRwZjk1MDhhQTFhMERhLTVQdHBjRkpCRE5rTnh0aEU4d1pTeDc?oc=5",
+   "source": "LINE TODAY",
+   "time": "2026-12-04T05:42+08:00",
+   "places": [
+    "石門水庫"
+   ]
+  },
+  {
    "title": "紅霞颱風外圍雲系襲台！大台北反飆36度高溫 鄭明典揭原因",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hemI5VmRDcXVLTkQ4NkNwX2Q0bFFLcWpLbFI3WnFmdWRUQk9NMzRreGFsOF9Fa29FVEF5YzNNNWlfbE9RTEx4dlpsMEFFSGhpX2RGWVRHSElwU3NnTzhheHRucHA?oc=5",
    "source": "LINE TODAY",
    "time": "2026-12-04T04:14+08:00",
    "places": [
     "台北"
+   ]
+  },
+  {
+   "title": "颱風巴威來襲 賴清德、卓榮泰連線「預估風雨最大」縣市 不包括台北",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQMUN0YlVWbUJ2NTRRUmV5akR6dnBaTVpvMkRnRVcwSk5vaFV1VURvTUt3ekJXYWNUVzRRTWl6MnhNSHRqQkVYbVJWMWpxT2FOUExPY1RnblZTVy1adkJRVGw4RmM?oc=5",
+   "source": "LINE TODAY",
+   "time": "2026-12-03T19:32+08:00",
+   "places": [
+    "台北"
+   ]
+  },
+  {
+   "title": "桃園盤點多元水源支應產業擴張 預估130年放流水量可達0.9座石門水庫",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WZXBqNlN4QXZpMFdxc29jWlBWQW1SMzdZMWE3cUhJUGZNUVZhdXBMLUtadTNhd3FzcWxZcUFFUTRrRkhFVE45SEZEVEJGLV85dm5mc3ZnNGhxbE5Nd25uNVJ0b3o?oc=5",
+   "source": "LINE TODAY",
+   "time": "2026-12-03T19:04+08:00",
+   "places": [
+    "桃園",
+    "石門水庫"
+   ]
+  },
+  {
+   "title": "颱風天　這兒讓你免費停車！北市停班停課　83校開放停車",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PVGd2Vi1tTkxHeGJLN2dZVWRfSmV5N0VtSjZ3YUJYb1RIR09ibkxtT0IzcHZsdWxZakVjOGtzTTVvOF81eUhN0gFLQVVfeXFMT2dMRDlRZ0dfNVhqNWVlczVBc0NBdE0yR3JUZ1A3MW5Ib3l5VFZUS3NKNExjRy1iNG9RNFR0bHpid3JDYngwRjZGRnlR?oc=5",
+   "source": "三立新聞",
+   "time": "2026-12-03T07:12+08:00",
+   "places": [
+    "北市"
    ]
   },
   {
@@ -37,61 +83,6 @@
    "time": "2026-12-02T22:24+08:00",
    "places": [
     "中和"
-   ]
-  },
-  {
-   "title": "雨灌飽啦！翡翠水庫下午5時洩洪　下游民眾注意安全",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43d2Q0LVFsQzFjNmNHc2hXb0RTLUhjQ0NGM0NrWFVYOXJqb3JNRXhLeHF0aGhjT0JqWjlrcUVSUWRFNEF2QlFJ0gFLQVVfeXFMUDY0cXVjY1BJQkdzWjNVOHFILXBQeThhMG0wSF9jU1lVZDRZUFA4aTlGRGNKTk80UkpKNnluLUNDNHA1SnZzZ1dTYjJ3?oc=5",
-   "source": "三立新聞",
-   "time": "2026-12-02T21:25+08:00",
-   "places": [
-    "翡翠水庫"
-   ]
-  },
-  {
-   "title": "瑪莉亞颱風來襲　雙北市紅黃線開放停車",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9yMW00WHJTWFZDZ3NYaEZRY1cxMWFieTJjMEhwUS1HeGtpU21CRmc2cHVkai1GWHlxRmNidGdnNGoyUFJZZUFF0gFLQVVfeXFMTW9WZ09FekIwUzBwSFB6V0ZJLWpWcy10YUpVbC1xQzZJd3B2Vi1VTEFPd0hjRDdWM1FWTzRNdFhBZF9teG9BeWxsdHdR?oc=5",
-   "source": "三立新聞",
-   "time": "2026-12-02T18:46+08:00",
-   "places": [
-    "北市"
-   ]
-  },
-  {
-   "title": "桃園南崁溪口堆石！竹圍漁港堤防受損 老街溪恐淤積釀淹水",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EUnlHTks3YXFzMzU5dmJUMU4yQTIzbWdFTGlHR1B0Z0RDN3Q4VlN2dnJBczB2U1lHRXBvbzAwRU1PcXY3dVNKNjlyRkZaaDdGMHpZbEhYVEMyR0E1aUZFdWZXaTZGSWdOdVdhTFZn?oc=5",
-   "source": "中時新聞網",
-   "time": "2026-12-02T18:15+08:00",
-   "places": [
-    "桃園"
-   ]
-  },
-  {
-   "title": "獨家／新莊天空垃圾山！「外部」逾24噸雜物　40人連清4天在颱風前清光",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GYkF5X1NvVTVVc0lXTVFsQ1hzcVVkNGZ3d0VLWVF3bWtvME8wS2hrN01iRXhSWGRiZDhCMmtfMVQzZ1U3NzA0QdIBTEFVX3lxTE5rSHFTak16ZTJVaVQ2SEdlZ1FZeUpxRGJPekc1QzVvX2tiQV9CdVJVNW9jQmFSZFhvMTF0S05ZVUpCazBELXpwaE1wTS0?oc=5",
-   "source": "三立新聞",
-   "time": "2026-12-02T18:02+08:00",
-   "places": [
-    "新莊"
-   ]
-  },
-  {
-   "title": "桃園智慧防汛設172處巡檢點 結合AI監測提升環保稽查效率",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xb2V3bXBtTFRBTUlONzNZQnZoSFBqLTdrWkFYcHZHSWltZFl6STNXS0txTVZtVFRsY25QaFI1dVZPVzF5Xy00OTB5cUUwSFJwNFV4c3pWMVJyc21RU1BRT0N4V1c?oc=5",
-   "source": "台視新聞網",
-   "time": "2026-12-02T17:10+08:00",
-   "places": [
-    "桃園"
-   ]
-  },
-  {
-   "title": "桃園盤點多元水源支應產業擴張 預估130年放流水量可達0.9座石門水庫",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBaOHctVVJlWWs1MThicm5KWndhVUpRajJkWDJIYjhPUVh4M2RMdWVmU0Y2dm9EM0xWT3JDaHA4TU94eXJncVlSb1JGam4?oc=5",
-   "source": "桃園電子報",
-   "time": "2026-12-02T14:25+08:00",
-   "places": [
-    "桃園",
-    "石門水庫"
    ]
   }
  ],
