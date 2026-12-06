@@ -1,7 +1,16 @@
 {
- "updated": "2026-12-06T21:37+08:00",
+ "updated": "2026-12-07T05:55+08:00",
  "alerts": [],
  "news": [
+  {
+   "title": "台北暴雨淹水炸出「蟑螂海」！ 蔣萬安臉書遭上班族怒灌爆",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFLVNNSmdoVjIxSU04ZGVMWjEwMmlZaTVkMExPek1zTWNLX2NQcTNTZWlfbDNmSU9KbEVFRUlHcHFSLVFrdHJRcHFGR0FnMm04R0FNaWpvbzlHeTV5R2tMYWNrR2w?oc=5",
+   "source": "LINE TODAY",
+   "time": "2026-12-06T17:59+08:00",
+   "places": [
+    "台北"
+   ]
+  },
   {
    "title": "基隆文化路 排水改善工程啟動",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DU2hMcmRCVVRjalRvQUI3SlJnRk1DTHBtMzJkOHpyZjF3RXRXTDh1ekJLQ1pRUXdjYzJtLVVBeVFoQXh1ZUdnSWMzelVnWGpHVUZfUEZZS2NWY0XSAWBBVV95cUxOY3hZOTJEb2RjMjlXc1BfcjgzNmhJQkxRR0VONi1NYnlJTXg1ZGlQdG14S2RzeXFYTk50cWhpbHpzb2ZiZ1JqRGNWY1ZsQjVwZG1LNzVPTTRNMHNzYk1wNC0?oc=5",
@@ -27,6 +36,15 @@
    "time": "2026-12-06T00:45+08:00",
    "places": [
     "基隆"
+   ]
+  },
+  {
+   "title": "「薔琵」颱風續發威！ 北投溫泉季舞台遭吹垮【最新快訊】",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UVjJlU1BvLXNiX2Fmemw1ZTBmdVU4TFdKcTNBTnJrU1JrU1B4NlFEQ0xMY1RsZzBOUm5objVfQmhUWHA1ZF92UTh2TmVaMlRSY1dUa1V5TVNzdDZiVzYzdC1Fd3FHa3ZKZWVxeE9MZERkQ3FabU5ieWRMeV8?oc=5",
+   "source": "台視全球資訊網",
+   "time": "2026-12-05T22:51+08:00",
+   "places": [
+    "北投"
    ]
   },
   {
@@ -92,18 +110,7 @@
     "北市",
     "內湖"
    ]
-  },
-  {
-   "title": "挖導溝排水護生態新北攜捷普守護塭仔底濕地- 政府消息新聞",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX1VudGNpZldDN0hndzFVOEtMTjNxeFVvTFEzRmttVzl3OWdzWjhycFMzTW1mZFVEU1Zkamh3bmNOdWFQd2QxRXNUaGtjQURrR1NHVEd1eUMyaWJtREpBYUZaVHcyVU9LUVNpTEE4NTg1a2pWODEwcnpxZXZsdC1XZVBVb2M?oc=5",
-   "source": "PChome Online 新聞",
-   "time": "2026-12-05T02:11+08:00",
-   "places": [
-    "新北"
-   ]
   }
  ],
- "errors": [
-  "Google 新聞「(颱風 OR 豪雨特報) (北部 OR 台北 OR 新北)」：HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
