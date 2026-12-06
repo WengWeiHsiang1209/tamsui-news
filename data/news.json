@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:17+08:00",
+ "updated": "2026-12-06T21:37+08:00",
  "alerts": [],
  "news": [
   {
@@ -21,12 +21,12 @@
    ]
   },
   {
-   "title": "「薔琵」颱風續發威！ 北投溫泉季舞台遭吹垮【最新快訊】",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UVjJlU1BvLXNiX2Fmemw1ZTBmdVU4TFdKcTNBTnJrU1JrU1B4NlFEQ0xMY1RsZzBOUm5objVfQmhUWHA1ZF92UTh2TmVaMlRSY1dUa1V5TVNzdDZiVzYzdC1Fd3FHa3ZKZWVxeE9MZERkQ3FabU5ieWRMeV8?oc=5",
-   "source": "台視全球資訊網",
-   "time": "2026-12-05T22:51+08:00",
+   "title": "1722 台肥- 基隆盤點易積淹水熱點推動改善工程- 股市爆料同學會",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BQWg0NUFxc2VydGNsZldtRFl6dDhscDJjelVmUEUtOENVSkFBY3FFOXU5TWdjRGExQW1maEdmZzliR0R2SWlDRzlQYzZaeElhU2lJTXltMmE?oc=5",
+   "source": "CMoney",
+   "time": "2026-12-06T00:45+08:00",
    "places": [
-    "北投"
+    "基隆"
    ]
   },
   {
@@ -84,12 +84,13 @@
    ]
   },
   {
-   "title": "1722 台肥- 基隆盤點易積淹水熱點推動改善工程- 股市爆料同學會",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BQWg0NUFxc2VydGNsZldtRFl6dDhscDJjelVmUEUtOENVSkFBY3FFOXU5TWdjRGExQW1maEdmZzliR0R2SWlDRzlQYzZaeElhU2lJTXltMmE?oc=5",
-   "source": "CMoney",
-   "time": "2026-12-05T08:45+08:00",
+   "title": "港墘大排閘門未開致內湖淹水？　北市水利處澄清",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BVXEtRmYxczMtbnZ4SGw2MFk0eEZYTWEtMDN6NmxDNVJwVEtNN1ZxMnNNZDJQWnpwMUkyTjVIek9vOTVVV0ZaWC04eUItZWl2LXlGMHZJb0tBTUEzMVd2TTVYWENRMWRoOGfSAUxBVV95cUxNRHM3czNranBwUFBFOUhkVFhyc0hCQmhJOERsaDBEYlkzWWNqa3hkbE8xcDYzNmNXV3J5alRwbUhmNDVTWjZOQ3FQd0Jk?oc=5",
+   "source": "三立新聞",
+   "time": "2026-12-05T09:23+08:00",
    "places": [
-    "基隆"
+    "北市",
+    "內湖"
    ]
   },
   {
@@ -102,5 +103,7 @@
    ]
   }
  ],
- "errors": []
+ "errors": [
+  "Google 新聞「(颱風 OR 豪雨特報) (北部 OR 台北 OR 新北)」：HTTP Error 429: Too Many Requests"
+ ]
 }
