@@ -131,7 +131,7 @@ def main():
     news = []
     for q in QUERIES:
         url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-            {"q": q + " when:2d", "hl": "zh-TW", "gl": "TW", "ceid": "TW:zh-Hant"})
+            {"q": q + " when:1d", "hl": "zh-TW", "gl": "TW", "ceid": "TW:zh-Hant"})
         try:
             news += parse_gnews(get(url))
         except Exception as e:
@@ -139,7 +139,7 @@ def main():
     seen, kept = set(), []
     for n in sorted(news, key=lambda x: x["time"], reverse=True):
         k = norm_title(n["title"])
-        if k in seen or not keep_news(n) or NOW - n["time"] > timedelta(hours=48):
+        if k in seen or not keep_news(n) or NOW - n["time"] > timedelta(hours=24):
             continue
         seen.add(k)
         n["places"] = hits(n["title"], PLACES)[:4]
