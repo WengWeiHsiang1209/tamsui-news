@@ -1,104 +1,80 @@
 {
- "updated": "2026-12-07T11:34+08:00",
+ "updated": "2026-12-07T23:33+08:00",
  "alerts": [],
  "news": [
   {
-   "title": "台北暴雨淹水炸出「蟑螂海」！ 蔣萬安臉書遭上班族怒灌爆",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFLVNNSmdoVjIxSU04ZGVMWjEwMmlZaTVkMExPek1zTWNLX2NQcTNTZWlfbDNmSU9KbEVFRUlHcHFSLVFrdHJRcHFGR0FnMm04R0FNaWpvbzlHeTV5R2tMYWNrR2w?oc=5",
+   "title": "對流雲系發展旺盛 新北宜花防大雨",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03b1VJLWROaW9MYk9TSGZac0dVRG83ellMUDBFQ0p0am5mQlQ5NkwwbGRHejlrX2V6RWh3SUZMTUVJS3dtM2ZwRUdHNHN6aVMtZWxEZkZIM3ZWOEVvTUZJMkNrWE16OGo1Vm0wTC1idkdsUWZ0?oc=5",
+   "source": "UDN",
+   "time": "2026-12-07T21:59+08:00",
+   "places": [
+    "新北"
+   ]
+  },
+  {
+   "title": "對流雲系發展旺盛新北宜花防大雨| 生活",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tTkx2M2pXR1d5dUhxSGVZUEs0NWllaENhM3FyZ3RSNXJjV29jdWl0T1EyQ2RmYl91OTRvYk1BMDRhWEgtcTc3VDVpOGEyeUpGcTk1dGllZUZqRW0tMElz?oc=5",
+   "source": "中央社 CNA",
+   "time": "2026-12-07T21:45+08:00",
+   "places": [
+    "新北"
+   ]
+  },
+  {
+   "title": "新／快躲雨！新北市大雨特報 一路下到深夜",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42T0J3ZnllWEM5VnA3LW5NTTZFTjhkRWFMbDNLUzl2VXhWSVBvUWVjUS1PcFliWXd2NlNQTHViQlA5QzA0MmpKUk1GWkV0VzFUUjlUNw?oc=5",
+   "source": "東森新聞",
+   "time": "2026-12-07T18:17+08:00",
+   "places": [
+    "北市",
+    "新北"
+   ]
+  },
+  {
+   "title": "快訊》下班小心！新北市大雨特報 明起變天",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOTnpBM0NGYnlYN0tSR0VuS1NaeGNubnJZMlJjbXQ1alJTLVZBcUdBb0FYNUt2S3ZZMENUTjdhRGtEUzlaV2pNdVFMWkFDRFplWjRKY1pTc2E4Z0d0N0JrODhyZjUzZjRKdHh6NFpVTHRRV0FSN21QM2Y1cUU4Ry1vZXBsYXVVU2hSYzktMmdFRnR4UUVxejNrN015RjFfejJ2TmNZSW1QZEc3eS14RnBFNzJ0V3Z4YkotS0xXYktST0N4dENFbXViMzRrQjdXZE1la3NEM0pRRUtwYUZqVFNIZF9Yc1g2dnZFYUhoMldtc0tmYzNKcDFZMi02VHp1NTN3aS13QWZ1akRiZlZ2ZUpxeFViMzdMeWhxTFB3VGN1Y2s4VE0?oc=5",
+   "source": "Yahoo新聞",
+   "time": "2026-12-07T18:10+08:00",
+   "places": [
+    "北市",
+    "新北"
+   ]
+  },
+  {
+   "title": "快訊／下班注意！氣象署發布大雨特報　新北8區雨勢一路下到晚上",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE52VmQwNXdES3VkRTIyT2lCcGo4ODRFUkRMeGdaVEplZjNkTnNtSWxPUHBCWEFMNjI2LXdzUXZtMWFYbXFfQVVRM3VHdkfSAVJBVV95cUxPNFMwdTZMRTc3YUJGQkdDREVsV2F6RVlyZDFHQm1WengzTURxdW5hTy1QdUlsTnNWRWVXSFFHUV8tTGUxRTU0cEg4WEdVeS02TW5R?oc=5",
+   "source": "NOWnews今日新聞",
+   "time": "2026-12-07T17:51+08:00",
+   "places": [
+    "新北"
+   ]
+  },
+  {
+   "title": "快訊／下班注意　新北市大雨特報",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBLNWFJZDgzNDdZdF9mV2hkOHptX2RiQzJhODNrR3Badm94UWxqclZFQVNKUmJxelFlblFpdzZXSVgwUG1RMHlpYTBGbjdNREFKYTFZQ0FYeFdqNUwtOEHSAUtBVV95cUxQbm01eHNoTnVVbm80X1RRbWFJQXNLT2g0YmozN2JjZW1lQUZGSEpsTDJQV0lvQmlxc1RHYUlkUWxFU0U2ZTRScXFSN0E?oc=5",
+   "source": "ETtoday新聞雲",
+   "time": "2026-12-07T17:41+08:00",
+   "places": [
+    "北市",
+    "新北"
+   ]
+  },
+  {
+   "title": "【有片】石門水庫蓄水率直逼滿水位 北水分署發布防洪警示",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZSnJQdmxGQkdwbGY0bHBVN01UVURablpLb0J4WkZJLVgySl9zWFBCc2dNb25kNV9XM2UwM1BFZ21VVFgyemU2OFBmbzF6ODJfX1RNLVpXVHVfNXJJMFZXU29qR2k?oc=5",
    "source": "LINE TODAY",
-   "time": "2026-12-06T17:59+08:00",
+   "time": "2026-12-07T14:32+08:00",
+   "places": [
+    "石門水庫"
+   ]
+  },
+  {
+   "title": "居民注意！米克拉颱風影響豪大雨狂襲 「台北家中淹水有補償」規則一次看",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04WWRWSFREM2VjZ2FlcmR4dDFzVVZGTDk0MmtUTXNXcXRoWmRyekRNcl9pcjQyREwxY0lOS1BDRVlsRlZNS1lZQ1djenk0aVFzX1RJSUdXMEVZQ0hTV2xZekpZRWk?oc=5",
+   "source": "LINE TODAY",
+   "time": "2026-12-07T12:21+08:00",
    "places": [
     "台北"
-   ]
-  },
-  {
-   "title": "基隆文化路 排水改善工程啟動",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DU2hMcmRCVVRjalRvQUI3SlJnRk1DTHBtMzJkOHpyZjF3RXRXTDh1ekJLQ1pRUXdjYzJtLVVBeVFoQXh1ZUdnSWMzelVnWGpHVUZfUEZZS2NWY0XSAWBBVV95cUxOY3hZOTJEb2RjMjlXc1BfcjgzNmhJQkxRR0VONi1NYnlJTXg1ZGlQdG14S2RzeXFYTk50cWhpbHpzb2ZiZ1JqRGNWY1ZsQjVwZG1LNzVPTTRNMHNzYk1wNC0?oc=5",
-   "source": "自由時報",
-   "time": "2026-12-06T05:30+08:00",
-   "places": [
-    "基隆"
-   ]
-  },
-  {
-   "title": "薔琵強風豪雨襲基隆 路樹倒塌砸洗車場出入口",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hUDNPOGhYTllQNGpZbF9sLXU1NEtvZm81QUF5WlFyUWp0TU54d1M2UjFIVm42WjZpdkpLOWdHRldMNkw5S1FvVGFOVG1RcFNTeTJwSkxsb1kyZ3J3RnFnRnhGNlRxcThKN2JVSk5pUnJjRHpLVTV0eXhRZW8?oc=5",
-   "source": "台視全球資訊網",
-   "time": "2026-12-06T03:30+08:00",
-   "places": [
-    "基隆"
-   ]
-  },
-  {
-   "title": "1722 台肥- 基隆盤點易積淹水熱點推動改善工程- 股市爆料同學會",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9BQWg0NUFxc2VydGNsZldtRFl6dDhscDJjelVmUEUtOENVSkFBY3FFOXU5TWdjRGExQW1maEdmZzliR0R2SWlDRzlQYzZaeElhU2lJTXltMmE?oc=5",
-   "source": "CMoney",
-   "time": "2026-12-06T00:45+08:00",
-   "places": [
-    "基隆"
-   ]
-  },
-  {
-   "title": "「薔琵」颱風續發威！ 北投溫泉季舞台遭吹垮【最新快訊】",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5UVjJlU1BvLXNiX2Fmemw1ZTBmdVU4TFdKcTNBTnJrU1JrU1B4NlFEQ0xMY1RsZzBOUm5objVfQmhUWHA1ZF92UTh2TmVaMlRSY1dUa1V5TVNzdDZiVzYzdC1Fd3FHa3ZKZWVxeE9MZERkQ3FabU5ieWRMeV8?oc=5",
-   "source": "台視全球資訊網",
-   "time": "2026-12-05T22:51+08:00",
-   "places": [
-    "北投"
-   ]
-  },
-  {
-   "title": "基隆文化路豪雨易淹水 2270萬雨水下水道工程12月9日開工",
-   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNSUFHbEh6NGhsQWdab1puOFZZTi1QRm1KZXpCTWFaV19tdHk0czE1UHRiTm5WVmdJVm1xaVczYTlNUEtLUjFzalV1OGhZdGphYWNoUGtacmZBTVp4UkdCZGFtVHhaQllFT0V4Zm94NmVFYXNiRHRnYm16Wno2TUljOHFRTjFQazhndDhVZXRBNjQ5a3BxNXVmRUlKNUFvN3pPeTlHRzRlMVF5ZDZzQTZsVVRTVzBmVlBCY1R1Q2tObElTdWVaN3FmblU2Z2RQQkRMYUhjRlk3NGRYclVYSWYxUzZsVzNuRG1Jem9LWmpNRkVwOXk2WHF0eTF2Z012RWd4dGxEQjhmVUxILXh1WjNub2tDWFZXdnZLR19NdFdUWVQzOFVabGprRGtBeFRzTXNUOXVxYng3NVpiVWVnYU9TSEpDby1kQUpJZ3k2U3diNkZHT2JBc3U0Z01jRU5lT0c5clRhTQ?oc=5",
-   "source": "報新聞 Mega News",
-   "time": "2026-12-05T21:28+08:00",
-   "places": [
-    "基隆"
-   ]
-  },
-  {
-   "title": "基隆文化路排水工程 12／9動工",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE01NUxVVWJPZkJFTDcwcUFCR2d1MWR3WUp6eHcyWV9jbVh0cmJ2TUZkSkJZd1R3RmpudjlpOTZ6VVNMeGN1bnFUdXhYdU91dndrMHc?oc=5",
-   "source": "中華新聞雲／中華日報",
-   "time": "2026-12-05T20:56+08:00",
-   "places": [
-    "基隆"
-   ]
-  },
-  {
-   "title": "中央地方合作投入逾2,200萬 改善中山區文化路長年積淹水",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfQWl0WmRhVUNiWkZDNDFrOUFYeWhHamI3TjNwTFFnSWRINU1QakNCNWRUekFWaERYdDBTMGNsUGwwRElHdGhlM2t1b0k4bEZOYkd6bg?oc=5",
-   "source": "臺灣導報",
-   "time": "2026-12-05T18:07+08:00",
-   "places": [
-    "中山"
-   ]
-  },
-  {
-   "title": "基隆文化路排水工程12／9動工　增設抽水設備強化防洪",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wbnFCMzJubld2QXVSVEJpZ1JrYnpqcm5oZFMtSkhzbEQ5UGFoUU5mNTdBRlFXSXJ4QnFmUllWNWNNZGctal9GWWcySC0xN3NoUG5IUW1nR3BsTFJ2RmfSAUtBVV95cUxOMC1NNjRxLUxfcFFHS1duUkFHSlFnX1QwSzlnVkx1MmRYZ3U5ZFZqNlJITGl4VGIxcFpXU0QtckJyREQ3VWRqVGowSE0?oc=5",
-   "source": "ETtoday新聞雲",
-   "time": "2026-12-05T13:28+08:00",
-   "places": [
-    "基隆"
-   ]
-  },
-  {
-   "title": "基隆文化路強降雨易淹民眾苦 中央、地方2200萬改善排水系統",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HNGE1aEJPV1JYVDZCNThHRVlkMkJ3OU9oYW1VcjRzYng0SmI4SXJpSERjMHdVUjgwTXhZV3J5RGZmM3NOZXFUbG0yREtJbnR6bDlHR1F30gFWQVVfeXFMT0c0YTVoQk9XUlhUNkI1OEdFWWQyQnc5T2hhbVVyNHNieDRKYjhJcmlIRGMwd1VSODBNeFlXcnlEZmYzc05lcVRsbTJES0ludHpsOUdHUXc?oc=5",
-   "source": "UDN",
-   "time": "2026-12-05T13:23+08:00",
-   "places": [
-    "基隆"
-   ]
-  },
-  {
-   "title": "基隆文化路排水改善工程啟動 解決長年積淹水問題",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iWHc2Vk1vS0tiTnEzeU5VZHRGY1dkUmlkMU5sWEh2NjhNaEVZVE9rRUtYZVdEVkp1ZjRBS0oyVjZWV2UzWWdyemlMaDhkUkwzOEkwRW8xeFM1X0xnVFlNQVpCOEJMdVJ3N2RISjNn0gFuQVVfeXFMTWJYdzZWTW9LS2JOcTN5TlVkdEZjV2RSaWQxTmxYSHY2OE1oRVlUT2tFS1hlV0RWSnVmNEFLSjJWNlZXZTNZZ3J6aUxoOGRSTDM4STBFbzF4UzVfTGdUWU1BWkI4Qkx1Unc3ZEhKM2c?oc=5",
-   "source": "自由時報",
-   "time": "2026-12-05T12:47+08:00",
-   "places": [
-    "基隆"
    ]
   }
  ],
