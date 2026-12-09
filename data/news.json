@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:43+08:00",
+ "updated": "2026-12-09T11:45+08:00",
  "alerts": [],
  "news": [
   {
@@ -54,40 +54,6 @@
     "台北"
    ],
    "checked": true
-  },
-  {
-   "title": "台北有望放颱風假？白海豚今明風雨最明顯 蔣萬安最新回應曝光",
-   "link": "https://today.line.me/tw/v3/posts/list/article/XYRZKYw",
-   "source": "LINE TODAY",
-   "time": "2026-12-08T13:59+08:00",
-   "places": [
-    "台北"
-   ],
-   "checked": false
-  },
-  {
-   "title": "迎戰強降雨 新北投入1.3億升級三大核心污水抽水站",
-   "link": "https://today.line.me/tw/v3/posts/list/article/j7RoeP3",
-   "source": "LINE TODAY",
-   "time": "2026-12-08T13:31+08:00",
-   "places": [
-    "新北",
-    "北投"
-   ],
-   "checked": false
-  },
-  {
-   "title": "基隆河、淡水河河濱疏散門 只出不進",
-   "link": "https://today.line.me/tw/v3/posts/list/article/vX8PqYK",
-   "source": "LINE TODAY",
-   "time": "2026-12-08T13:29+08:00",
-   "places": [
-    "基隆",
-    "淡水",
-    "淡水河",
-    "基隆河"
-   ],
-   "checked": false
   }
  ],
  "dropped_old": 0,
