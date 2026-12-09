@@ -1,0 +1,50 @@
+{
+ "checked": "2026-12-09T13:42+08:00",
+ "results": [
+  {
+   "name": "河川水位（水利署）",
+   "ok": false,
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "name": "河川水位站基本資料（水利署）",
+   "ok": false,
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "name": "水庫即時水情（水利署）",
+   "ok": false,
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "name": "淹水感測器即時（水利署）",
+   "ok": false,
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "name": "淹水感測器基本資料（水利署）",
+   "ok": false,
+   "error": "Remote end closed connection without response"
+  },
+  {
+   "name": "自動雨量站（氣象署）",
+   "ok": true
+  },
+  {
+   "name": "雷達回波（氣象署）",
+   "ok": true
+  },
+  {
+   "name": "淡水潮位（氣象署）",
+   "ok": true
+  },
+  {
+   "name": "潮汐預報（氣象署）",
+   "ok": true
+  },
+  {
+   "name": "定量降水預報（氣象署）",
+   "ok": true
+  }
+ ]
+}
