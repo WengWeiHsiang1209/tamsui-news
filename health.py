@@ -9,7 +9,8 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 TW = timezone(timedelta(hours=8))
-UA = {"User-Agent": "Mozilla/5.0 (tamsui-basin-map health check)"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+      "Accept": "application/json,text/plain,*/*", "Accept-Language": "zh-TW,zh;q=0.9"}
 K = "rdec-key-123-45678-011121314"
 S3 = "https://cwaopendata.s3.ap-northeast-1.amazonaws.com/"
 
