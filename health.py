@@ -64,6 +64,11 @@ def main():
             res.append({"name": name, "ok": True})
             print("正常  ", name)
         except Exception as e:
+            # 水利署擋海外主機（GitHub 在國外），連不上時只記錄、不算失敗；地圖在臺灣電腦上另有即時檢查
+            if "wra.gov.tw" in url and any(w in str(e) for w in ("closed", "timed out", "Connection", "refused", "reset")):
+                res.append({"name": name, "ok": None, "note": "GitHub 主機在海外，水利署拒絕連線，略過"})
+                print("略過  ", name, "（海外主機被擋）")
+                continue
             bad += 1
             res.append({"name": name, "ok": False, "error": str(e)[:200]})
             print("失敗  ", name, "：", e)
