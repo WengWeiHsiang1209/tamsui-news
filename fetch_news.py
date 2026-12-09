@@ -5,7 +5,9 @@
 import html
 import json
 import re
+import os
 import sys
+from concurrent.futures import ThreadPoolExecutor
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -13,7 +15,9 @@ from email.utils import parsedate_to_datetime
 
 TW = timezone(timedelta(hours=8))
 NOW = datetime.now(TW)
-UA = {"User-Agent": "Mozilla/5.0 (tamsui-basin-map news bot)"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+      "Accept-Language": "zh-TW,zh;q=0.9"}
+CACHE_FILE = "data/cache.json"
 
 # 流域內的地名與河川：標題要出現其中之一才收
 PLACES = (
@@ -52,6 +56,103 @@ def get(url, timeout=25):
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read().decode("utf-8", "replace")
+
+
+# ---------- 核對原文發布時間 ----------
+# Google 新聞 RSS 的時間是「Google 收錄的時間」，舊文章被重新收錄時會被當成新的。
+# 所以每則都要打開原文，讀網頁裡的發布時間；讀得到就以原文為準，超過 24 小時就丟掉。
+
+def post(url, data, timeout=20):
+    req = urllib.request.Request(url, data=data.encode(), headers={
+        **UA, "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def gnews_real_url(link):
+    """把 news.google.com/rss/articles/… 轉成媒體原文網址。"""
+    m = re.search(r"/articles/([^?/]+)", link)
+    if not m:
+        return link
+    aid = m.group(1)
+    page = get("https://news.google.com/rss/articles/" + aid, timeout=15)
+    sg = re.search(r'data-n-a-sg="([^"]+)"', page)
+    ts = re.search(r'data-n-a-ts="([^"]+)"', page)
+    if not (sg and ts):
+        raise ValueError("Google 新聞轉址參數缺少")
+    req = ["Fbv4je", '["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,null,null,null,0,1],'
+           '"X","X",1,[1,1,1],1,1,null,0,0,null,0],"%s",%s,"%s"]' % (aid, ts.group(1), sg.group(1))]
+    body = "f.req=" + urllib.parse.quote(json.dumps([[req]]))
+    txt = post("https://news.google.com/_/DotsSplashUi/data/batchexecute", body)
+    data = json.loads(txt.split("\n\n")[1])[:-2]
+    return json.loads(data[0][2])[1]
+
+
+DATE_PATTERNS = [
+    r'<meta[^>]+(?:property|name|itemprop)=["\'](?:article:published_time|og:published_time|pubdate|publishdate|publish-date|'
+    r'date|datePublished|parsely-pub-date|sailthru\.date|dc\.date|DC\.date\.issued|cXenseParse:recs:publishtime)["\'][^>]*content=["\']([^"\']+)',
+    r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name|itemprop)=["\'](?:article:published_time|pubdate|datePublished|publishdate)["\']',
+    r'"datePublished"\s*:\s*"([^"]+)"',
+    r'<time[^>]+datetime=["\']([^"\']+)',
+]
+
+
+def parse_when(v):
+    v = v.strip()
+    m = re.match(r"(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})(?:[T\s]+(\d{1,2}):(\d{2})(?::(\d{2}))?)?(.*)$", v)
+    if not m:
+        return None
+    y, mo, d, h, mi, se, rest = m.groups()
+    tz = TW
+    z = re.search(r"(Z|[+-]\d{2}:?\d{2})\s*$", rest or "")
+    if z:
+        zz = z.group(1)
+        if zz == "Z":
+            tz = timezone.utc
+        else:
+            sign = 1 if zz[0] == "+" else -1
+            zz = zz[1:].replace(":", "")
+            tz = timezone(sign * timedelta(hours=int(zz[:2]), minutes=int(zz[2:])))
+    try:
+        return datetime(int(y), int(mo), int(d), int(h or 0), int(mi or 0), int(se or 0), tzinfo=tz).astimezone(TW)
+    except ValueError:
+        return None
+
+
+def page_published(url):
+    page = get(url, timeout=15)[:400000]
+    found = []
+    for p in DATE_PATTERNS:
+        for v in re.findall(p, page, re.I):
+            t = parse_when(v)
+            if t and t.year >= 2000:
+                found.append(t)
+        if found:
+            break
+    if found:
+        return min(found)
+    m = re.search(r"/(20\d{2})[/-]?(\d{2})[/-]?(\d{2})(?:/|\D)", url)
+    if m:
+        try:
+            return datetime(int(m.group(1)), int(m.group(2)), int(m.group(3)), 12, tzinfo=TW)
+        except ValueError:
+            pass
+    return None
+
+
+def verify(item, cache):
+    """回傳 (原文網址, 原文發布時間或 None)。結果記在 cache，下個小時不用重查。"""
+    c = cache.get(item["link"])
+    if c:
+        return c.get("url") or item["link"], (datetime.fromisoformat(c["pub"]) if c.get("pub") else None)
+    url, pub = item["link"], None
+    try:
+        url = gnews_real_url(item["link"])
+        pub = page_published(url)
+    except Exception:
+        pass
+    cache[item["link"]] = {"url": url, "pub": pub.isoformat() if pub else None, "seen": NOW.isoformat()}
+    return url, pub
 
 
 def tag(s, name):
@@ -136,15 +237,42 @@ def main():
             news += parse_gnews(get(url))
         except Exception as e:
             errors.append(f"Google 新聞「{q}」：{e}")
-    seen, kept = set(), []
+    seen, cand = set(), []
     for n in sorted(news, key=lambda x: x["time"], reverse=True):
         k = norm_title(n["title"])
         if k in seen or not keep_news(n) or NOW - n["time"] > timedelta(hours=24):
             continue
         seen.add(k)
         n["places"] = hits(n["title"], PLACES)[:4]
+        cand.append(n)
+    cand = cand[:60]
+
+    try:
+        cache = json.load(open(CACHE_FILE, encoding="utf-8"))
+    except Exception:
+        cache = {}
+    with ThreadPoolExecutor(8) as ex:
+        res = list(ex.map(lambda n: verify(n, cache), cand))
+    kept, dropped, unknown = [], 0, 0
+    for n, (url, pub) in zip(cand, res):
+        n["link"] = url
+        if pub:
+            if NOW - pub > timedelta(hours=24):
+                dropped += 1          # 原文其實是舊聞
+                continue
+            n["time"] = pub
+            n["checked"] = True
+        else:
+            unknown += 1
+            n["checked"] = False      # 原文沒寫時間或打不開，先以 Google 時間顯示
         kept.append(n)
+    kept.sort(key=lambda x: x["time"], reverse=True)
     kept = kept[:40]
+    # 快取只留 3 天內見過的
+    cut = (NOW - timedelta(days=3)).isoformat()
+    cache = {k: v for k, v in cache.items() if v.get("seen", "") >= cut}
+    with open(CACHE_FILE, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False)
 
     alerts = []
     try:
@@ -163,11 +291,12 @@ def main():
         "updated": NOW.isoformat(timespec="minutes"),
         "alerts": [ser(a) for a in alerts[:15]],
         "news": [ser(n) for n in kept],
+        "dropped_old": dropped,
         "errors": errors,
     }
     with open("data/news.json", "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
-    print(f"示警 {len(out['alerts'])} 則、新聞 {len(out['news'])} 則、錯誤 {len(errors)} 個")
+    print(f"示警 {len(out['alerts'])} 則、新聞 {len(out['news'])} 則（原文核對後剔除舊聞 {dropped} 則、日期未確認 {unknown} 則）、錯誤 {len(errors)} 個")
     for e in errors:
         print("  ", e)
     # 兩個來源都失敗才算失敗，讓 GitHub 寄通知
