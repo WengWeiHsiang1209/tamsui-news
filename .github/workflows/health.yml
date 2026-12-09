@@ -1,0 +1,35 @@
+name: 每日檢查資料來源
+
+on:
+  schedule:
+    - cron: "41 22 * * *"   # 每天臺灣時間早上 6:41
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 檢查各資料來源
+        id: chk
+        run: python health.py
+        continue-on-error: true
+      - name: 存檢查結果
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add data/health.json
+          git diff --cached --quiet || git commit -m "資料來源檢查 $(TZ=Asia/Taipei date '+%m/%d')"
+          git pull --rebase && git push
+      - name: 有來源失敗就通知
+        if: steps.chk.outcome == 'failure'
+        run: |
+          echo "有資料來源檢查失敗，請看上一步的紀錄或 data/health.json"
+          exit 1
