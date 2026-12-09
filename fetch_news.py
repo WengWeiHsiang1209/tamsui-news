@@ -181,7 +181,10 @@ def parse_gnews(xml):
         # Google 新聞標題結尾是「 - 媒體名」，拿掉
         if src and title.endswith(" - " + src):
             title = title[: -len(src) - 3]
-        title = re.sub(r"^(討論牆|快訊|影)\s*[|｜]\s*", "", title)
+        # LINE TODAY「討論牆」是舊文章底下有人留言，Google 會當成新的，整則不收
+        if re.match(r"^討論牆\s*[|｜]", title):
+            continue
+        title = re.sub(r"^(快訊|影)\s*[|｜]\s*", "", title)
         out.append({"title": title, "link": link, "source": src, "time": t})
     return out
 
@@ -256,6 +259,9 @@ def main():
     kept, dropped, unknown = [], 0, 0
     for n, (url, pub) in zip(cand, res):
         n["link"] = url
+        if "/posts/" in url and "today.line.me" in url:
+            dropped += 1              # 討論牆頁面，不是新聞本身
+            continue
         if pub:
             if NOW - pub > timedelta(hours=24):
                 dropped += 1          # 原文其實是舊聞
