@@ -68,12 +68,13 @@ html.wall #app{grid-template-columns:minmax(0,1fr) 400px}html.wall aside{order:2
 .srcl{display:inline-block;margin-left:10px;font-size:11.5px;padding:1px 9px;border:1px solid rgba(88,166,255,.45);border-radius:10px;color:#58a6ff;text-decoration:none;vertical-align:1px}.srcl:hover{background:rgba(88,166,255,.15)}
 .nb.rb.k-emic{border-color:#e5534b}.nb.rb.k-emic::after{border-top-color:#e5534b}.nb.rb.k-emic .nbi{background:#e5534b}.nb.rb.k-rep{border-color:#f0a030}.nb.rb.k-rep::after{border-top-color:#f0a030}.nb.rb.k-rep .nbi{background:#f0a030;color:#0d1117}.nb.rb.k-ptt{border-color:#a371f7}.nb.rb.k-ptt::after{border-top-color:#a371f7}.nb.rb.k-ptt .nbi{background:#a371f7}.nb.rb.k-news{border-color:#5da4e6}.npi .rk{vertical-align:1px;margin-right:2px}
 :root{--soc:#a371f7}
+#lgc .lgx{display:none!important}#lgc .lgh{cursor:pointer;user-select:none;display:flex;align-items:center;gap:6px}#lgc .lgh::before{content:'▾';font-size:10px;opacity:.7;width:10px}#lgc .lgh.fold::before{content:'▸'}#lgc .lgh:hover{color:var(--ink)}#lgc .lgh[data-cnt]:not([data-cnt=''])::after{content:attr(data-cnt);font-size:10.5px;opacity:.6;margin-left:auto;font-weight:400}
 </style>
 <div id="app">
 <aside>
 <header>
 <h1>淡水河流域水利圖</h1>
-<p class="sub">水系、水庫、堰壩、防洪與抽水設施查詢<span id="ver" style="opacity:.55;font-size:11px;margin-left:8px">版本 12/11 12:10</span><a class="srcl" href="https://wengweihsiang1209.github.io/tamsui-news/sources.html" target="_blank" rel="noopener" title="每項資料的提供單位、網址與更新頻率">資料來源清單 ↗</a></p>
+<p class="sub">水系、水庫、堰壩、防洪與抽水設施查詢<span id="ver" style="opacity:.55;font-size:11px;margin-left:8px">版本 12/11 12:20</span><a class="srcl" href="https://wengweihsiang1209.github.io/tamsui-news/sources.html" target="_blank" rel="noopener" title="每項資料的提供單位、網址與更新頻率">資料來源清單 ↗</a></p>
 <div class="stats"><span><b>2,726</b>流域 km²</span><span><b>158.7</b>幹流 km</span><span><b id="st-r"></b>條溪流</span><span><b id="st-f"></b>處設施</span></div>
 <input id="q" type="search" placeholder="搜尋名稱、河川或行政區，例如：鳶山、汐止" aria-label="搜尋">
 </header>
@@ -83,7 +84,7 @@ html.wall #app{grid-template-columns:minmax(0,1fr) 400px}html.wall aside{order:2
 <div id="mapw"><button id="sbt" type="button"></button><div id="stBar"></div><div id="expFoot"></div><div id="map" role="application" aria-label="淡水河流域地圖"></div><div id="where" hidden></div>
 <div id="lg"><button id="lgb" title="收起／展開圖例">圖例與圖層</button><div id="lgc"></div></div></div>
 </div>
-<script>window.__B='12/11 12:10';(()=>{let last=0,act=Date.now();const t0=Date.now();const V=()=>document.getElementById('ver');const st=(ok,msg)=>{const v=V();if(!v)return;v.title=msg;v.dataset.ok=ok?'1':'0';v.textContent='版本 '+window.__B+(ok?'':' ⚠')};const chk=()=>{const n=Date.now();if(n-last<20000)return;last=n;fetch(location.href.split('#')[0].split('?')[0]+'?c='+n,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(t=>{const m=t.match(/window\.__B='([^']+)'/);if(!m)throw new Error('讀不到版本');if(m[1]!==window.__B)location.replace(location.href.split('#')[0].split('?')[0]+'?v='+Date.now()+'#desktop');else st(1,'已是最新，'+new Date().toLocaleTimeString('zh-TW',{hour12:false})+' 檢查')}).catch(e=>st(0,'檢查更新失敗：'+(e.message||e)+'（'+location.protocol+'）'))};setInterval(()=>{chk();if(Date.now()-t0>3600000&&Date.now()-act>600000){const u=location.href.split('#')[0].split('?')[0];if(location.protocol==='file:')location.replace(u+'?v='+Date.now()+'#desktop');else fetch(u+'?ping='+Date.now(),{cache:'no-store'}).then(r=>{if(r.ok)location.replace(u+'?v='+Date.now()+'#desktop')}).catch(()=>{})}},60000);document.addEventListener('visibilitychange',chk);addEventListener('focus',chk);addEventListener('pointerdown',()=>{act=Date.now();chk()},true);setTimeout(chk,5000)})()</script><script>if(location.hash!=='#desktop')history.replaceState(null,'','#desktop')</script><script>/* @preserve
+<script>window.__B='12/11 12:20';(()=>{let last=0,act=Date.now();const t0=Date.now();const V=()=>document.getElementById('ver');const st=(ok,msg)=>{const v=V();if(!v)return;v.title=msg;v.dataset.ok=ok?'1':'0';v.textContent='版本 '+window.__B+(ok?'':' ⚠')};const chk=()=>{const n=Date.now();if(n-last<20000)return;last=n;fetch(location.href.split('#')[0].split('?')[0]+'?c='+n,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(t=>{const m=t.match(/window\.__B='([^']+)'/);if(!m)throw new Error('讀不到版本');if(m[1]!==window.__B)location.replace(location.href.split('#')[0].split('?')[0]+'?v='+Date.now()+'#desktop');else st(1,'已是最新，'+new Date().toLocaleTimeString('zh-TW',{hour12:false})+' 檢查')}).catch(e=>st(0,'檢查更新失敗：'+(e.message||e)+'（'+location.protocol+'）'))};setInterval(()=>{chk();if(Date.now()-t0>3600000&&Date.now()-act>600000){const u=location.href.split('#')[0].split('?')[0];if(location.protocol==='file:')location.replace(u+'?v='+Date.now()+'#desktop');else fetch(u+'?ping='+Date.now(),{cache:'no-store'}).then(r=>{if(r.ok)location.replace(u+'?v='+Date.now()+'#desktop')}).catch(()=>{})}},60000);document.addEventListener('visibilitychange',chk);addEventListener('focus',chk);addEventListener('pointerdown',()=>{act=Date.now();chk()},true);setTimeout(chk,5000)})()</script><script>if(location.hash!=='#desktop')history.replaceState(null,'','#desktop')</script><script>/* @preserve
  * Leaflet 1.9.4, a JS library for interactive maps. https://leafletjs.com
  * (c) 2010-2023 Vladimir Agafonkin, (c) 2010-2011 CloudMade
  */
@@ -834,6 +835,20 @@ async function rpSend(){const f=rpForm();if(!f.who.trim())return alertBox('請�
 async function rpDel(id){if(!confirm2('rpd'+id))return;try{const r=await fetch(RLY.url,{method:'POST',body:JSON.stringify({del:id,who:lsg('tsWho'),code:lsg('tsRelayCode')})});const j=await r.json();if(!j.ok)tip(j.err||'撤回失敗');RLY.t=0;rlyPoll()}catch(e){tip('撤回失敗')}}
 function confirm2(k){if(confirm2.k===k&&Date.now()-confirm2.t<4000){confirm2.k='';return true}confirm2.k=k;confirm2.t=Date.now();tip('再按一次「撤回」確認');return false}
 
+
+// ---- 圖例摺疊：分區可收合；圖層關閉時隱藏其色階說明 ----
+let LGF={'背景':1};try{const v=JSON.parse(localStorage.getItem('tsLgFold')||'null');if(v)LGF=v}catch(e){}
+function lgSync(){const c=$('#lgc');if(!c)return;let sec=null;[...c.children].forEach(el=>{
+ if(el.classList.contains('h')){sec=el.dataset.sec||(el.dataset.sec=el.textContent.trim());el.classList.add('lgh');const f=!!LGF[sec];el.classList.toggle('fold',f);
+  let n=0,t=0,x=el.nextElementSibling;while(x&&!x.classList.contains('h')){const i=x.querySelector&&x.querySelector('input[type=checkbox]');if(i&&x.tagName==='LABEL'){t++;if(i.checked)n++}x=x.nextElementSibling}
+  el.dataset.cnt=f?`${n}／${t} 開啟`:'';return}
+ const hid=sec&&LGF[sec];let det=false;
+ if(el.tagName!=='LABEL'&&!el.classList.contains('rvr')&&!el.classList.contains('cml')){const p=el.previousElementSibling;const i=p&&p.tagName==='LABEL'&&p.querySelector('input[type=checkbox]');if(i){det=!i.checked}}
+ el.classList.toggle('lgx',!!(hid||det))})}
+document.addEventListener('click',e=>{const h=e.target.closest('#lgc .lgh');if(!h)return;const k=h.dataset.sec;LGF[k]=LGF[k]?0:1;try{localStorage.setItem('tsLgFold',JSON.stringify(LGF))}catch(x){}lgSync()});
+$('#lgc').addEventListener('change',()=>setTimeout(lgSync,0));
+{const _slo=setLayerOn;setLayerOn=function(k,on){_slo(k,on);lgSync()}}
+lgSync();
 function dutyHTML(){const s=DUTY.since?new Date(DUTY.since).toLocaleTimeString('zh-TW',{hour:'2-digit',minute:'2-digit',hour12:false}):'';
  return `<div class="dth"><b>值勤中</b><small>${s?s+' 開始':''}</small></div><div class="dtb"><button class="pri" onclick="dutyReport()">產生回報文字</button><button onclick="radarPlay()">${rfTimer?'■ 停止動畫':'▶ 雷達動畫'}<small>${RFR.length} 張</small></button><button onclick="toggleAF()">自動聚焦：${DUTY.af?'開':'關'}</button></div>`+fvHTML()+rlyHTML()+sqHTML()+prioHTML()+logHTML()}
 
