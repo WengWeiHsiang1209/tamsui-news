@@ -7,8 +7,10 @@
  *   3. 接收同事從地圖送出的「共用通報」
  *   4. 地圖用 GET 讀取最近 24 小時的資料
  *
- * 安裝：見同資料夾的「中繼站安裝步驟」，裝好後執行一次 setup()。
+ * 安裝：執行一次 setup()，再部署為網頁應用程式（執行身分：我；存取權：所有人）。
  */
+
+const SHEET_ID = '1rzDHZPTqG5EUzAu-6jMhCHPHvYcyMBVbJlJ4iB5lJE0';   // 資料存放的試算表
 
 // ===== 可調整的設定 =====
 const CFG = {
@@ -150,7 +152,7 @@ function runPTT() {
 
 // ===== 共用工具 =====
 function sheet_() {
-  const ss = SpreadsheetApp.getActive();
+  const ss = SpreadsheetApp.openById(SHEET_ID);
   let sh = ss.getSheetByName('items');
   if (!sh) { sh = ss.insertSheet('items'); sh.appendRow(COLS); sh.setFrozenRows(1); }
   return sh;
