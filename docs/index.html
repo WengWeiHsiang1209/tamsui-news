@@ -66,7 +66,7 @@ html.wall #app{grid-template-columns:minmax(0,1fr) 400px}html.wall aside{order:2
 #rpTip{position:fixed;top:14px;left:50%;transform:translateX(-50%);background:#f0a030;color:#0d1117;font-weight:700;padding:8px 16px;border-radius:20px;z-index:9001;display:none;font-size:13px}
 .fph{margin:10px 0 12px}.fph img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px;background:rgba(139,148,158,.12)}.fph figcaption{font-size:11px;color:var(--mu,#8b949e);margin-top:4px}
 .srcl{display:inline-block;margin-left:10px;font-size:11.5px;padding:1px 9px;border:1px solid rgba(88,166,255,.45);border-radius:10px;color:#58a6ff;text-decoration:none;vertical-align:1px}.srcl:hover{background:rgba(88,166,255,.15)}
-.nb.rb.k-emic{border-color:#e5534b}.nb.rb.k-emic::after{border-top-color:#e5534b}.nb.rb.k-emic .nbi{background:#e5534b}.nb.rb.k-rep{border-color:#f0a030}.nb.rb.k-rep::after{border-top-color:#f0a030}.nb.rb.k-rep .nbi{background:#f0a030;color:#0d1117}.nb.rb.k-ptt{border-color:#a371f7}.nb.rb.k-ptt::after{border-top-color:#a371f7}.nb.rb.k-ptt .nbi{background:#a371f7}.nb.rb.k-news{border-color:#5da4e6}.npi .rk{vertical-align:1px;margin-right:2px}
+.nb.rb.k-emic{border-color:#e5534b}.nb.rb.k-emic::after{border-top-color:#e5534b}.nb.rb.k-emic .nbi{background:#e5534b}.nb.rb.k-rep{border-color:#f0a030}.nb.rb.k-rep::after{border-top-color:#f0a030}.nb.rb.k-rep .nbi{background:#f0a030;color:#0d1117}.nb.rb.k-ptt{border-color:#a371f7}.nb.rb.k-ptt::after{border-top-color:#a371f7}.nb.rb.k-ptt .nbi{background:#a371f7}.nb.rb.k-news{border-color:#5da4e6}.nb.rb.k-threads{border-color:#ec6cb9}.nb.rb.k-threads::after{border-top-color:#ec6cb9}.nb.rb.k-threads .nbi{background:#ec6cb9}.npi .rk{vertical-align:1px;margin-right:2px}
 :root{--soc:#a371f7}
 #lgc .lgx{display:none!important}#lgc .lgh{cursor:pointer;user-select:none;display:flex;align-items:center;gap:6px}#lgc .lgh::before{content:'▾';font-size:10px;opacity:.7;width:10px}#lgc .lgh.fold::before{content:'▸'}#lgc .lgh:hover{color:var(--ink)}#lgc .lgh[data-cnt]:not([data-cnt=''])::after{content:attr(data-cnt);font-size:10.5px;opacity:.6;margin-left:auto;font-weight:400}
 </style>
@@ -74,7 +74,7 @@ html.wall #app{grid-template-columns:minmax(0,1fr) 400px}html.wall aside{order:2
 <aside>
 <header>
 <h1>淡水河流域水利圖</h1>
-<p class="sub">水系、水庫、堰壩、防洪與抽水設施查詢<span id="ver" style="opacity:.55;font-size:11px;margin-left:8px">版本 12/11 12:40</span><a class="srcl" href="https://wengweihsiang1209.github.io/tamsui-news/sources.html" target="_blank" rel="noopener" title="每項資料的提供單位、網址與更新頻率">資料來源清單 ↗</a></p>
+<p class="sub">水系、水庫、堰壩、防洪與抽水設施查詢<span id="ver" style="opacity:.55;font-size:11px;margin-left:8px">版本 12/11 12:50</span><a class="srcl" href="https://wengweihsiang1209.github.io/tamsui-news/sources.html" target="_blank" rel="noopener" title="每項資料的提供單位、網址與更新頻率">資料來源清單 ↗</a></p>
 <div class="stats"><span><b>2,726</b>流域 km²</span><span><b>158.7</b>幹流 km</span><span><b id="st-r"></b>條溪流</span><span><b id="st-f"></b>處設施</span></div>
 <input id="q" type="search" placeholder="搜尋名稱、河川或行政區，例如：鳶山、汐止" aria-label="搜尋">
 </header>
@@ -84,7 +84,7 @@ html.wall #app{grid-template-columns:minmax(0,1fr) 400px}html.wall aside{order:2
 <div id="mapw"><button id="sbt" type="button"></button><div id="stBar"></div><div id="expFoot"></div><div id="map" role="application" aria-label="淡水河流域地圖"></div><div id="where" hidden></div>
 <div id="lg"><button id="lgb" title="收起／展開圖例">圖例與圖層</button><div id="lgc"></div></div></div>
 </div>
-<script>window.__B='12/11 12:40';(()=>{let last=0,act=Date.now();const t0=Date.now();const V=()=>document.getElementById('ver');const st=(ok,msg)=>{const v=V();if(!v)return;v.title=msg;v.dataset.ok=ok?'1':'0';v.textContent='版本 '+window.__B+(ok?'':' ⚠')};const chk=()=>{const n=Date.now();if(n-last<20000)return;last=n;fetch(location.href.split('#')[0].split('?')[0]+'?c='+n,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(t=>{const m=t.match(/window\.__B='([^']+)'/);if(!m)throw new Error('讀不到版本');if(m[1]!==window.__B)location.replace(location.href.split('#')[0].split('?')[0]+'?v='+Date.now()+'#desktop');else st(1,'已是最新，'+new Date().toLocaleTimeString('zh-TW',{hour12:false})+' 檢查')}).catch(e=>st(0,'檢查更新失敗：'+(e.message||e)+'（'+location.protocol+'）'))};setInterval(()=>{chk();if(Date.now()-t0>3600000&&Date.now()-act>600000){const u=location.href.split('#')[0].split('?')[0];if(location.protocol==='file:')location.replace(u+'?v='+Date.now()+'#desktop');else fetch(u+'?ping='+Date.now(),{cache:'no-store'}).then(r=>{if(r.ok)location.replace(u+'?v='+Date.now()+'#desktop')}).catch(()=>{})}},60000);document.addEventListener('visibilitychange',chk);addEventListener('focus',chk);addEventListener('pointerdown',()=>{act=Date.now();chk()},true);setTimeout(chk,5000)})()</script><script>if(location.hash!=='#desktop')history.replaceState(null,'','#desktop')</script><script>/* @preserve
+<script>window.__B='12/11 12:50';(()=>{let last=0,act=Date.now();const t0=Date.now();const V=()=>document.getElementById('ver');const st=(ok,msg)=>{const v=V();if(!v)return;v.title=msg;v.dataset.ok=ok?'1':'0';v.textContent='版本 '+window.__B+(ok?'':' ⚠')};const chk=()=>{const n=Date.now();if(n-last<20000)return;last=n;fetch(location.href.split('#')[0].split('?')[0]+'?c='+n,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(t=>{const m=t.match(/window\.__B='([^']+)'/);if(!m)throw new Error('讀不到版本');if(m[1]!==window.__B)location.replace(location.href.split('#')[0].split('?')[0]+'?v='+Date.now()+'#desktop');else st(1,'已是最新，'+new Date().toLocaleTimeString('zh-TW',{hour12:false})+' 檢查')}).catch(e=>st(0,'檢查更新失敗：'+(e.message||e)+'（'+location.protocol+'）'))};setInterval(()=>{chk();if(Date.now()-t0>3600000&&Date.now()-act>600000){const u=location.href.split('#')[0].split('?')[0];if(location.protocol==='file:')location.replace(u+'?v='+Date.now()+'#desktop');else fetch(u+'?ping='+Date.now(),{cache:'no-store'}).then(r=>{if(r.ok)location.replace(u+'?v='+Date.now()+'#desktop')}).catch(()=>{})}},60000);document.addEventListener('visibilitychange',chk);addEventListener('focus',chk);addEventListener('pointerdown',()=>{act=Date.now();chk()},true);setTimeout(chk,5000)})()</script><script>if(location.hash!=='#desktop')history.replaceState(null,'','#desktop')</script><script>/* @preserve
  * Leaflet 1.9.4, a JS library for interactive maps. https://leafletjs.com
  * (c) 2010-2023 Vladimir Agafonkin, (c) 2010-2011 CloudMade
  */
@@ -773,19 +773,19 @@ function rlyTownTxt(txt){const hit=G.towns.filter(t=>{if(t.ov<=.005)return false
  const cs=hit.filter(t=>txt.includes(t.c)||txt.includes(t.c.replace('臺','台'))||txt.includes(t.c.slice(0,2)));return cs[0]||hit[0]}
 function rlyTown(x){if(x.town){const t=G.towns.find(t=>t.n===x.town&&(!x.county||t.c===x.county));if(t)return t}
  if(x.lat&&x.lon){const t=townAt(+x.lat,+x.lon);if(t)return t}
- return x.kind==='news'||x.kind==='ptt'?rlyTownTxt(x.txt||''):null}
-const RKL={emic:'消防署 EMIC',news:'新聞',ptt:'PTT',rep:'共用通報'},RKC={emic:'#e5534b',news:'#58a6ff',ptt:'#a371f7',rep:'#f0a030'},RKH={emic:12,news:6,ptt:6,rep:12};
+ return x.kind==='news'||x.kind==='ptt'||x.kind==='threads'?rlyTownTxt(x.txt||''):null}
+const RKL={emic:'消防署 EMIC',news:'新聞',ptt:'PTT',rep:'共用通報',threads:'Threads'},RKC={emic:'#e5534b',news:'#58a6ff',ptt:'#a371f7',rep:'#f0a030',threads:'#ec6cb9'},RKH={emic:12,news:6,ptt:6,rep:12,threads:6};
 function rlyFresh(){const now=Date.now();const seen=new Set((LIVE&&LIVE.news||[]).map(n=>(n.title||'').slice(0,14)));
  return RLY.items.filter(x=>x.kind!=='emic'&&now-x.t<(RKH[x.kind]||6)*3600e3&&!(x.kind==='news'&&seen.has((x.txt||'').slice(0,14))))}
 function rlyToFVX(){const out=[];rlyFresh().forEach(x=>{const t=rlyTown(x);x._t=t;if(!t)return;
  out.push({town:t.n,county:t.c,off:x.kind==='emic',src:x.kind==='rep'&&x.who?`共用通報（${x.who}）`:(x.src||RKL[x.kind]),txt:(x.txt||'').slice(0,60),url:x.url||''})});FVX=out}
-function rlyLayer(){RPL.clearLayers();const G2={},PR={emic:0,rep:1,ptt:2,news:3},LB={emic:'EMIC',rep:'通報',ptt:'PTT',news:'新聞'};
+function rlyLayer(){RPL.clearLayers();const G2={},PR={emic:0,rep:1,threads:2,ptt:3,news:4},LB={emic:'EMIC',rep:'通報',threads:'Threads',ptt:'PTT',news:'新聞'};
  rlyFresh().forEach(x=>{let ll=null,n='';if(x.lat&&x.lon){ll=[+x.lat,+x.lon];const t=townAt(ll[0],ll[1]);n=t?t.c+t.n:''}else{const t=x._t||rlyTown(x);if(!t)return;ll=t.l;n=t.c+t.n}
   const k=ll.map(v=>(+v).toFixed(4)).join(',');(G2[k]=G2[k]||{ll,n,it:[]}).it.push(x)});
  Object.values(G2).forEach(g=>{const it=g.it.sort((a,b)=>PR[a.kind]-PR[b.kind]||b.t-a.t),top=it[0],tx=(top.txt||'').replace(/^［[^］]*］/,''),t=tx.length>14?tx.slice(0,14)+'…':tx;
   const html=`<div class="nb rb k-${top.kind}"><span class="nbi">${LB[top.kind]}</span><span class="nbt">${eh(t)}</span>${it.length>1?`<b class="nbn">${it.length}</b>`:''}</div>`;
   const m=L.marker(g.ll,{icon:L.divIcon({className:'nbw',html,iconSize:null,iconAnchor:[14,34]}),zIndexOffset:2100,keyboard:false,pane:'nbp'});
-  m.bindPopup(`<div class="npt">${eh(g.n||'位置')}｜${it.length} 則</div>`+it.map(x=>{const body=`<b><span class="rk" style="background:${RKC[x.kind]}">${RKL[x.kind]}</span> ${eh(x.txt||'')}</b><small>${eh(x.kind==='rep'&&x.who?'通報人：'+x.who+'｜':'')}${eh(ago(x.t))}${x.kind==='news'||x.kind==='ptt'?'｜依文中地名定位，未查證':''}</small>`;
+  m.bindPopup(`<div class="npt">${eh(g.n||'位置')}｜${it.length} 則</div>`+it.map(x=>{const body=`<b><span class="rk" style="background:${RKC[x.kind]}">${RKL[x.kind]}</span> ${eh(x.txt||'')}</b><small>${eh(x.kind==='rep'&&x.who?'通報人：'+x.who+'｜':'')}${eh(ago(x.t))}${x.kind==='news'||x.kind==='ptt'||x.kind==='threads'?'｜依文中地名定位，未查證':''}</small>`;
    return x.url?`<a class="npi" href="${eh(x.url)}" target="_blank" rel="noopener">${body}</a>`:`<div class="npi">${body}</div>`}).join(''),{className:'npop',maxWidth:320,minWidth:240,autoPanPadding:[40,40]});
   m.on('click',e=>L.DomEvent.stopPropagation(e));RPL.addLayer(m)});
 }
@@ -799,7 +799,7 @@ function rlySt(k,lbl){const s=RLY.st&&RLY.st[k];if(!s)return `<span class="rst">
  return s.ok?`<span class="rst ok" title="${eh(s.msg||'')}">${lbl} ✓ ${eh(ago(s.t))}</span>`:`<span class="rst bad" title="${eh(s.err||'')}">${lbl} ✗ 讀取失敗</span>`}
 function rlyHTML(){let h=`<div class="cat"><span class="dot" style="background:#f0a030"></span>中繼站與共用通報</div>`;
  if(!RLY.url)return h+`<p class="hint">尚未連上中繼站，新聞、PTT 與共用通報都需要先設定網址。</p><div class="dtb"><button class="pri" onclick="rpSet()">設定中繼站網址</button></div>`;
- h+=`<div class="rsts">${rlySt('news','新聞')}${rlySt('ptt','PTT')}</div>`;
+ h+=`<div class="rsts">${rlySt('news','新聞')}${rlySt('ptt','PTT')}${RLY.st&&RLY.st.threads?rlySt('threads','Threads'):''}</div>`;
  if(RLY.err)h+=`<p class="hint" style="color:#ff7b72">中繼站連線失敗：${eh(RLY.err)}</p>`;
  h+=`<div class="dtb"><button class="pri" onclick="rpOpen()">＋ 新增淹水通報</button><button onclick="rlyPoll()">重新整理</button><button onclick="rpSet()">設定</button></div>`;
  const it=rlyFresh().sort((a,b)=>b.t-a.t),me=lsg('tsWho');

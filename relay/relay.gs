@@ -18,6 +18,7 @@ const CFG = {
   newsQuery: '(淹水 OR 積水 OR 水淹) (臺北 OR 台北 OR 新北 OR 基隆 OR 桃園)',
   pttBoards: ['Gossiping'],                               // 要搜尋的 PTT 看板
   pttWords: ['淹水', '積水'],
+  threadsWords: ['淹水', '積水', '水淹'],                 // Threads 關鍵字（需 THREADS_TOKEN）
   keepHours: 48,                                          // 試算表保留多久
   serveHours: 24,                                         // 地圖讀取多久內的資料
   freshHours: 12                                          // 新聞、PTT 只收多久內發布的
@@ -130,6 +131,52 @@ function runNews() {
   });
 }
 
+// ===== Threads（官方 API）=====
+// 指令碼屬性需設定 THREADS_TOKEN（長效權杖）。未通過 threads_keyword_search 審查前，
+// Meta 只會回傳「自己帳號」的貼文；通過後才會搜尋公開貼文，程式不用改。
+function runThreads() {
+  track_('threads', () => {
+    const tok = PropertiesService.getScriptProperties().getProperty('THREADS_TOKEN');
+    if (!tok) throw new Error('尚未設定 THREADS_TOKEN');
+    const lim = Date.now() - CFG.freshHours * 3600e3, out = [];
+    CFG.threadsWords.forEach(w => {
+      const u = 'https://graph.threads.net/v1.0/keyword_search?q=' + encodeURIComponent(w) +
+        '&search_type=RECENT&fields=id,text,permalink,timestamp,username&access_token=' + encodeURIComponent(tok);
+      const r = UrlFetchApp.fetch(u, { muteHttpExceptions: true });
+      if (r.getResponseCode() !== 200) throw new Error('HTTP ' + r.getResponseCode() + ' ' + r.getContentText().slice(0, 100));
+      (JSON.parse(r.getContentText()).data || []).forEach(p => {
+        const t = Date.parse(p.timestamp || ''), txt = p.text || '';
+        if (!t || t < lim || !FLOODW.test(txt)) return;
+        out.push({ id: 'threads:' + p.id, t: t, src: 'Threads', kind: 'threads', county: '', town: '', lat: '', lon: '', txt: txt.slice(0, 160), url: p.permalink || '', off: 0, who: '' });
+      });
+    });
+    add_(out);
+    return out.length + ' 則';
+  });
+}
+
+// 長效權杖約 60 天到期；每週自動延長一次
+function refreshThreadsToken() {
+  track_('threads_token', () => {
+    const p = PropertiesService.getScriptProperties(), tok = p.getProperty('THREADS_TOKEN');
+    if (!tok) throw new Error('尚未設定 THREADS_TOKEN');
+    const r = UrlFetchApp.fetch('https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=' + encodeURIComponent(tok), { muteHttpExceptions: true });
+    if (r.getResponseCode() !== 200) throw new Error('HTTP ' + r.getResponseCode() + ' ' + r.getContentText().slice(0, 100));
+    const j = JSON.parse(r.getContentText());
+    p.setProperty('THREADS_TOKEN', j.access_token);
+    return '已延長，約 ' + Math.round((j.expires_in || 0) / 86400) + ' 天後到期';
+  });
+}
+
+// 設定好 THREADS_TOKEN 後執行一次：加入 Threads 排程
+function setupThreads() {
+  ScriptApp.getProjectTriggers().filter(t => ['runThreads', 'refreshThreadsToken'].indexOf(t.getHandlerFunction()) >= 0).forEach(t => ScriptApp.deleteTrigger(t));
+  ScriptApp.newTrigger('runThreads').timeBased().everyMinutes(10).create();
+  ScriptApp.newTrigger('refreshThreadsToken').timeBased().everyDays(7).create();
+  runThreads();
+  Logger.log(JSON.stringify(status_()));
+}
+
 // ===== PTT =====
 function runPTT() {
   track_('ptt', () => {
@@ -183,7 +230,7 @@ function track_(k, fn) {
 }
 function status_() {
   const p = PropertiesService.getScriptProperties(), o = {};
-  ['emic', 'news', 'ptt'].forEach(k => { try { o[k] = JSON.parse(p.getProperty('st_' + k) || 'null'); } catch (e) { o[k] = null; } });
+  ['emic', 'news', 'ptt', 'threads', 'threads_token'].forEach(k => { try { o[k] = JSON.parse(p.getProperty('st_' + k) || 'null'); } catch (e) { o[k] = null; } });
   return o;
 }
 function code_() { return PropertiesService.getScriptProperties().getProperty('CODE') || ''; }
