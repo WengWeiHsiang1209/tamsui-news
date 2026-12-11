@@ -67,12 +67,13 @@ html.wall #app{grid-template-columns:minmax(0,1fr) 400px}html.wall aside{order:2
 .fph{margin:10px 0 12px}.fph img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px;background:rgba(139,148,158,.12)}.fph figcaption{font-size:11px;color:var(--mu,#8b949e);margin-top:4px}
 .srcl{display:inline-block;margin-left:10px;font-size:11.5px;padding:1px 9px;border:1px solid rgba(88,166,255,.45);border-radius:10px;color:#58a6ff;text-decoration:none;vertical-align:1px}.srcl:hover{background:rgba(88,166,255,.15)}
 .nb.rb.k-emic{border-color:#e5534b}.nb.rb.k-emic::after{border-top-color:#e5534b}.nb.rb.k-emic .nbi{background:#e5534b}.nb.rb.k-rep{border-color:#f0a030}.nb.rb.k-rep::after{border-top-color:#f0a030}.nb.rb.k-rep .nbi{background:#f0a030;color:#0d1117}.nb.rb.k-ptt{border-color:#a371f7}.nb.rb.k-ptt::after{border-top-color:#a371f7}.nb.rb.k-ptt .nbi{background:#a371f7}.nb.rb.k-news{border-color:#5da4e6}.npi .rk{vertical-align:1px;margin-right:2px}
+:root{--soc:#a371f7}
 </style>
 <div id="app">
 <aside>
 <header>
 <h1>淡水河流域水利圖</h1>
-<p class="sub">水系、水庫、堰壩、防洪與抽水設施查詢<span id="ver" style="opacity:.55;font-size:11px;margin-left:8px">版本 12/11 12:00</span><a class="srcl" href="https://wengweihsiang1209.github.io/tamsui-news/sources.html" target="_blank" rel="noopener" title="每項資料的提供單位、網址與更新頻率">資料來源清單 ↗</a></p>
+<p class="sub">水系、水庫、堰壩、防洪與抽水設施查詢<span id="ver" style="opacity:.55;font-size:11px;margin-left:8px">版本 12/11 12:10</span><a class="srcl" href="https://wengweihsiang1209.github.io/tamsui-news/sources.html" target="_blank" rel="noopener" title="每項資料的提供單位、網址與更新頻率">資料來源清單 ↗</a></p>
 <div class="stats"><span><b>2,726</b>流域 km²</span><span><b>158.7</b>幹流 km</span><span><b id="st-r"></b>條溪流</span><span><b id="st-f"></b>處設施</span></div>
 <input id="q" type="search" placeholder="搜尋名稱、河川或行政區，例如：鳶山、汐止" aria-label="搜尋">
 </header>
@@ -82,7 +83,7 @@ html.wall #app{grid-template-columns:minmax(0,1fr) 400px}html.wall aside{order:2
 <div id="mapw"><button id="sbt" type="button"></button><div id="stBar"></div><div id="expFoot"></div><div id="map" role="application" aria-label="淡水河流域地圖"></div><div id="where" hidden></div>
 <div id="lg"><button id="lgb" title="收起／展開圖例">圖例與圖層</button><div id="lgc"></div></div></div>
 </div>
-<script>window.__B='12/11 12:00';(()=>{let last=0,act=Date.now();const t0=Date.now();const V=()=>document.getElementById('ver');const st=(ok,msg)=>{const v=V();if(!v)return;v.title=msg;v.dataset.ok=ok?'1':'0';v.textContent='版本 '+window.__B+(ok?'':' ⚠')};const chk=()=>{const n=Date.now();if(n-last<20000)return;last=n;fetch(location.href.split('#')[0].split('?')[0]+'?c='+n,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(t=>{const m=t.match(/window\.__B='([^']+)'/);if(!m)throw new Error('讀不到版本');if(m[1]!==window.__B)location.replace(location.href.split('#')[0].split('?')[0]+'?v='+Date.now()+'#desktop');else st(1,'已是最新，'+new Date().toLocaleTimeString('zh-TW',{hour12:false})+' 檢查')}).catch(e=>st(0,'檢查更新失敗：'+(e.message||e)+'（'+location.protocol+'）'))};setInterval(()=>{chk();if(Date.now()-t0>3600000&&Date.now()-act>600000){const u=location.href.split('#')[0].split('?')[0];if(location.protocol==='file:')location.replace(u+'?v='+Date.now()+'#desktop');else fetch(u+'?ping='+Date.now(),{cache:'no-store'}).then(r=>{if(r.ok)location.replace(u+'?v='+Date.now()+'#desktop')}).catch(()=>{})}},60000);document.addEventListener('visibilitychange',chk);addEventListener('focus',chk);addEventListener('pointerdown',()=>{act=Date.now();chk()},true);setTimeout(chk,5000)})()</script><script>if(location.hash!=='#desktop')history.replaceState(null,'','#desktop')</script><script>/* @preserve
+<script>window.__B='12/11 12:10';(()=>{let last=0,act=Date.now();const t0=Date.now();const V=()=>document.getElementById('ver');const st=(ok,msg)=>{const v=V();if(!v)return;v.title=msg;v.dataset.ok=ok?'1':'0';v.textContent='版本 '+window.__B+(ok?'':' ⚠')};const chk=()=>{const n=Date.now();if(n-last<20000)return;last=n;fetch(location.href.split('#')[0].split('?')[0]+'?c='+n,{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.text()}).then(t=>{const m=t.match(/window\.__B='([^']+)'/);if(!m)throw new Error('讀不到版本');if(m[1]!==window.__B)location.replace(location.href.split('#')[0].split('?')[0]+'?v='+Date.now()+'#desktop');else st(1,'已是最新，'+new Date().toLocaleTimeString('zh-TW',{hour12:false})+' 檢查')}).catch(e=>st(0,'檢查更新失敗：'+(e.message||e)+'（'+location.protocol+'）'))};setInterval(()=>{chk();if(Date.now()-t0>3600000&&Date.now()-act>600000){const u=location.href.split('#')[0].split('?')[0];if(location.protocol==='file:')location.replace(u+'?v='+Date.now()+'#desktop');else fetch(u+'?ping='+Date.now(),{cache:'no-store'}).then(r=>{if(r.ok)location.replace(u+'?v='+Date.now()+'#desktop')}).catch(()=>{})}},60000);document.addEventListener('visibilitychange',chk);addEventListener('focus',chk);addEventListener('pointerdown',()=>{act=Date.now();chk()},true);setTimeout(chk,5000)})()</script><script>if(location.hash!=='#desktop')history.replaceState(null,'','#desktop')</script><script>/* @preserve
  * Leaflet 1.9.4, a JS library for interactive maps. https://leafletjs.com
  * (c) 2010-2023 Vladimir Agafonkin, (c) 2010-2011 CloudMade
  */
@@ -378,7 +379,7 @@ const AGZ=11;let aggOn=null;const SBI=(p)=>{const i=C.sb.findIndex(c=>inPoly(p[0
 function aggBadge(i,html,col,tip){const c=C.sb[i];const m=L.marker(c.l,{icon:L.divIcon({className:'agg-m',html:`<div class="agg" style="--ac:${col}" title="${esc(tip)}">${html}</div>`,iconSize:null}),pane:'nbp',zIndexOffset:500});m.on('click',e=>{L.DomEvent.stop(e);map.flyToBounds(L.latLngBounds(c.r),{padding:[20,20],duration:.7})});return m}
 function aggApply(){const on=map.getZoom()<AGZ;if(on===aggOn)return;aggOn=on;if(typeof drawRain==='function'&&RN.length)drawRain()}
 map.on('zoomend',aggApply);
-const LG=[['#','即時'],['wl','河川水位站（警戒）','--wl0'],['rain','雨量站','--rain'],['radar','雷達回波（哪裡在下雨）','--rad'],['fs','淹水感測器','--fs'],['tide','淡水河口潮位','--tide'],['news','新聞泡泡','--dh'],['#','設施'],['reservoir','水庫','--res'],['weir','堰壩','--weir'],['flood','防洪與分洪','--flood'],['tp','臺北市抽水站','--pump'],['gov','水利機關','--gov'],['#','背景'],['@cm'],['admin','行政區界（放大顯示鄉鎮）'],['ws','水庫蓄水範圍','--water'],['fl','淹水熱區（歷年災點）','--fl3']];
+const LG=[['#','即時'],['wl','河川水位站（警戒）','--wl0'],['rain','雨量站','--rain'],['radar','雷達回波（哪裡在下雨）','--rad'],['fs','淹水感測器','--fs'],['tide','淡水河口潮位','--tide'],['news','新聞泡泡','--dh'],['social','社群泡泡（EMIC、通報、PTT）','--soc'],['#','設施'],['reservoir','水庫','--res'],['weir','堰壩','--weir'],['flood','防洪與分洪','--flood'],['tp','臺北市抽水站','--pump'],['gov','水利機關','--gov'],['#','背景'],['@cm'],['admin','行政區界（放大顯示鄉鎮）'],['ws','水庫蓄水範圍','--water'],['fl','淹水熱區（歷年災點）','--fl3']];
 $('#lgc').innerHTML=`<div class="rvr">`+MAIN.map(m=>`<span><i style="background:var(${GC[m]})"></i>${m==='淡水河'?'淡水河':m}</span>`).join('')+`</div>`+LG.map(([k,t,c])=>k==='#'?`<div class="h">${t}</div>`:k==='@cm'?`<div class="cml">集水區　<select id="cmSel" aria-label="集水區圖層" style="width:100%;font:inherit;font-size:12px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:2px"><option value="cty">縣市（6）</option><option value="sb">流域分區（8）</option><option value="rs">水庫集水區（12）</option><option value="wt">子集水區（76）</option><option value="tc">臺北下水道集水區（78）</option><option value="none">不顯示</option></select></div>`:`<label><input type="checkbox" data-l="${k}" checked>${c?(GLY[k]?`<span class="lgi${k==='gov'||k==='tp'?' sq':''}" style="--c:var(${c})">${icoSvg(k,11)}</span>`:`<span class="dot" style="background:var(${c})"></span>`):''}${t}</label>`).join('');
 {const lb=$('#lgc input[data-l=fl]').closest('label');const d=document.createElement('div');d.className='flk';d.innerHTML=`<div class="flr">${[1,2,3,4].map(i=>`<i style="background:var(--fl${i})"></i>`).join('')}</div><div class="flt"><span>1</span><span>2–3</span><span>4–9</span><span>10+</span></div><div class="fln">每格約 500 m，數字是 2021–2025 年格內的淹水通報點數。顏色越深＝越常淹。點方格看細節。</div>`;lb.after(d);const t=()=>d.hidden=!$('#lgc input[data-l=fl]').checked;$('#lgc input[data-l=fl]').addEventListener('change',t);const lw=$('#lgc input[data-l=wl]').closest('label');const w=document.createElement('div');w.className='wlk';w.innerHTML=[['--wl1','一級'],['--wl2','二級'],['--wl3','三級'],['--wl0','正常'],['--wlx','無資料']].map(([c,t])=>`<span><i style="background:var(${c})"></i>${t}</span>`).join('');lw.after(w);const t2=()=>w.hidden=!$('#lgc input[data-l=wl]').checked;$('#lgc input[data-l=wl]').addEventListener('change',t2);t2()}
 {const hb=[...document.querySelectorAll('#lgc .h')].find(e=>e.textContent==='底圖');if(false){const s=document.createElement('select');s.id='baseSel';s.setAttribute('aria-label','底圖樣式');s.innerHTML='<option value="dark">深色地形</option><option value="photo">航照影像（看得出城鄉）</option>';hb.after(s);s.addEventListener('change',e=>{e.stopPropagation();setBase(s.value)})}
@@ -463,8 +464,8 @@ function drawNews(){L_.news.clearLayers();if(!LIVE)return;const groups={};
   m.on('click',e=>L.DomEvent.stop(e));m.addTo(L_.news)})}
 
 // ---- modes ----
-const MODES={normal:{on:['terrain','admin','ws','reservoir','weir','flood','tp','gov','tide'],off:['news','fl','wl','radar','rain','fs'],cm:'cty',ter:.6,tab:'fac'},
- live:{on:['terrain','admin','flood','tp','reservoir','ws','news','wl','radar','rain','fs','tide'],off:['weir','gov','fl'],cm:'none',ter:.32,tab:'live'}};
+const MODES={normal:{on:['terrain','admin','ws','reservoir','weir','flood','tp','gov','tide'],off:['news','fl','wl','radar','rain','fs','social'],cm:'cty',ter:.6,tab:'fac'},
+ live:{on:['terrain','admin','flood','tp','reservoir','ws','news','wl','radar','rain','fs','tide'],off:['weir','gov','fl','social'],cm:'none',ter:.32,tab:'live'}};
 let MODE='normal';
 function setLayerOn(k,on){const cb=document.querySelector(`#lgc input[data-l="${k}"]`);if(!L_[k])return;if(!cb){on?map.addLayer(L_[k]):map.removeLayer(L_[k]);return}if(cb.checked!==on){cb.checked=on;cb.dispatchEvent(new Event('change',{bubbles:true}))}}
 function setMode(m,manual){const M=MODES[m];if(!M)return;MODE=m;M.on.forEach(k=>setLayerOn(k,true));M.off.forEach(k=>setLayerOn(k,false));if(typeof BASE!=='undefined'&&BASE!=='dark')setLayerOn('terrain',false);
@@ -660,7 +661,7 @@ function endTour(silent){['tourBg','tourHole','tourTip'].forEach(i=>{const e=doc
 setTimeout(()=>{let seen=0;try{seen=+localStorage.getItem('tsTour')||0}catch(e){}if(!seen&&!/exp=/.test(location.hash))startTour()},1800);
 
 // ================= 值勤模式 =================
-MODES.duty={on:['terrain','admin','wl','rain','radar','fs','tide','news'],off:['ws','reservoir','weir','flood','tp','gov','fl'],cm:'none',ter:.32,tab:'duty'};
+MODES.duty={on:['terrain','admin','wl','rain','radar','fs','tide','news','social'],off:['ws','reservoir','weir','flood','tp','gov','fl'],cm:'none',ter:.32,tab:'duty'};
 const DUTY={prev:'normal',since:0,af:true,afI:0,lastUser:0};try{const d=JSON.parse(localStorage.getItem('tsDuty')||'{}');if(d.since)Object.assign(DUTY,d)}catch(e){}
 function dutySave(){try{localStorage.setItem('tsDuty',JSON.stringify({prev:DUTY.prev,since:DUTY.since,af:DUTY.af}))}catch(e){}}
 function goMode(m){if(m===MODE)return;if(m==='duty'){toggleDuty();return}if(MODE==='duty'){dlog('sys','結束值勤');DUTY.since=0;dutySave()}setMode(m,true);try{localStorage.setItem('tsModeManual',String(Date.now()))}catch(e){}dutyUI()}
@@ -762,7 +763,7 @@ function sqHTML(){const tw=sqTowns();const k=SQK||'';
  `<div class="sql">${sqLinks(k).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join('')}</div><p class="note">搜尋「${esc(k?k+' 淹水':'淹水 積水 臺北 新北')}」。行政區按鈕依目前雨量、淹水感測器與查證結果自動排序。會用你自己的瀏覽器和帳號開啟，Facebook 與 Threads 需要先登入；看到可信的消息，請打開原文確認時間與地點。</p>`}
 // ---- 中繼站：EMIC、新聞、PTT、共用通報 ----
 const RELAY_DEFAULT='';
-let RLY={url:'',items:[],st:null,t:0,err:'',need:false,busy:false},RPICK=false,RPOS=null,RPL=L.layerGroup();
+let RLY={url:'',items:[],st:null,t:0,err:'',need:false,busy:false},RPICK=false,RPOS=null,RPL=L.layerGroup();L_.social=RPL;
 try{RLY.url=localStorage.getItem('tsRelay')||RELAY_DEFAULT}catch(e){RLY.url=RELAY_DEFAULT}
 const eh=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const lsg=(k,d='')=>{try{return localStorage.getItem(k)||d}catch(e){return d}},lss=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
@@ -786,13 +787,13 @@ function rlyLayer(){RPL.clearLayers();const G2={},PR={emic:0,rep:1,ptt:2,news:3}
   m.bindPopup(`<div class="npt">${eh(g.n||'位置')}｜${it.length} 則</div>`+it.map(x=>{const body=`<b><span class="rk" style="background:${RKC[x.kind]}">${RKL[x.kind]}</span> ${eh(x.txt||'')}</b><small>${eh(x.kind==='rep'&&x.who?'通報人：'+x.who+'｜':'')}${eh(ago(x.t))}${x.kind==='news'||x.kind==='ptt'?'｜依文中地名定位，未查證':''}</small>`;
    return x.url?`<a class="npi" href="${eh(x.url)}" target="_blank" rel="noopener">${body}</a>`:`<div class="npi">${body}</div>`}).join(''),{className:'npop',maxWidth:320,minWidth:240,autoPanPadding:[40,40]});
   m.on('click',e=>L.DomEvent.stopPropagation(e));RPL.addLayer(m)});
- if(MODE==='duty'){if(!map.hasLayer(RPL))map.addLayer(RPL)}else if(map.hasLayer(RPL))map.removeLayer(RPL)}
+}
 async function rlyPoll(){if(!RLY.url||RLY.busy)return;RLY.busy=true;
  try{const r=await fetch(RLY.url+(RLY.url.includes('?')?'&':'?')+'_='+Date.now());const j=await r.json();if(!j.ok)throw new Error(j.err||'回應錯誤');
   RLY.items=j.items||[];RLY.st=j.status||null;RLY.need=!!j.needCode;RLY.err='';RLY.t=Date.now();rlyToFVX();rlyLayer()}
  catch(e){RLY.err=String(e.message||e).slice(0,80);RLY.t=Date.now()}finally{RLY.busy=false}
  if(MODE==='duty')render()}
-setInterval(()=>{if(MODE==='duty'){if(Date.now()-RLY.t>110e3)rlyPoll()}rlyLayer()},20e3);setTimeout(rlyPoll,1500);
+setInterval(()=>{if(MODE==='duty'||map.hasLayer(RPL)){if(Date.now()-RLY.t>110e3)rlyPoll()}rlyLayer()},20e3);map.on('layeradd',e=>{if(e.layer===RPL&&Date.now()-RLY.t>110e3)rlyPoll()});setLayerOn('social',!!(MODES[MODE]&&MODES[MODE].on.includes('social')));setTimeout(rlyPoll,1500);
 function rlySt(k,lbl){const s=RLY.st&&RLY.st[k];if(!s)return `<span class="rst">${lbl} －</span>`;
  return s.ok?`<span class="rst ok" title="${eh(s.msg||'')}">${lbl} ✓ ${eh(ago(s.t))}</span>`:`<span class="rst bad" title="${eh(s.err||'')}">${lbl} ✗ 讀取失敗</span>`}
 function rlyHTML(){let h=`<div class="cat"><span class="dot" style="background:#f0a030"></span>中繼站與共用通報</div>`;
