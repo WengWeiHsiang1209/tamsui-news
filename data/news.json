@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-11T08:17+08:00",
+ "updated": "2026-12-12T00:29+08:00",
  "alerts": [
+  {
+   "title": "降雨",
+   "summary": "華南雲雨區影響，今(11)日基隆北海岸有局部大雨發生的機率，請注意瞬間大雨。",
+   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612111023.cap",
+   "source": "中央氣象署",
+   "time": "2026-12-11T10:23+08:00"
+  },
   {
    "title": "降雨",
    "summary": "東北季風影響，今(11)日基隆北海岸、宜蘭、花蓮及蘭嶼有局部大雨發生的機率，請注意瞬間大雨。",
@@ -42,133 +49,62 @@
    "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612100432.cap",
    "source": "中央氣象署",
    "time": "2026-12-10T04:32+08:00"
-  },
-  {
-   "title": "降雨",
-   "summary": "東北季風影響，今(9日)晚至明(10)日基隆北海岸有局部大雨發生的機率，請注意。",
-   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612092041.cap",
-   "source": "中央氣象署",
-   "time": "2026-12-09T20:41+08:00"
   }
  ],
  "news": [
   {
+   "title": "中央氣象署：基隆北海岸大雨特報！今晨最低新北溫富貴角15.5°C",
+   "link": "https://www.nownews.com/amp/news/6899957",
+   "source": "NOWnews今日新聞",
+   "time": "2026-12-11T11:08+08:00",
+   "places": [
+    "新北",
+    "基隆"
+   ],
+   "checked": true
+  },
+  {
+   "title": "華南雲雨區影響！基隆、新北大雨特報 一路下到晚上",
+   "link": "https://life.tw/article/%E8%8F%AF%E5%8D%97%E9%9B%B2%E9%9B%A8%E5%8D%80%E5%BD%B1%E9%9F%BF-%E5%9F%BA%E9%9A%86-%E6%96%B0%E5%8C%97%E5%A4%A7%E9%9B%A8%E7%89%B9%E5%A0%B1-%E4%B8%80%E8%B7%AF%E4%B8%8B%E5%88%B0%E6%99%9A%E4%B8%8A-3259453",
+   "source": "LIFE 生活網",
+   "time": "2026-12-11T11:04+08:00",
+   "places": [
+    "新北",
+    "基隆"
+   ],
+   "checked": true
+  },
+  {
+   "title": "華南雲雨區影響大雨開轟至晚上 基隆北海岸注意瞬間大雨",
+   "link": "https://udn.com/news/amp/story/7266/9933831",
+   "source": "UDN",
+   "time": "2026-12-11T10:43+08:00",
+   "places": [
+    "基隆"
+   ],
+   "checked": true
+  },
+  {
+   "title": "基隆北海岸宜花發布大雨特報 吳德榮：北台灣濕涼 東北季風接力「3天一波」",
+   "link": "https://tw.news.yahoo.com/%E5%9F%BA%E9%9A%86%E5%8C%97%E6%B5%B7%E5%B2%B8%E5%AE%9C%E8%8A%B1%E7%99%BC%E5%B8%83%E5%A4%A7%E9%9B%A8%E7%89%B9%E5%A0%B1-%E5%90%B3%E5%BE%B7%E6%A6%AE%EF%BC%9A%E5%8C%97%E5%8F%B0%E7%81%A3%E6%BF%95%E6%B6%BC-%E6%9D%B1%E5%8C%97%E5%AD%A3%E9%A2%A8%E6%8E%A5%E5%8A%9B%E3%80%8C3%E5%A4%A9%E4%B8%80%E6%B3%A2%E3%80%8D-003840085.html",
+   "source": "Yahoo新聞",
+   "time": "2026-12-11T08:38+08:00",
+   "places": [
+    "基隆"
+   ],
+   "checked": true
+  },
+  {
    "title": "新北今晨15.5度！北、東局部大雨「再下兩天」 週日短暫回暖又變天",
-   "link": "https://tw.news.yahoo.com/%E6%96%B0%E5%8C%97%E4%BB%8A%E6%99%A815-5%E5%BA%A6-%E5%8C%97-%E6%9D%B1%E5%B1%80%E9%83%A8%E5%A4%A7%E9%9B%A8-%E5%86%8D%E4%B8%8B%E5%85%A9%E5%A4%A9-234353653.html",
-   "source": "Yahoo新聞",
-   "time": "2026-12-11T07:43+08:00",
+   "link": "https://news.wearn.com/c2165504.html",
+   "source": "聚財網",
+   "time": "2026-12-11T08:01+08:00",
    "places": [
     "新北"
    ],
-   "checked": true
-  },
-  {
-   "title": "最冷時間未到！ 「新北、基隆」發大雨特報｜#鏡新聞",
-   "link": "https://tw.news.yahoo.com/%E6%9C%80%E5%86%B7%E6%99%82%E9%96%93%E6%9C%AA%E5%88%B0-%E6%96%B0%E5%8C%97-%E5%9F%BA%E9%9A%86-%E7%99%BC%E5%A4%A7%E9%9B%A8%E7%89%B9%E5%A0%B1-%E9%8F%A1%E6%96%B0%E8%81%9E-123016436.html",
-   "source": "Yahoo新聞",
-   "time": "2026-12-10T20:30+08:00",
-   "places": [
-    "新北",
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "基隆、新北、宜蘭5縣市大雨特報 一路下到明天",
-   "link": "https://news.ltn.com.tw/news/life/breakingnews/5669379",
-   "source": "自由時報",
-   "time": "2026-12-10T19:56+08:00",
-   "places": [
-    "新北",
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "東北季風影響　新北等5縣市防大雨",
-   "link": "https://money.udn.com/money/story/122328/9932848?from=edn_related_storybottom",
-   "source": "經濟日報",
-   "time": "2026-12-10T19:31+08:00",
-   "places": [
-    "新北"
-   ],
-   "checked": true
-  },
-  {
-   "title": "基隆北海岸、宜花11日防大雨 下週北部與東北部低溫探16度",
-   "link": "https://www.cna.com.tw/news/ahel/202612100250.aspx",
-   "source": "中央社 CNA",
-   "time": "2026-12-10T17:38+08:00",
-   "places": [
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "出門帶傘！全台降雨機率高、基隆北海岸防大雨 北部濕涼低溫探19度",
-   "link": "https://www.4gtv.tv/article/2026121008000001",
-   "source": "四季線上4gTV",
-   "time": "2026-12-10T15:52+08:00",
-   "places": [
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "天氣／雨彈狂炸！基隆北海岸大雨特報 雨勢持續至明天",
-   "link": "https://news.tvbs.com.tw/life/4063354",
-   "source": "TVBS新聞",
-   "time": "2026-12-10T11:16+08:00",
-   "places": [
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "天氣／基隆新北大雨特報！北台灣濕涼南部暖熱 下週一再探15度",
-   "link": "https://news.tvbs.com.tw/life/4063270",
-   "source": "TVBS新聞",
-   "time": "2026-12-10T08:47+08:00",
-   "places": [
-    "新北",
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "北台灣整日濕涼 基隆北海岸防大雨 吳德榮：未來一周3波東北季風",
-   "link": "https://tw.news.yahoo.com/%E5%8C%97%E5%8F%B0%E7%81%A3%E6%95%B4%E6%97%A5%E6%BF%95%E6%B6%BC-%E5%9F%BA%E9%9A%86%E5%8C%97%E6%B5%B7%E5%B2%B8%E9%98%B2%E5%A4%A7%E9%9B%A8-%E5%90%B3%E5%BE%B7%E6%A6%AE%EF%BC%9A%E6%9C%AA%E4%BE%86%E4%B8%80%E5%91%A83%E6%B3%A2%E6%9D%B1%E5%8C%97%E5%AD%A3%E9%A2%A8-003035996.html",
-   "source": "Yahoo新聞",
-   "time": "2026-12-10T08:30+08:00",
-   "places": [
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "基隆北海岸防大雨　吳德榮：未來一週3波東北季風接力",
-   "link": "https://money.udn.com/money/story/5648/9931126?from=udnamp-referralnews_ch1001artbottom",
-   "source": "經濟日報",
-   "time": "2026-12-10T08:30+08:00",
-   "places": [
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "基隆北海岸防大雨吳德榮：未來一週3波東北季風接力| 生活",
-   "link": "https://www.cna.com.tw/news/ahel/202612100026.aspx",
-   "source": "中央社 CNA",
-   "time": "2026-12-10T08:19+08:00",
-   "places": [
-    "基隆"
-   ],
-   "checked": true
+   "checked": false
   }
  ],
- "dropped_old": 1,
- "errors": [
-  "Google 新聞「(石門水庫 OR 翡翠水庫 OR 員山子分洪)」：HTTP Error 429: Too Many Requests",
-  "Google 新聞「(颱風 OR 豪雨特報) (北部 OR 台北 OR 新北)」：HTTP Error 429: Too Many Requests"
- ]
+ "dropped_old": 2,
+ "errors": []
 }
