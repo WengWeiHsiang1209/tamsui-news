@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:29+08:00",
+ "updated": "2026-12-12T16:47+08:00",
  "alerts": [
   {
    "title": "降雨",
@@ -21,86 +21,46 @@
    "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612101917.cap",
    "source": "中央氣象署",
    "time": "2026-12-10T19:17+08:00"
-  },
-  {
-   "title": "降雨",
-   "summary": "東北季風影響及華南雲雨區東移，易有短延時強降雨，今(10)日基隆北海岸及蘭嶼有局部大雨發生的機率，請注意。",
-   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612101301.cap",
-   "source": "中央氣象署",
-   "time": "2026-12-10T13:01+08:00"
-  },
-  {
-   "title": "降雨",
-   "summary": "東北季風影響及華南雲雨區東移，易有短延時強降雨，今(10)日基隆北海岸及蘭嶼有局部大雨發生的機率，請注意。",
-   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612101257.cap",
-   "source": "中央氣象署",
-   "time": "2026-12-10T12:57+08:00"
-  },
-  {
-   "title": "降雨",
-   "summary": "東北季風影響及華南雲雨區東移，今(10)日基隆北海岸有局部大雨發生的機率，請注意。",
-   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612101107.cap",
-   "source": "中央氣象署",
-   "time": "2026-12-10T11:07+08:00"
-  },
-  {
-   "title": "降雨",
-   "summary": "東北季風影響，今(10)日基隆北海岸有局部大雨發生的機率，請注意。",
-   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612100432.cap",
-   "source": "中央氣象署",
-   "time": "2026-12-10T04:32+08:00"
   }
  ],
  "news": [
   {
-   "title": "中央氣象署：基隆北海岸大雨特報！今晨最低新北溫富貴角15.5°C",
-   "link": "https://www.nownews.com/amp/news/6899957",
-   "source": "NOWnews今日新聞",
-   "time": "2026-12-11T11:08+08:00",
-   "places": [
-    "新北",
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "華南雲雨區影響！基隆、新北大雨特報 一路下到晚上",
-   "link": "https://life.tw/article/%E8%8F%AF%E5%8D%97%E9%9B%B2%E9%9B%A8%E5%8D%80%E5%BD%B1%E9%9F%BF-%E5%9F%BA%E9%9A%86-%E6%96%B0%E5%8C%97%E5%A4%A7%E9%9B%A8%E7%89%B9%E5%A0%B1-%E4%B8%80%E8%B7%AF%E4%B8%8B%E5%88%B0%E6%99%9A%E4%B8%8A-3259453",
-   "source": "LIFE 生活網",
-   "time": "2026-12-11T11:04+08:00",
-   "places": [
-    "新北",
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "華南雲雨區影響大雨開轟至晚上 基隆北海岸注意瞬間大雨",
-   "link": "https://udn.com/news/amp/story/7266/9933831",
-   "source": "UDN",
-   "time": "2026-12-11T10:43+08:00",
-   "places": [
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "基隆北海岸宜花發布大雨特報 吳德榮：北台灣濕涼 東北季風接力「3天一波」",
-   "link": "https://tw.news.yahoo.com/%E5%9F%BA%E9%9A%86%E5%8C%97%E6%B5%B7%E5%B2%B8%E5%AE%9C%E8%8A%B1%E7%99%BC%E5%B8%83%E5%A4%A7%E9%9B%A8%E7%89%B9%E5%A0%B1-%E5%90%B3%E5%BE%B7%E6%A6%AE%EF%BC%9A%E5%8C%97%E5%8F%B0%E7%81%A3%E6%BF%95%E6%B6%BC-%E6%9D%B1%E5%8C%97%E5%AD%A3%E9%A2%A8%E6%8E%A5%E5%8A%9B%E3%80%8C3%E5%A4%A9%E4%B8%80%E6%B3%A2%E3%80%8D-003840085.html",
-   "source": "Yahoo新聞",
-   "time": "2026-12-11T08:38+08:00",
-   "places": [
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "新北今晨15.5度！北、東局部大雨「再下兩天」 週日短暫回暖又變天",
-   "link": "https://news.wearn.com/c2165504.html",
-   "source": "聚財網",
-   "time": "2026-12-11T08:01+08:00",
+   "title": "影音/20261212午後雨區擴大 新北宜蘭大雨豪雨特報",
+   "link": "https://www.thehubnews.net/archives/694808",
+   "source": "新頭條",
+   "time": "2026-12-12T16:04+08:00",
    "places": [
     "新北"
+   ],
+   "checked": true
+  },
+  {
+   "title": "北台溫升迎風面有雨 基隆北海岸、宜花大雨",
+   "link": "https://www.taiwanhot.net/news/1156902/%E5%8C%97%E5%8F%B0%E6%BA%AB%E5%8D%87%E8%BF%8E%E9%A2%A8%E9%9D%A2%E6%9C%89%E9%9B%A8+%E5%9F%BA%E9%9A%86%E5%8C%97%E6%B5%B7%E5%B2%B8%E3%80%81%E5%AE%9C%E8%8A%B1%E5%A4%A7%E9%9B%A8",
+   "source": "台灣好新聞",
+   "time": "2026-12-12T10:47+08:00",
+   "places": [
+    "基隆"
+   ],
+   "checked": false
+  },
+  {
+   "title": "宜蘭豪雨特報持續 新北北海岸新增大雨警戒",
+   "link": "https://n.yam.com/Article/20261212450837",
+   "source": "蕃新聞",
+   "time": "2026-12-12T08:27+08:00",
+   "places": [
+    "新北"
+   ],
+   "checked": true
+  },
+  {
+   "title": "天氣預報／北部回溫 基隆北海岸宜花大雨",
+   "link": "https://www.rti.org.tw/news?uid=3&pid=1057060",
+   "source": "Rti 中央廣播電臺",
+   "time": "2026-12-12T07:03+08:00",
+   "places": [
+    "基隆"
    ],
    "checked": false
   }
