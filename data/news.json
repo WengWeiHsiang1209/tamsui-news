@@ -1,46 +1,7 @@
 {
- "updated": "2026-12-13T09:15+08:00",
- "alerts": [
-  {
-   "title": "降雨",
-   "summary": "華南雲雨區影響，今(11)日基隆北海岸有局部大雨發生的機率，請注意瞬間大雨。",
-   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612111023.cap",
-   "source": "中央氣象署",
-   "time": "2026-12-11T10:23+08:00"
-  }
- ],
- "news": [
-  {
-   "title": "太美了！台北出現絕美彩虹 北台灣今晚防大雨",
-   "link": "https://news.nextapple.com/life/20261212/C70E0CFE9AED6679BE6EE55875C6DD3F",
-   "source": "壹蘋新聞網",
-   "time": "2026-12-12T16:46+08:00",
-   "places": [
-    "台北"
-   ],
-   "checked": true
-  },
-  {
-   "title": "影音/20261212午後雨區擴大 新北宜蘭大雨豪雨特報",
-   "link": "https://www.thehubnews.net/archives/694808",
-   "source": "新頭條",
-   "time": "2026-12-12T16:04+08:00",
-   "places": [
-    "新北"
-   ],
-   "checked": true
-  },
-  {
-   "title": "北台溫升迎風面有雨 基隆北海岸、宜花大雨",
-   "link": "https://www.taiwanhot.net/news/1156902/%E5%8C%97%E5%8F%B0%E6%BA%AB%E5%8D%87%E8%BF%8E%E9%A2%A8%E9%9D%A2%E6%9C%89%E9%9B%A8+%E5%9F%BA%E9%9A%86%E5%8C%97%E6%B5%B7%E5%B2%B8%E3%80%81%E5%AE%9C%E8%8A%B1%E5%A4%A7%E9%9B%A8",
-   "source": "台灣好新聞",
-   "time": "2026-12-12T10:47+08:00",
-   "places": [
-    "基隆"
-   ],
-   "checked": false
-  }
- ],
+ "updated": "2026-12-13T22:32+08:00",
+ "alerts": [],
+ "news": [],
  "dropped_old": 0,
  "errors": []
 }
