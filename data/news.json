@@ -1,7 +1,18 @@
 {
- "updated": "2026-12-13T22:32+08:00",
+ "updated": "2026-12-14T13:42+08:00",
  "alerts": [],
- "news": [],
+ "news": [
+  {
+   "title": "颱風吹不散韓流 GOT7兩男神台北限定合體 開賣時間曝",
+   "link": "https://ent.ltn.com.tw/news/breakingnews/5672203",
+   "source": "自由娛樂",
+   "time": "2026-12-14T13:03+08:00",
+   "places": [
+    "台北"
+   ],
+   "checked": true
+  }
+ ],
  "dropped_old": 0,
  "errors": []
 }
