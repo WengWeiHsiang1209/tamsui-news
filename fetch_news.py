@@ -39,6 +39,12 @@ EXCLUDE = (
     "高雄 臺南 台南 屏東 臺中 台中 嘉義 雲林 彰化 南投 花蓮 臺東 台東 澎湖 金門 馬祖 苗栗"
 ).split()
 
+# 娛樂、體育等版面：標題常拿「颱風」「暴雨」當比喻，整則不收
+OFF_SRC = ("娛樂", "影劇", "影音", "星聞", "星光", "體育", "運動", "時尚", "美妝", "電玩", "動漫")
+OFF_WORD = ("演唱會", "開唱", "合體", "開賣", "售票", "搶票", "男神", "女神", "偶像", "粉絲", "韓流", "韓星", "藝人",
+            "明星", "票房", "電影", "影集", "劇集", "首映", "簽唱", "見面會", "球賽", "賽事", "MV", "專輯", "綜藝")
+OFF_URL = ("ent.", "/ent/", "star.", "/star/", "sports.", "/sports/", "/entertainment", "/fashion")
+
 QUERIES = [
     "(淹水 OR 積水 OR 豪雨 OR 大雨) (台北 OR 新北 OR 基隆 OR 桃園)",
     "(淡水河 OR 基隆河 OR 大漢溪 OR 新店溪 OR 景美溪)",
@@ -191,6 +197,8 @@ def parse_gnews(xml):
 
 def keep_news(item):
     t = item["title"]
+    if hits(item.get("source", ""), OFF_SRC) or hits(t, OFF_WORD):
+        return False
     if hits(t, EXCLUDE) and not hits(t, ("淡水河", "基隆河", "大漢溪", "新店溪", "石門水庫", "翡翠水庫")):
         return False
     places = hits(t, PLACES)
@@ -259,6 +267,9 @@ def main():
     kept, dropped, unknown = [], 0, 0
     for n, (url, pub) in zip(cand, res):
         n["link"] = url
+        if any(k in url for k in OFF_URL):
+            dropped += 1              # 娛樂、體育版面
+            continue
         if "/posts/" in url and "today.line.me" in url:
             dropped += 1              # 討論牆頁面，不是新聞本身
             continue

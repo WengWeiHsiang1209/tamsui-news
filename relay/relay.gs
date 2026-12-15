@@ -24,6 +24,8 @@ const CFG = {
   freshHours: 12                                          // 新聞、PTT 只收多久內發布的
 };
 const FLOODW = /淹水|積水|水淹|積淹|淹到|泡水|汪洋|成河|涉水/;
+// 娛樂、體育等版面常拿天氣當比喻，整則不收
+const OFFN = /娛樂|影劇|影音|星聞|星光|體育|運動|時尚|美妝|演唱會|開唱|合體|開賣|售票|搶票|男神|女神|偶像|粉絲|韓流|韓星|藝人|明星|票房|電影|影集|劇集|首映|簽唱|見面會|球賽|賽事|專輯|綜藝/;
 const COLS = ['id', 't', 'src', 'kind', 'county', 'town', 'lat', 'lon', 'txt', 'url', 'off', 'who'];
 
 // ===== 安裝：建立工作表與排程（只要執行一次）=====
@@ -123,7 +125,7 @@ function runNews() {
     ch.getChildren('item').forEach(it => {
       const title = it.getChildText('title') || '', t = Date.parse(it.getChildText('pubDate') || '');
       if (!t || t < lim || !FLOODW.test(title)) return;
-      if (/討論牆/.test(title)) return;
+      if (/討論牆/.test(title) || OFFN.test(title)) return;
       out.push({ id: 'news:' + (it.getChildText('guid') || it.getChildText('link')), t: t, src: '新聞', kind: 'news', county: '', town: '', lat: '', lon: '', txt: title.slice(0, 160), url: it.getChildText('link') || '', off: 0, who: '' });
     });
     add_(out);
@@ -188,7 +190,7 @@ function runPTT() {
       let m; const html = r.getContentText('UTF-8');
       while ((m = re.exec(html))) {
         const t = +m[2] * 1000, title = m[3].replace(/&amp;/g, '&').replace(/&quot;/g, '"').trim();
-        if (t < lim || !FLOODW.test(title) || /^Re:|^Fw:/.test(title)) continue;
+        if (t < lim || !FLOODW.test(title) || OFFN.test(title) || /^Re:|^Fw:/.test(title)) continue;
         out.push({ id: 'ptt:' + m[1], t: t, src: 'PTT ' + b, kind: 'ptt', county: '', town: '', lat: '', lon: '', txt: title.slice(0, 160), url: 'https://www.ptt.cc' + m[1], off: 0, who: '' });
       }
     }));
