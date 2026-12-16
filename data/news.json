@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-16T05:46+08:00",
+ "updated": "2026-12-16T17:52+08:00",
  "alerts": [],
  "news": [
+  {
+   "title": "桃園哪裡最容易積水？今年通報熱區出爐　看屋避雷3步驟",
+   "link": "https://news.housefun.com.tw/news/article/210951492223.html",
+   "source": "好房網News",
+   "time": "2026-12-16T17:42+08:00",
+   "places": [
+    "桃園"
+   ],
+   "checked": false
+  },
+  {
+   "title": "桃園市檢討防汛整備成效 積淹水通報點位已見下降",
+   "link": "https://tw.news.yahoo.com/%E6%A1%83%E5%9C%92%E5%B8%82%E6%AA%A2%E8%A8%8E%E9%98%B2%E6%B1%9B%E6%95%B4%E5%82%99%E6%88%90%E6%95%88-%E7%A9%8D%E6%B7%B9%E6%B0%B4%E9%80%9A%E5%A0%B1%E9%BB%9E%E4%BD%8D%E5%B7%B2%E8%A6%8B%E4%B8%8B%E9%99%8D-093832064.html",
+   "source": "Yahoo新聞",
+   "time": "2026-12-16T17:38+08:00",
+   "places": [
+    "桃園"
+   ],
+   "checked": true
+  },
+  {
+   "title": "降雨多卻少淹水！桃園汛期平均淹水點降56％ 地下道全年零封閉",
+   "link": "https://www.chinatimes.com/realtimenews/20261216003429-260421",
+   "source": "中時新聞網",
+   "time": "2026-12-16T16:12+08:00",
+   "places": [
+    "桃園"
+   ],
+   "checked": true
+  },
+  {
+   "title": "桃園今年187處積淹水點中壢最多　市府揭淹水主因：維護管理不良",
+   "link": "https://news.housefun.com.tw/news/article/434436492209.html",
+   "source": "好房網News",
+   "time": "2026-12-16T15:26+08:00",
+   "places": [
+    "桃園"
+   ],
+   "checked": false
+  },
+  {
+   "title": "桃園跨局處強化防汛整備 全市側溝資料庫預計3年內建置完成",
+   "link": "https://tyenews.com/2026/12/1441628/",
+   "source": "桃園電子報",
+   "time": "2026-12-16T13:50+08:00",
+   "places": [
+    "桃園"
+   ],
+   "checked": true
+  },
+  {
+   "title": "2+1大滿貫 新北市以「AI防汛」、「職業試探」再獲政府服務獎肯定",
+   "link": "https://n.yam.com/Article/20261216125402",
+   "source": "蕃新聞",
+   "time": "2026-12-16T12:13+08:00",
+   "places": [
+    "北市",
+    "新北"
+   ],
+   "checked": true
+  },
+  {
+   "title": "社群炸鍋TOP 3｜陳其邁卸任惹不捨 台北市府B1淹水 殯儀館時薪3千掀討論｜熱門話題",
+   "link": "https://dailyview.tw/popular/detail/34305",
+   "source": "網路溫度計 DailyView",
+   "time": "2026-12-16T12:00+08:00",
+   "places": [
+    "台北",
+    "北市"
+   ],
+   "checked": true
+  },
   {
    "title": "颱風延期半年終登台 香草樂團台北專場嗨翻",
    "link": "https://n.yam.com/Article/20261215899797",
@@ -29,137 +101,6 @@
    "time": "2026-12-15T17:54+08:00",
    "places": [
     "新北"
-   ],
-   "checked": true
-  },
-  {
-   "title": "北市府B1淹水「樓梯像瀑布」 市府：廠商誤觸消防管線",
-   "link": "https://www.mnews.tw/story/20261215sot1713001",
-   "source": "鏡新聞",
-   "time": "2026-12-15T17:13+08:00",
-   "places": [
-    "北市"
-   ],
-   "checked": true
-  },
-  {
-   "title": "驚！北市府地下室出現大規模積水 2個樓層赫見「樓梯瀑布」",
-   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5673450",
-   "source": "自由時報",
-   "time": "2026-12-15T15:43+08:00",
-   "places": [
-    "北市"
-   ],
-   "checked": true
-  },
-  {
-   "title": "小內閣才總辭！北市府大樓B1傳淹水 市府：廠商誤觸消防管線閥門",
-   "link": "https://tw.news.yahoo.com/%E5%B0%8F%E5%85%A7%E9%96%A3%E6%89%8D%E7%B8%BD%E8%BE%AD-%E5%8C%97%E5%B8%82%E5%BA%9C%E5%A4%A7%E6%A8%93b1%E5%82%B3%E6%B7%B9%E6%B0%B4-%E5%B8%82%E5%BA%9C-%E5%BB%A0%E5%95%86%E8%AA%A4%E8%A7%B8%E6%B6%88%E9%98%B2%E7%AE%A1%E7%B7%9A%E9%96%A5%E9%96%80-063100548.html",
-   "source": "Yahoo新聞",
-   "time": "2026-12-15T14:31+08:00",
-   "places": [
-    "北市"
-   ],
-   "checked": true
-  },
-  {
-   "title": "台北市政府大樓突傳大淹水 原因找到了",
-   "link": "https://www.upmedia.mg/tw/focus/politics/276989",
-   "source": "上報Up Media",
-   "time": "2026-12-15T14:13+08:00",
-   "places": [
-    "台北",
-    "北市"
-   ],
-   "checked": true
-  },
-  {
-   "title": "北市府驚傳淹水！地下商場急清掃 畫面曝光",
-   "link": "https://news.ebc.net.tw/news/society/585641",
-   "source": "東森新聞",
-   "time": "2026-12-15T14:10+08:00",
-   "places": [
-    "北市"
-   ],
-   "checked": true
-  },
-  {
-   "title": "北市府B1「樓梯像瀑布」民眾直擊驚呆...淹水原因曝光",
-   "link": "https://udn.com/news/story/7323/9941313",
-   "source": "UDN",
-   "time": "2026-12-15T14:07+08:00",
-   "places": [
-    "北市"
-   ],
-   "checked": true
-  },
-  {
-   "title": "北市府B1驚傳淹水！網急呼：快救救這裡 市府回應「廠商施工誤觸消防管線」",
-   "link": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E5%BA%9Cb1%E9%A9%9A%E5%82%B3%E6%B7%B9%E6%B0%B4-%E7%B6%B2%E6%80%A5%E5%91%BC-%E5%BF%AB%E6%95%91%E6%95%91%E9%80%99%E8%A3%A1-%E5%B8%82%E5%BA%9C%E5%9B%9E%E6%87%89-%E5%BB%A0%E5%95%86%E6%96%BD%E5%B7%A5%E8%AA%A4%E8%A7%B8%E6%B6%88%E9%98%B2%E7%AE%A1%E7%B7%9A-060333660.html",
-   "source": "Yahoo新聞",
-   "time": "2026-12-15T14:03+08:00",
-   "places": [
-    "北市"
-   ],
-   "checked": true
-  },
-  {
-   "title": "北市府B1突淹水「樓梯變瀑布」 北市府：廠商施工誤觸消防管線閥門",
-   "link": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E5%BA%9Cb1%E7%AA%81%E6%B7%B9%E6%B0%B4-%E6%A8%93%E6%A2%AF%E8%AE%8A%E7%80%91%E5%B8%83-%E5%8C%97%E5%B8%82%E5%BA%9C-%E5%BB%A0%E5%95%86%E6%96%BD%E5%B7%A5%E8%AA%A4%E8%A7%B8%E6%B6%88%E9%98%B2%E7%AE%A1%E7%B7%9A%E9%96%A5%E9%96%80-053122225.html",
-   "source": "Yahoo新聞",
-   "time": "2026-12-15T13:31+08:00",
-   "places": [
-    "北市"
-   ],
-   "checked": true
-  },
-  {
-   "title": "北市市政大樓B1淹水！民眾喊救救這裡「樓梯像瀑布」　市府急回應",
-   "link": "https://www.nownews.com/news/6900929",
-   "source": "NOWnews今日新聞",
-   "time": "2026-12-15T13:24+08:00",
-   "places": [
-    "北市"
-   ],
-   "checked": true
-  },
-  {
-   "title": "市府大樓B1淹水北市：廠商施工誤觸消防管線| 地方",
-   "link": "https://www.cna.com.tw/news/aloc/202612150124.aspx",
-   "source": "中央社 CNA",
-   "time": "2026-12-15T13:13+08:00",
-   "places": [
-    "北市"
-   ],
-   "checked": true
-  },
-  {
-   "title": "北市府B1淹水了！驚見「樓梯慘變瀑布」畫面曝光 她嚇：快救救這裡 | 三立新聞網",
-   "link": "https://today.line.me/tw/v3/article/wJXLmz5",
-   "source": "LINE TODAY",
-   "time": "2026-12-15T13:10+08:00",
-   "places": [
-    "北市"
-   ],
-   "checked": true
-  },
-  {
-   "title": "快訊／北市府大樓B1傳淹水！民眾求救「樓梯像瀑布」畫面曝光 網酸：要說樓上洗地板？",
-   "link": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E5%8C%97%E5%B8%82%E5%BA%9C%E5%A4%A7%E6%A8%93b1%E5%82%B3%E6%B7%B9%E6%B0%B4-%E6%B0%91%E7%9C%BE%E6%B1%82%E6%95%91-%E6%A8%93%E6%A2%AF%E5%83%8F%E7%80%91%E5%B8%83-%E7%95%AB%E9%9D%A2%E6%9B%9D%E5%85%89-045600195.html",
-   "source": "Yahoo新聞",
-   "time": "2026-12-15T12:56+08:00",
-   "places": [
-    "北市"
-   ],
-   "checked": true
-  },
-  {
-   "title": "北市府內閣才剛總辭！脆友曝「市府B1淹水震撼畫面」：趕快救救這裡",
-   "link": "https://tw.news.yahoo.com/%E5%8C%97%E5%B8%82%E5%BA%9C%E5%85%A7%E9%96%A3%E6%89%8D%E5%89%9B%E7%B8%BD%E8%BE%AD-%E8%84%86%E5%8F%8B%E6%9B%9D-%E5%B8%82%E5%BA%9Cb1%E6%B7%B9%E6%B0%B4%E9%9C%87%E6%92%BC%E7%95%AB%E9%9D%A2-%E8%B6%95%E5%BF%AB%E6%95%91%E6%95%91%E9%80%99%E8%A3%A1-043606271.html",
-   "source": "Yahoo新聞",
-   "time": "2026-12-15T12:36+08:00",
-   "places": [
-    "北市"
    ],
    "checked": true
   }
