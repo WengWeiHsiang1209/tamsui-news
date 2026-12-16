@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-16T17:52+08:00",
+ "updated": "2026-12-17T03:56+08:00",
  "alerts": [],
  "news": [
+  {
+   "title": "桃園今年積淹水通報點降至187處 中壢34處居冠 逾半肇因側溝維護不良",
+   "link": "https://news.ltn.com.tw/news/life/breakingnews/5674892",
+   "source": "自由時報",
+   "time": "2026-12-16T19:40+08:00",
+   "places": [
+    "桃園"
+   ],
+   "checked": true
+  },
+  {
+   "title": "桃園市防汛整備會議 蘇俊賓副市長強調跨局處協作因應極端氣候挑戰",
+   "link": "https://n.yam.com/Article/20261216851725",
+   "source": "蕃新聞",
+   "time": "2026-12-16T18:33+08:00",
+   "places": [
+    "桃園"
+   ],
+   "checked": true
+  },
   {
    "title": "桃園哪裡最容易積水？今年通報熱區出爐　看屋避雷3步驟",
    "link": "https://news.housefun.com.tw/news/article/210951492223.html",
@@ -14,8 +34,8 @@
   },
   {
    "title": "桃園市檢討防汛整備成效 積淹水通報點位已見下降",
-   "link": "https://tw.news.yahoo.com/%E6%A1%83%E5%9C%92%E5%B8%82%E6%AA%A2%E8%A8%8E%E9%98%B2%E6%B1%9B%E6%95%B4%E5%82%99%E6%88%90%E6%95%88-%E7%A9%8D%E6%B7%B9%E6%B0%B4%E9%80%9A%E5%A0%B1%E9%BB%9E%E4%BD%8D%E5%B7%B2%E8%A6%8B%E4%B8%8B%E9%99%8D-093832064.html",
-   "source": "Yahoo新聞",
+   "link": "https://www.cdns.com.tw/articles/1506421",
+   "source": "中華新聞雲／中華日報",
    "time": "2026-12-16T17:38+08:00",
    "places": [
     "桃園"
@@ -43,16 +63,6 @@
    "checked": false
   },
   {
-   "title": "桃園跨局處強化防汛整備 全市側溝資料庫預計3年內建置完成",
-   "link": "https://tyenews.com/2026/12/1441628/",
-   "source": "桃園電子報",
-   "time": "2026-12-16T13:50+08:00",
-   "places": [
-    "桃園"
-   ],
-   "checked": true
-  },
-  {
    "title": "2+1大滿貫 新北市以「AI防汛」、「職業試探」再獲政府服務獎肯定",
    "link": "https://n.yam.com/Article/20261216125402",
    "source": "蕃新聞",
@@ -73,38 +83,8 @@
     "北市"
    ],
    "checked": true
-  },
-  {
-   "title": "颱風延期半年終登台 香草樂團台北專場嗨翻",
-   "link": "https://n.yam.com/Article/20261215899797",
-   "source": "蕃新聞",
-   "time": "2026-12-15T21:25+08:00",
-   "places": [
-    "台北"
-   ],
-   "checked": true
-  },
-  {
-   "title": "北市府地下室大淹水！樓梯像瀑布「嘩啦嘩啦」",
-   "link": "https://news.ebc.net.tw/news/living/585716",
-   "source": "東森新聞",
-   "time": "2026-12-15T20:25+08:00",
-   "places": [
-    "北市"
-   ],
-   "checked": true
-  },
-  {
-   "title": "新北童樂趣週末免費看 九天擊鼓搶救壽桃、紙風車陪小颱風寶莉回家 | 程霽玥 | 地方新聞",
-   "link": "https://www.storm.mg/article/11191252",
-   "source": "風傳媒",
-   "time": "2026-12-15T17:54+08:00",
-   "places": [
-    "新北"
-   ],
-   "checked": true
   }
  ],
- "dropped_old": 0,
+ "dropped_old": 2,
  "errors": []
 }
