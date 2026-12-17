@@ -1,7 +1,76 @@
 {
- "updated": "2026-12-17T03:56+08:00",
- "alerts": [],
+ "updated": "2026-12-17T09:26+08:00",
+ "alerts": [
+  {
+   "title": "降雨",
+   "summary": "東北季風影響，今(17)日基隆北海岸有局部大雨發生的機率，請注意坍方及落石。",
+   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612170456.cap",
+   "source": "中央氣象署",
+   "time": "2026-12-17T04:56+08:00"
+  }
+ ],
  "news": [
+  {
+   "title": "基隆、新北大雨特報！中南部高溫上看29度 冷氣團週末報到各地將明顯降溫",
+   "link": "https://newtalk.tw/news/view/2026-12-17/1077405",
+   "source": "Newtalk新聞",
+   "time": "2026-12-17T07:33+08:00",
+   "places": [
+    "新北",
+    "基隆"
+   ],
+   "checked": true
+  },
+  {
+   "title": "12/17天氣與星座運勢｜基隆北海岸大雨特報，通勤防落石！獅子重拾創作、射手有海外邀約機會",
+   "link": "https://n.yam.com/Article/20261217248270",
+   "source": "蕃新聞",
+   "time": "2026-12-17T07:00+08:00",
+   "places": [
+    "基隆"
+   ],
+   "checked": true
+  },
+  {
+   "title": "大雨特報！基隆北海岸防局部大雨 2縣市列警戒範圍",
+   "link": "https://news.ebc.net.tw/news/living/585948",
+   "source": "東森新聞",
+   "time": "2026-12-17T06:51+08:00",
+   "places": [
+    "基隆"
+   ],
+   "checked": true
+  },
+  {
+   "title": "東北季風增強「水氣增多」！基隆宜蘭防局部大雨 高山有望飄雪",
+   "link": "https://www.ftvnews.com.tw/news/detail/2026C17W0070",
+   "source": "民視新聞網",
+   "time": "2026-12-17T06:38+08:00",
+   "places": [
+    "基隆"
+   ],
+   "checked": false
+  },
+  {
+   "title": "氣象署發布大雨特報 基隆北海岸留意局部大雨",
+   "link": "https://n.yam.com/Article/20261217356071",
+   "source": "蕃新聞",
+   "time": "2026-12-17T05:39+08:00",
+   "places": [
+    "基隆"
+   ],
+   "checked": true
+  },
+  {
+   "title": "桃園今年187處積淹水點 中壢34處最多",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HTVZLczJDc3o2bzZUY1Z1NjM0WkUwY08wOENiWEdxcUVOWGN6VmNfa3F6eEFpb3JoZG10THAtNDMzSHNldUlMMUZpVU9EdVk0eGo0SzF5OFJ6NUluSkh2Y1NYelLSAWRBVV95cUxOR01WS3MyQ3N6Nm82VGNWdTYzNFpFMGNPMDhDYlhHcXFFTlhjelZjX2txenhBaW9yaGRtdExwLTQzM0hzZXVJTDFGaVVPRHVZNHhqNEsxeThSejVJbkpIdmNTWHpS?oc=5",
+   "source": "自由時報",
+   "time": "2026-12-17T05:30+08:00",
+   "places": [
+    "桃園"
+   ],
+   "checked": false
+  },
   {
    "title": "桃園今年積淹水通報點降至187處 中壢34處居冠 逾半肇因側溝維護不良",
    "link": "https://news.ltn.com.tw/news/life/breakingnews/5674892",
@@ -64,14 +133,14 @@
   },
   {
    "title": "2+1大滿貫 新北市以「AI防汛」、「職業試探」再獲政府服務獎肯定",
-   "link": "https://n.yam.com/Article/20261216125402",
-   "source": "蕃新聞",
+   "link": "https://www.cna.com.tw/postwrite/chi/453139",
+   "source": "中央社 CNA",
    "time": "2026-12-16T12:13+08:00",
    "places": [
     "北市",
     "新北"
    ],
-   "checked": true
+   "checked": false
   },
   {
    "title": "社群炸鍋TOP 3｜陳其邁卸任惹不捨 台北市府B1淹水 殯儀館時薪3千掀討論｜熱門話題",
