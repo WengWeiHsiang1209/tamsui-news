@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-17T23:52+08:00",
+ "updated": "2026-12-18T04:37+08:00",
  "alerts": [
+  {
+   "title": "降雨",
+   "summary": "東北季風影響，今(18)日基隆北海岸及臺北山區有局部大雨發生的機率，山區請注意坍方及落石。",
+   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612180357.cap",
+   "source": "中央氣象署",
+   "time": "2026-12-18T03:57+08:00"
+  },
   {
    "title": "降雨",
    "summary": "東北季風影響，今(17日)晚至明(18日)晨基隆北海岸、新北地區(汐止)及臺北山區有局部大雨發生的機率，山區請注意坍方及落石。",
@@ -31,6 +38,16 @@
   }
  ],
  "news": [
+  {
+   "title": "桃園哪裡最容易積水？今年通報熱區出爐 看屋避雷3步驟",
+   "link": "https://www.taiwanhot.net/news/1157438/%E6%A1%83%E5%9C%92%E5%93%AA%E8%A3%A1%E6%9C%80%E5%AE%B9%E6%98%93%E7%A9%8D%E6%B0%B4%EF%BC%9F%E4%BB%8A%E5%B9%B4%E9%80%9A%E5%A0%B1%E7%86%B1%E5%8D%80%E5%87%BA%E7%88%90+%E7%9C%8B%E5%B1%8B%E9%81%BF%E9%9B%B73%E6%AD%A5%E9%A9%9F",
+   "source": "台灣好新聞",
+   "time": "2026-12-18T01:06+08:00",
+   "places": [
+    "桃園"
+   ],
+   "checked": false
+  },
   {
    "title": "東北季風發威！北北基大雨特報 基隆北海岸、汐止及北市山區慎防豪雨",
    "link": "https://news.nextapple.com/life/20261217/F50BD77C8066037DC21B84EC32B2B239",
@@ -78,16 +95,6 @@
    "checked": true
   },
   {
-   "title": "桃園哪裡最容易積水？今年通報熱區出爐 看屋避雷3步驟",
-   "link": "https://www.bigmedia.com.tw/article/1797501604976",
-   "source": "鉅聞天下",
-   "time": "2026-12-17T17:05+08:00",
-   "places": [
-    "桃園"
-   ],
-   "checked": true
-  },
-  {
    "title": "各地降雨機率提高 基隆北海岸及宜蘭留意大雨｜#鏡新聞",
    "link": "https://tw.news.yahoo.com/%E5%90%84%E5%9C%B0%E9%99%8D%E9%9B%A8%E6%A9%9F%E7%8E%87%E6%8F%90%E9%AB%98-%E5%9F%BA%E9%9A%86%E5%8C%97%E6%B5%B7%E5%B2%B8%E5%8F%8A%E5%AE%9C%E8%98%AD%E7%95%99%E6%84%8F%E5%A4%A7%E9%9B%A8-%E9%8F%A1%E6%96%B0%E8%81%9E-090409526.html",
    "source": "Yahoo新聞",
@@ -98,7 +105,7 @@
    "checked": true
   },
   {
-   "title": "新店瑠公圳不臭了 三箭齊發整治找回河川最初樣貌",
+   "title": "新店瑠公圳不臭了三箭齊發整治找回河川最初樣貌- 政府消息新聞",
    "link": "https://news.pchome.com.tw/public/taiwanhot/20261217/index-79749303430503221016.html",
    "source": "PChome Online 新聞",
    "time": "2026-12-17T15:37+08:00",
@@ -106,6 +113,16 @@
     "新店"
    ],
    "checked": false
+  },
+  {
+   "title": "新店瑠公圳不臭了 三箭齊發整治找回河川最初樣貌",
+   "link": "https://life.tw/article/%E6%96%B0%E5%BA%97%E7%91%A0%E5%85%AC%E5%9C%B3%E4%B8%8D%E8%87%AD%E4%BA%86-%E4%B8%89%E7%AE%AD%E9%BD%8A%E7%99%BC%E6%95%B4%E6%B2%BB%E6%89%BE%E5%9B%9E%E6%B2%B3%E5%B7%9D%E6%9C%80%E5%88%9D%E6%A8%A3%E8%B2%8C-3269747",
+   "source": "LIFE 生活網",
+   "time": "2026-12-17T15:37+08:00",
+   "places": [
+    "新店"
+   ],
+   "checked": true
   },
   {
    "title": "東北季風增強「水氣增多」！基隆宜蘭防局部大雨 高山有望飄雪",
@@ -199,6 +216,6 @@
    "checked": false
   }
  ],
- "dropped_old": 0,
+ "dropped_old": 1,
  "errors": []
 }
