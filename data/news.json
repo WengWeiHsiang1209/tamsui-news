@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-17T09:26+08:00",
+ "updated": "2026-12-17T16:31+08:00",
  "alerts": [
+  {
+   "title": "降雨",
+   "summary": "東北季風影響，今(17)日基隆北海岸有局部大雨發生的機率，請注意坍方及落石。",
+   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612171131.cap",
+   "source": "中央氣象署",
+   "time": "2026-12-17T11:31+08:00"
+  },
   {
    "title": "降雨",
    "summary": "東北季風影響，今(17)日基隆北海岸有局部大雨發生的機率，請注意坍方及落石。",
@@ -11,149 +18,18 @@
  ],
  "news": [
   {
-   "title": "基隆、新北大雨特報！中南部高溫上看29度 冷氣團週末報到各地將明顯降溫",
-   "link": "https://newtalk.tw/news/view/2026-12-17/1077405",
-   "source": "Newtalk新聞",
-   "time": "2026-12-17T07:33+08:00",
+   "title": "新店瑠公圳不臭了 三箭齊發整治找回河川最初樣貌",
+   "link": "https://news.pchome.com.tw/public/taiwanhot/20261217/index-79749303430503221016.html",
+   "source": "PChome Online 新聞",
+   "time": "2026-12-17T15:37+08:00",
    "places": [
-    "新北",
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "12/17天氣與星座運勢｜基隆北海岸大雨特報，通勤防落石！獅子重拾創作、射手有海外邀約機會",
-   "link": "https://n.yam.com/Article/20261217248270",
-   "source": "蕃新聞",
-   "time": "2026-12-17T07:00+08:00",
-   "places": [
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "大雨特報！基隆北海岸防局部大雨 2縣市列警戒範圍",
-   "link": "https://news.ebc.net.tw/news/living/585948",
-   "source": "東森新聞",
-   "time": "2026-12-17T06:51+08:00",
-   "places": [
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "東北季風增強「水氣增多」！基隆宜蘭防局部大雨 高山有望飄雪",
-   "link": "https://www.ftvnews.com.tw/news/detail/2026C17W0070",
-   "source": "民視新聞網",
-   "time": "2026-12-17T06:38+08:00",
-   "places": [
-    "基隆"
+    "新店"
    ],
    "checked": false
-  },
-  {
-   "title": "氣象署發布大雨特報 基隆北海岸留意局部大雨",
-   "link": "https://n.yam.com/Article/20261217356071",
-   "source": "蕃新聞",
-   "time": "2026-12-17T05:39+08:00",
-   "places": [
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "桃園今年187處積淹水點 中壢34處最多",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HTVZLczJDc3o2bzZUY1Z1NjM0WkUwY08wOENiWEdxcUVOWGN6VmNfa3F6eEFpb3JoZG10THAtNDMzSHNldUlMMUZpVU9EdVk0eGo0SzF5OFJ6NUluSkh2Y1NYelLSAWRBVV95cUxOR01WS3MyQ3N6Nm82VGNWdTYzNFpFMGNPMDhDYlhHcXFFTlhjelZjX2txenhBaW9yaGRtdExwLTQzM0hzZXVJTDFGaVVPRHVZNHhqNEsxeThSejVJbkpIdmNTWHpS?oc=5",
-   "source": "自由時報",
-   "time": "2026-12-17T05:30+08:00",
-   "places": [
-    "桃園"
-   ],
-   "checked": false
-  },
-  {
-   "title": "桃園今年積淹水通報點降至187處 中壢34處居冠 逾半肇因側溝維護不良",
-   "link": "https://news.ltn.com.tw/news/life/breakingnews/5674892",
-   "source": "自由時報",
-   "time": "2026-12-16T19:40+08:00",
-   "places": [
-    "桃園"
-   ],
-   "checked": true
-  },
-  {
-   "title": "桃園市防汛整備會議 蘇俊賓副市長強調跨局處協作因應極端氣候挑戰",
-   "link": "https://n.yam.com/Article/20261216851725",
-   "source": "蕃新聞",
-   "time": "2026-12-16T18:33+08:00",
-   "places": [
-    "桃園"
-   ],
-   "checked": true
-  },
-  {
-   "title": "桃園哪裡最容易積水？今年通報熱區出爐　看屋避雷3步驟",
-   "link": "https://news.housefun.com.tw/news/article/210951492223.html",
-   "source": "好房網News",
-   "time": "2026-12-16T17:42+08:00",
-   "places": [
-    "桃園"
-   ],
-   "checked": false
-  },
-  {
-   "title": "桃園市檢討防汛整備成效 積淹水通報點位已見下降",
-   "link": "https://www.cdns.com.tw/articles/1506421",
-   "source": "中華新聞雲／中華日報",
-   "time": "2026-12-16T17:38+08:00",
-   "places": [
-    "桃園"
-   ],
-   "checked": true
-  },
-  {
-   "title": "降雨多卻少淹水！桃園汛期平均淹水點降56％ 地下道全年零封閉",
-   "link": "https://www.chinatimes.com/realtimenews/20261216003429-260421",
-   "source": "中時新聞網",
-   "time": "2026-12-16T16:12+08:00",
-   "places": [
-    "桃園"
-   ],
-   "checked": true
-  },
-  {
-   "title": "桃園今年187處積淹水點中壢最多　市府揭淹水主因：維護管理不良",
-   "link": "https://news.housefun.com.tw/news/article/434436492209.html",
-   "source": "好房網News",
-   "time": "2026-12-16T15:26+08:00",
-   "places": [
-    "桃園"
-   ],
-   "checked": false
-  },
-  {
-   "title": "2+1大滿貫 新北市以「AI防汛」、「職業試探」再獲政府服務獎肯定",
-   "link": "https://www.cna.com.tw/postwrite/chi/453139",
-   "source": "中央社 CNA",
-   "time": "2026-12-16T12:13+08:00",
-   "places": [
-    "北市",
-    "新北"
-   ],
-   "checked": false
-  },
-  {
-   "title": "社群炸鍋TOP 3｜陳其邁卸任惹不捨 台北市府B1淹水 殯儀館時薪3千掀討論｜熱門話題",
-   "link": "https://dailyview.tw/popular/detail/34305",
-   "source": "網路溫度計 DailyView",
-   "time": "2026-12-16T12:00+08:00",
-   "places": [
-    "台北",
-    "北市"
-   ],
-   "checked": true
   }
  ],
- "dropped_old": 2,
- "errors": []
+ "dropped_old": 0,
+ "errors": [
+  "Google 新聞「(淹水 OR 積水 OR 豪雨 OR 大雨) (台北 OR 新北 OR 基隆 OR 桃園)」：HTTP Error 429: Too Many Requests"
+ ]
 }
