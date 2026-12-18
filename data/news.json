@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:15+08:00",
+ "updated": "2026-12-18T14:41+08:00",
  "alerts": [
   {
    "title": "降雨",
@@ -134,33 +134,9 @@
    "tier": "主要",
    "media": "LIFE生活網",
    "checked": true
-  },
-  {
-   "title": "東北季風增強「水氣增多」！基隆宜蘭防局部大雨 高山有望飄雪",
-   "link": "https://www.4gtv.tv/article/2026121706000010",
-   "source": "四季線上4gTV",
-   "time": "2026-12-17T14:38+08:00",
-   "places": [
-    "基隆"
-   ],
-   "tier": "其他",
-   "media": "四季線上4gTV",
-   "checked": true
-  },
-  {
-   "title": "各地降雨機率提高 基隆北海岸及宜蘭留意大雨",
-   "link": "https://www.mnews.tw/story/20261217sot1353001",
-   "source": "鏡新聞",
-   "time": "2026-12-17T13:53+08:00",
-   "places": [
-    "基隆"
-   ],
-   "tier": "主要",
-   "media": "鏡新聞",
-   "checked": true
   }
  ],
- "dropped_old": 0,
+ "dropped_old": 1,
  "dropped_unlisted": 0,
  "errors": []
 }
