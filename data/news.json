@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:58+08:00",
+ "updated": "2026-12-19T06:51+08:00",
  "alerts": [
   {
    "title": "降雨",
@@ -35,13 +35,6 @@
    "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612171131.cap",
    "source": "中央氣象署",
    "time": "2026-12-17T11:31+08:00"
-  },
-  {
-   "title": "降雨",
-   "summary": "東北季風影響，今(17)日基隆北海岸有局部大雨發生的機率，請注意坍方及落石。",
-   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612170456.cap",
-   "source": "中央氣象署",
-   "time": "2026-12-17T04:56+08:00"
   }
  ],
  "news": [],
