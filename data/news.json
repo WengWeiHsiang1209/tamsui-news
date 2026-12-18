@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:42+08:00",
+ "updated": "2026-12-18T13:15+08:00",
  "alerts": [
   {
    "title": "降雨",
@@ -53,6 +53,8 @@
    "places": [
     "桃園"
    ],
+   "tier": "主要",
+   "media": "台灣好新聞",
    "checked": false
   },
   {
@@ -65,6 +67,8 @@
     "基隆",
     "汐止"
    ],
+   "tier": "主要",
+   "media": "壹蘋新聞網",
    "checked": true
   },
   {
@@ -76,6 +80,8 @@
     "臺北",
     "基隆"
    ],
+   "tier": "主要",
+   "media": "Yahoo奇摩新聞",
    "checked": true
   },
   {
@@ -87,6 +93,8 @@
     "臺北",
     "基隆"
    ],
+   "tier": "其他",
+   "media": "新頭條",
    "checked": true
   },
   {
@@ -99,6 +107,8 @@
     "新北",
     "基隆"
    ],
+   "tier": "主要",
+   "media": "NOWnews今日新聞",
    "checked": true
   },
   {
@@ -109,6 +119,8 @@
    "places": [
     "基隆"
    ],
+   "tier": "主要",
+   "media": "Yahoo奇摩新聞",
    "checked": true
   },
   {
@@ -119,6 +131,8 @@
    "places": [
     "新店"
    ],
+   "tier": "主要",
+   "media": "LIFE生活網",
    "checked": true
   },
   {
@@ -129,6 +143,8 @@
    "places": [
     "基隆"
    ],
+   "tier": "其他",
+   "media": "四季線上4gTV",
    "checked": true
   },
   {
@@ -139,40 +155,12 @@
    "places": [
     "基隆"
    ],
-   "checked": true
-  },
-  {
-   "title": "今各地降雨機率增基隆北海岸.宜蘭局部大雨- 氣象",
-   "link": "https://news.cts.com.tw/cts/weather/202612/202612173112880.html",
-   "source": "華視新聞網",
-   "time": "2026-12-17T12:40+08:00",
-   "places": [
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "快訊／出門要帶傘！新北、基隆「大雨特報」 氣象署：警戒到入夜 | 天氣預報 | 生活",
-   "link": "https://www.nownews.com/news/6901519",
-   "source": "NOWnews今日新聞",
-   "time": "2026-12-17T11:39+08:00",
-   "places": [
-    "新北",
-    "基隆"
-   ],
-   "checked": true
-  },
-  {
-   "title": "東北季風挾水氣來襲！今全台降雨機率提升 專家示警：基隆、宜蘭慎防較大雨勢",
-   "link": "https://tw.news.yahoo.com/%E6%9D%B1%E5%8C%97%E5%AD%A3%E9%A2%A8%E6%8C%BE%E6%B0%B4%E6%B0%A3%E4%BE%86%E8%A5%B2-%E4%BB%8A%E5%85%A8%E5%8F%B0%E9%99%8D%E9%9B%A8%E6%A9%9F%E7%8E%87%E6%8F%90%E5%8D%87-%E5%B0%88%E5%AE%B6%E7%A4%BA%E8%AD%A6-%E5%9F%BA%E9%9A%86-%E5%AE%9C%E8%98%AD%E6%85%8E%E9%98%B2%E8%BC%83%E5%A4%A7%E9%9B%A8%E5%8B%A2-014500664.html",
-   "source": "Yahoo新聞",
-   "time": "2026-12-17T09:45+08:00",
-   "places": [
-    "基隆"
-   ],
+   "tier": "主要",
+   "media": "鏡新聞",
    "checked": true
   }
  ],
- "dropped_old": 1,
+ "dropped_old": 0,
+ "dropped_unlisted": 0,
  "errors": []
 }
