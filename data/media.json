@@ -1,0 +1,1332 @@
+{
+ "updated": "2026-12-18",
+ "note": "來源：臺灣淹水颱風水利新聞媒體清單.xlsx（翁維祥整理）。新聞只收這份清單裡的媒體。",
+ "media": [
+  {
+   "name": "Yahoo奇摩新聞",
+   "tier": "主要",
+   "cat": "入口／彙整平台",
+   "host": "tw.news.yahoo.com"
+  },
+  {
+   "name": "LINE TODAY",
+   "tier": "主要",
+   "cat": "入口／彙整平台",
+   "host": "today.line.me"
+  },
+  {
+   "name": "PChome新聞",
+   "tier": "主要",
+   "cat": "入口／彙整平台",
+   "host": "news.pchome.com.tw"
+  },
+  {
+   "name": "MSN新聞",
+   "tier": "主要",
+   "cat": "入口／彙整平台",
+   "host": "msn.com"
+  },
+  {
+   "name": "蕃新聞",
+   "tier": "主要",
+   "cat": "入口／彙整平台",
+   "host": "n.yam.com"
+  },
+  {
+   "name": "LIFE生活網",
+   "tier": "主要",
+   "cat": "入口／彙整平台",
+   "host": "life.tw"
+  },
+  {
+   "name": "聯合新聞網（聯合報）",
+   "tier": "主要",
+   "cat": "報紙",
+   "host": "udn.com"
+  },
+  {
+   "name": "自由時報",
+   "tier": "主要",
+   "cat": "報紙",
+   "host": "news.ltn.com.tw"
+  },
+  {
+   "name": "中時新聞網（中國時報）",
+   "tier": "主要",
+   "cat": "報紙",
+   "host": "chinatimes.com"
+  },
+  {
+   "name": "中華新聞雲（中華日報）",
+   "tier": "主要",
+   "cat": "報紙",
+   "host": "cdns.com.tw"
+  },
+  {
+   "name": "台灣英文新聞 Taiwan News",
+   "tier": "主要",
+   "cat": "報紙",
+   "host": "taiwannews.com.tw"
+  },
+  {
+   "name": "Taipei Times",
+   "tier": "主要",
+   "cat": "報紙",
+   "host": "taipeitimes.com"
+  },
+  {
+   "name": "ETtoday新聞雲",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "ettoday.net"
+  },
+  {
+   "name": "風傳媒",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "storm.mg"
+  },
+  {
+   "name": "NOWnews今日新聞",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "nownews.com"
+  },
+  {
+   "name": "鏡週刊",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "mirrormedia.mg"
+  },
+  {
+   "name": "Newtalk新頭殼",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "newtalk.tw"
+  },
+  {
+   "name": "上報",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "upmedia.mg"
+  },
+  {
+   "name": "壹蘋新聞網",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "news.nextapple.com"
+  },
+  {
+   "name": "鏡報",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "mirrordaily.news"
+  },
+  {
+   "name": "CTWANT",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "ctwant.com"
+  },
+  {
+   "name": "太報",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "taisounds.com"
+  },
+  {
+   "name": "匯流新聞網",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "cnews.com.tw"
+  },
+  {
+   "name": "FTNN新聞網",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "ftnn.com.tw"
+  },
+  {
+   "name": "知新聞",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "knews.com.tw"
+  },
+  {
+   "name": "放言",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "fountmedia.io"
+  },
+  {
+   "name": "民報",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "peoplenews.tw"
+  },
+  {
+   "name": "關鍵評論網",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "thenewslens.com"
+  },
+  {
+   "name": "信傳媒",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "cmmedia.com.tw"
+  },
+  {
+   "name": "觀傳媒",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "watchmedia01.com"
+  },
+  {
+   "name": "台灣好新聞",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "taiwanhot.net"
+  },
+  {
+   "name": "大紀元時報（台灣新聞）",
+   "tier": "主要",
+   "cat": "網路原生",
+   "host": "epochtimes.com"
+  },
+  {
+   "name": "三立新聞網",
+   "tier": "主要",
+   "cat": "電視",
+   "host": "setn.com"
+  },
+  {
+   "name": "TVBS新聞網",
+   "tier": "主要",
+   "cat": "電視",
+   "host": "news.tvbs.com.tw"
+  },
+  {
+   "name": "東森新聞",
+   "tier": "主要",
+   "cat": "電視",
+   "host": "news.ebc.net.tw"
+  },
+  {
+   "name": "民視新聞網",
+   "tier": "主要",
+   "cat": "電視",
+   "host": "ftvnews.com.tw"
+  },
+  {
+   "name": "台視新聞網",
+   "tier": "主要",
+   "cat": "電視",
+   "host": "news.ttv.com.tw"
+  },
+  {
+   "name": "華視新聞網",
+   "tier": "主要",
+   "cat": "電視",
+   "host": "news.cts.com.tw"
+  },
+  {
+   "name": "中視新聞網",
+   "tier": "主要",
+   "cat": "電視",
+   "host": "ctv.com.tw"
+  },
+  {
+   "name": "公視新聞網（含我們的島）",
+   "tier": "主要",
+   "cat": "電視",
+   "host": "news.pts.org.tw"
+  },
+  {
+   "name": "中天新聞網",
+   "tier": "主要",
+   "cat": "電視",
+   "host": "ctinews.com"
+  },
+  {
+   "name": "鏡新聞",
+   "tier": "主要",
+   "cat": "電視",
+   "host": "mnews.tw"
+  },
+  {
+   "name": "壹電視",
+   "tier": "主要",
+   "cat": "電視",
+   "host": "nexttv.com.tw"
+  },
+  {
+   "name": "非凡新聞",
+   "tier": "主要",
+   "cat": "電視",
+   "host": "news.ustv.com.tw"
+  },
+  {
+   "name": "寰宇新聞",
+   "tier": "主要",
+   "cat": "電視",
+   "host": "globalnewstv.com.tw"
+  },
+  {
+   "name": "年代新聞",
+   "tier": "主要",
+   "cat": "電視",
+   "host": "eracom.com.tw"
+  },
+  {
+   "name": "新唐人亞太電視台",
+   "tier": "主要",
+   "cat": "電視",
+   "host": "ntdtv.com.tw"
+  },
+  {
+   "name": "中央社",
+   "tier": "主要",
+   "cat": "通訊社／廣播",
+   "host": "cna.com.tw"
+  },
+  {
+   "name": "中央廣播電臺 Rti",
+   "tier": "主要",
+   "cat": "通訊社／廣播",
+   "host": "rti.org.tw"
+  },
+  {
+   "name": "工商時報",
+   "tier": "主要",
+   "cat": "財經／雜誌",
+   "host": "ctee.com.tw"
+  },
+  {
+   "name": "鉅亨網",
+   "tier": "主要",
+   "cat": "財經／雜誌",
+   "host": "news.cnyes.com"
+  },
+  {
+   "name": "MoneyDJ",
+   "tier": "主要",
+   "cat": "財經／雜誌",
+   "host": "moneydj.com"
+  },
+  {
+   "name": "今周刊",
+   "tier": "主要",
+   "cat": "財經／雜誌",
+   "host": "businesstoday.com.tw"
+  },
+  {
+   "name": "商業周刊",
+   "tier": "主要",
+   "cat": "財經／雜誌",
+   "host": "businessweekly.com.tw"
+  },
+  {
+   "name": "天下雜誌",
+   "tier": "主要",
+   "cat": "財經／雜誌",
+   "host": "cw.com.tw"
+  },
+  {
+   "name": "遠見雜誌（含城市學）",
+   "tier": "主要",
+   "cat": "財經／雜誌",
+   "host": "gvm.com.tw"
+  },
+  {
+   "name": "數位時代",
+   "tier": "主要",
+   "cat": "財經／雜誌",
+   "host": "bnext.com.tw"
+  },
+  {
+   "name": "好房網News",
+   "tier": "主要",
+   "cat": "財經／雜誌",
+   "host": "news.housefun.com.tw"
+  },
+  {
+   "name": "TechNews科技新報",
+   "tier": "主要",
+   "cat": "財經／雜誌",
+   "host": "technews.tw"
+  },
+  {
+   "name": "環境資訊中心",
+   "tier": "主要",
+   "cat": "環境／深度／族群",
+   "host": "e-info.org.tw"
+  },
+  {
+   "name": "農傳媒",
+   "tier": "主要",
+   "cat": "環境／深度／族群",
+   "host": "agriharvest.tw"
+  },
+  {
+   "name": "上下游News&Market",
+   "tier": "主要",
+   "cat": "環境／深度／族群",
+   "host": "newsmarket.com.tw"
+  },
+  {
+   "name": "報導者",
+   "tier": "主要",
+   "cat": "環境／深度／族群",
+   "host": "twreporter.org"
+  },
+  {
+   "name": "台灣事實查核中心",
+   "tier": "主要",
+   "cat": "環境／深度／族群",
+   "host": "tfc-taiwan.org.tw"
+  },
+  {
+   "name": "原視新聞網（原文會）",
+   "tier": "主要",
+   "cat": "環境／深度／族群",
+   "host": "news.ipcf.org.tw"
+  },
+  {
+   "name": "客家電視台",
+   "tier": "主要",
+   "cat": "環境／深度／族群",
+   "host": "hakkatv.org.tw"
+  },
+  {
+   "name": "客新聞",
+   "tier": "主要",
+   "cat": "環境／深度／族群",
+   "host": "hakkanews.tw"
+  },
+  {
+   "name": "桃園電子報",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "tyenews.com"
+  },
+  {
+   "name": "葛瑪蘭新聞網（宜蘭）",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "kamalan-news.com"
+  },
+  {
+   "name": "宜蘭新聞網",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "travelnews.tw"
+  },
+  {
+   "name": "更生新聞網（花蓮）",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "ksnews.com.tw"
+  },
+  {
+   "name": "花蓮最速報／台東最速報",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "hsnews.com.tw"
+  },
+  {
+   "name": "今日花蓮NEWS",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "hualien-today.com"
+  },
+  {
+   "name": "台東電子報",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "taitung.news"
+  },
+  {
+   "name": "金門日報",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "kmdn.gov.tw"
+  },
+  {
+   "name": "金門GO資訊網",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "gokinmentour.com"
+  },
+  {
+   "name": "馬祖日報",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "matsu-news.gov.tw"
+  },
+  {
+   "name": "澎湖e傳媒",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "phnes.net"
+  },
+  {
+   "name": "澎湖日報",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "penghudaily.blogspot.com"
+  },
+  {
+   "name": "基隆海嗨",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "keelunghihi.com.tw"
+  },
+  {
+   "name": "苗栗時報",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "miaoli-news.com.tw"
+  },
+  {
+   "name": "彰化人彰化事新聞",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "changhuanews.com"
+  },
+  {
+   "name": "台中日報",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "tc-news.com.tw"
+  },
+  {
+   "name": "屏東小鎮資訊",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "news.tw789.net"
+  },
+  {
+   "name": "g4.village.tw（台南）",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "g4.village.tw"
+  },
+  {
+   "name": "cenews（宜蘭）",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "cenews.com.tw"
+  },
+  {
+   "name": "鳳信有線電視（高雄）",
+   "tier": "其他",
+   "cat": "地方媒體",
+   "host": "phoenixcatv.com.tw"
+  },
+  {
+   "name": "人間福報",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "merit-times.com.tw"
+  },
+  {
+   "name": "青年日報",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "ydn.com.tw"
+  },
+  {
+   "name": "國語日報",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "mdnkids.com"
+  },
+  {
+   "name": "自立晚報",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "idn.com.tw"
+  },
+  {
+   "name": "台灣時報",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "taiwantimes.com.tw"
+  },
+  {
+   "name": "臺灣導報",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "taiwanreports.com"
+  },
+  {
+   "name": "勁報",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "twpowernews.com"
+  },
+  {
+   "name": "大成報",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "greatnews.com.tw"
+  },
+  {
+   "name": "翻爆（中國時報）",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "turnnewsapp.com"
+  },
+  {
+   "name": "緯來新聞網",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "news.videoland.com.tw"
+  },
+  {
+   "name": "信吉衛視",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "sjtv.com.tw"
+  },
+  {
+   "name": "四季線上4gTV",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "4gtv.tv"
+  },
+  {
+   "name": "大愛電視",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "daai.tv"
+  },
+  {
+   "name": "國立教育廣播電臺",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "ner.gov.tw"
+  },
+  {
+   "name": "警察廣播電臺",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "pbs.gov.tw"
+  },
+  {
+   "name": "漢聲廣播電臺",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "voh.mnd.gov.tw"
+  },
+  {
+   "name": "正聲廣播電台",
+   "tier": "其他",
+   "cat": "報紙／廣電",
+   "host": "csbc.com.tw"
+  },
+  {
+   "name": "芋傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "taronews.tw"
+  },
+  {
+   "name": "台灣醒報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "anntw.com"
+  },
+  {
+   "name": "品觀點",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "pinview.com.tw"
+  },
+  {
+   "name": "新頭條",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "thehubnews.net"
+  },
+  {
+   "name": "獨家報導",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "scooptw.com"
+  },
+  {
+   "name": "今傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "focusnews.com.tw"
+  },
+  {
+   "name": "台灣好報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "newstaiwan.net"
+  },
+  {
+   "name": "報新聞",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "contentplatform.info"
+  },
+  {
+   "name": "台灣華報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "kingtop.com.tw"
+  },
+  {
+   "name": "台灣新聞雲",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "886.news"
+  },
+  {
+   "name": "元丰傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "yuanfengmedia.tw"
+  },
+  {
+   "name": "墨新聞",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "more-news.tw"
+  },
+  {
+   "name": "視傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "nvns.net"
+  },
+  {
+   "name": "波新聞",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "bo6s.com.tw"
+  },
+  {
+   "name": "互傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "hoomedia.com.tw"
+  },
+  {
+   "name": "警政時報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "tcpttw.com"
+  },
+  {
+   "name": "梅花新聞網",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "i-meihua.com"
+  },
+  {
+   "name": "台灣新聞雲報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "fclnews.com"
+  },
+  {
+   "name": "創新聞",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "pronews.tw"
+  },
+  {
+   "name": "樂聯網",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "leho.com.tw"
+  },
+  {
+   "name": "yesmedia",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "yesmedia.com.tw"
+  },
+  {
+   "name": "崛起新傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "rise-mediacorp.com"
+  },
+  {
+   "name": "記者爆料網",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "new-reporter.com"
+  },
+  {
+   "name": "台灣民眾電子報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "allnews.tw"
+  },
+  {
+   "name": "民眾新聞網",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "mypeoplevol.com"
+  },
+  {
+   "name": "ENN台灣電報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "enn.tw"
+  },
+  {
+   "name": "天天上新聞",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "mknews.com.tw"
+  },
+  {
+   "name": "樂上新聞網",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "news111.com.tw"
+  },
+  {
+   "name": "品傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "pinnews.com.tw"
+  },
+  {
+   "name": "勢傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "chinatrends.news"
+  },
+  {
+   "name": "主流傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "msntw.com"
+  },
+  {
+   "name": "焦點時報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "focus.586.com.tw"
+  },
+  {
+   "name": "引新聞",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "innews.com.tw"
+  },
+  {
+   "name": "壹傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "yimedia.com.tw"
+  },
+  {
+   "name": "台灣生活新聞",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "news.st-media.com.tw"
+  },
+  {
+   "name": "環球日報社",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "worldnews-tw.com"
+  },
+  {
+   "name": "鉅聞天下",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "bigmedia.com.tw"
+  },
+  {
+   "name": "立報傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "limedia.tw"
+  },
+  {
+   "name": "台灣捷報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "1658tw.com"
+  },
+  {
+   "name": "藍雀新傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "taiwanmagpie.com"
+  },
+  {
+   "name": "亞太新聞網",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "atanews.net"
+  },
+  {
+   "name": "暢NEWS",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "songnews.com.tw"
+  },
+  {
+   "name": "南部最大聲",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "ssno1.net"
+  },
+  {
+   "name": "CNMA新聞聯合網",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "cnma.org.tw"
+  },
+  {
+   "name": "polls.com.tw",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "polls.com.tw"
+  },
+  {
+   "name": "兩岸好報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "taiwandiginews.com.tw"
+  },
+  {
+   "name": "彪網媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "biao-news.com"
+  },
+  {
+   "name": "民生電子報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "lifenews.com.tw"
+  },
+  {
+   "name": "17news民生好報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "17news.net"
+  },
+  {
+   "name": "花花日報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "funnews.tw"
+  },
+  {
+   "name": "中華時報電子報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "chtime.ikh.tw"
+  },
+  {
+   "name": "福爾摩沙時報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "formosa.ikh.tw"
+  },
+  {
+   "name": "大宇宙新聞（民時新聞）",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "macrocosm.tw"
+  },
+  {
+   "name": "taidaily",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "taidaily.com"
+  },
+  {
+   "name": "tynews",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "tynews.com.tw"
+  },
+  {
+   "name": "好視新聞網",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "newsday.tw"
+  },
+  {
+   "name": "taiwannews.com",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "taiwannews.com"
+  },
+  {
+   "name": "twjinmedia",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "twjinmedia.com"
+  },
+  {
+   "name": "銳傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "vigormedia.tw"
+  },
+  {
+   "name": "震傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "zmedia.com.tw"
+  },
+  {
+   "name": "i-media愛傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "i-media.tw"
+  },
+  {
+   "name": "天地傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "tdns.net.tw"
+  },
+  {
+   "name": "睿傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "right-media.news"
+  },
+  {
+   "name": "南方快報",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "southnews.com.tw"
+  },
+  {
+   "name": "nvt.tw",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "nvt.tw"
+  },
+  {
+   "name": "新網新聞網",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "newnet.tw"
+  },
+  {
+   "name": "TDN善思新聞網",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "tdn.today"
+  },
+  {
+   "name": "奧丁丁新聞",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "news.owlting.com"
+  },
+  {
+   "name": "Knowing新聞",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "news.knowing.asia"
+  },
+  {
+   "name": "卡優新聞網",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "cardu.com.tw"
+  },
+  {
+   "name": "wennan.org.tw",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "wennan.org.tw"
+  },
+  {
+   "name": "新華報導",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "ccss3172.blogspot.com"
+  },
+  {
+   "name": "博識高科技",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "0916776467.posu.tw"
+  },
+  {
+   "name": "威傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "winnews.com.tw"
+  },
+  {
+   "name": "商傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "sunmedia.tw"
+  },
+  {
+   "name": "三星傳媒",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "tristarnews.com.tw"
+  },
+  {
+   "name": "maygoddejia",
+   "tier": "其他",
+   "cat": "中小型網路媒體",
+   "host": "maygoddejia.com.tw"
+  },
+  {
+   "name": "理財周刊",
+   "tier": "其他",
+   "cat": "財經／專業／健康",
+   "host": "moneyweekly.com.tw"
+  },
+  {
+   "name": "CMoney",
+   "tier": "其他",
+   "cat": "財經／專業／健康",
+   "host": "cmoney.tw"
+  },
+  {
+   "name": "現代保險雜誌",
+   "tier": "其他",
+   "cat": "財經／專業／健康",
+   "host": "rmim.com.tw"
+  },
+  {
+   "name": "住展雜誌",
+   "tier": "其他",
+   "cat": "財經／專業／健康",
+   "host": "myhousing.com.tw"
+  },
+  {
+   "name": "591新聞",
+   "tier": "其他",
+   "cat": "財經／專業／健康",
+   "host": "news.591.com.tw"
+  },
+  {
+   "name": "航貿週刊",
+   "tier": "其他",
+   "cat": "財經／專業／健康",
+   "host": "shippingdigest.tw"
+  },
+  {
+   "name": "行銷人",
+   "tier": "其他",
+   "cat": "財經／專業／健康",
+   "host": "marketersgo.com"
+  },
+  {
+   "name": "科技島",
+   "tier": "其他",
+   "cat": "財經／專業／健康",
+   "host": "technice.com.tw"
+  },
+  {
+   "name": "國家地理雜誌中文網",
+   "tier": "其他",
+   "cat": "財經／專業／健康",
+   "host": "natgeomedia.com"
+  },
+  {
+   "name": "Reccessary",
+   "tier": "其他",
+   "cat": "財經／專業／健康",
+   "host": "reccessary.com"
+  },
+  {
+   "name": "CSRone",
+   "tier": "其他",
+   "cat": "財經／專業／健康",
+   "host": "csrone.com"
+  },
+  {
+   "name": "健康醫療網",
+   "tier": "其他",
+   "cat": "財經／專業／健康",
+   "host": "healthnews.com.tw"
+  },
+  {
+   "name": "康健雜誌",
+   "tier": "其他",
+   "cat": "財經／專業／健康",
+   "host": "commonhealth.com.tw"
+  },
+  {
+   "name": "早安健康",
+   "tier": "其他",
+   "cat": "財經／專業／健康",
+   "host": "edh.tw"
+  },
+  {
+   "name": "蘋果仁",
+   "tier": "其他",
+   "cat": "財經／專業／健康",
+   "host": "applealmond.com"
+  },
+  {
+   "name": "苦勞網",
+   "tier": "其他",
+   "cat": "公民／評論／族群宗教",
+   "host": "coolloud.org.tw"
+  },
+  {
+   "name": "焦點事件",
+   "tier": "其他",
+   "cat": "公民／評論／族群宗教",
+   "host": "eventsinfocus.org"
+  },
+  {
+   "name": "PeoPo公民新聞",
+   "tier": "其他",
+   "cat": "公民／評論／族群宗教",
+   "host": "peopo.org"
+  },
+  {
+   "name": "公民行動影音紀錄資料庫",
+   "tier": "其他",
+   "cat": "公民／評論／族群宗教",
+   "host": "civilmedia.tw"
+  },
+  {
+   "name": "READr讀+",
+   "tier": "其他",
+   "cat": "公民／評論／族群宗教",
+   "host": "readr.tw"
+  },
+  {
+   "name": "沃草",
+   "tier": "其他",
+   "cat": "公民／評論／族群宗教",
+   "host": "watchout.tw"
+  },
+  {
+   "name": "MyGoPen",
+   "tier": "其他",
+   "cat": "公民／評論／族群宗教",
+   "host": "mygopen.com"
+  },
+  {
+   "name": "思想坦克",
+   "tier": "其他",
+   "cat": "公民／評論／族群宗教",
+   "host": "voicettank.org"
+  },
+  {
+   "name": "草根影響力新視野",
+   "tier": "其他",
+   "cat": "公民／評論／族群宗教",
+   "host": "grinews.com"
+  },
+  {
+   "name": "想想論壇",
+   "tier": "其他",
+   "cat": "公民／評論／族群宗教",
+   "host": "thinkingtaiwan.net"
+  },
+  {
+   "name": "新住民全球新聞網",
+   "tier": "其他",
+   "cat": "公民／評論／族群宗教",
+   "host": "news.immigration.gov.tw"
+  },
+  {
+   "name": "僑務電子報（僑新聞）",
+   "tier": "其他",
+   "cat": "公民／評論／族群宗教",
+   "host": "ocacnews.net"
+  },
+  {
+   "name": "TCnews慈善新聞網",
+   "tier": "其他",
+   "cat": "公民／評論／族群宗教",
+   "host": "tcnews.com.tw"
+  },
+  {
+   "name": "基督教論壇報",
+   "tier": "其他",
+   "cat": "公民／評論／族群宗教",
+   "host": "ct.org.tw"
+  },
+  {
+   "name": "基督教今日報",
+   "tier": "其他",
+   "cat": "公民／評論／族群宗教",
+   "host": "cdn-news.org"
+  },
+  {
+   "name": "網路溫度計DailyView",
+   "tier": "其他",
+   "cat": "生活／旅遊",
+   "host": "dailyview.tw"
+  },
+  {
+   "name": "WalkerLand窩客島",
+   "tier": "其他",
+   "cat": "生活／旅遊",
+   "host": "walkerland.com.tw"
+  },
+  {
+   "name": "欣傳媒",
+   "tier": "其他",
+   "cat": "生活／旅遊",
+   "host": "xinmedia.com"
+  },
+  {
+   "name": "旅奇傳媒",
+   "tier": "其他",
+   "cat": "生活／旅遊",
+   "host": "tromnimedia.com"
+  },
+  {
+   "name": "全國旅遊時報",
+   "tier": "其他",
+   "cat": "生活／旅遊",
+   "host": "z98737406.tw"
+  },
+  {
+   "name": "Women's Health",
+   "tier": "其他",
+   "cat": "生活／旅遊",
+   "host": "womenshealthmag.com"
+  },
+  {
+   "name": "瘋先生",
+   "tier": "其他",
+   "cat": "生活／旅遊",
+   "host": "mrmad.com.tw"
+  },
+  {
+   "name": "硬是要學",
+   "tier": "其他",
+   "cat": "生活／旅遊",
+   "host": "soft4fun.net"
+  },
+  {
+   "name": "癮科技Cool3c",
+   "tier": "其他",
+   "cat": "生活／旅遊",
+   "host": "cool3c.com"
+  },
+  {
+   "name": "ELLE",
+   "tier": "其他",
+   "cat": "生活／旅遊",
+   "host": "elle.com"
+  }
+ ]
+}

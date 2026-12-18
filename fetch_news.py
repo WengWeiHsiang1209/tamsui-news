@@ -45,6 +45,35 @@ OFF_WORD = ("演唱會", "開唱", "合體", "開賣", "售票", "搶票", "男�
             "明星", "票房", "電影", "影集", "劇集", "首映", "簽唱", "見面會", "球賽", "賽事", "MV", "專輯", "綜藝")
 OFF_URL = ("ent.", "/ent/", "star.", "/star/", "sports.", "/sports/", "/entertainment", "/fashion")
 
+# 媒體白名單：只收清單裡的媒體（data/media.json，由「臺灣淹水颱風水利新聞媒體清單.xlsx」轉成）
+try:
+    MEDIA = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "media.json"), encoding="utf-8"))["media"]
+except Exception:
+    MEDIA = []
+
+
+def media_of(source, url):
+    """依網址網域或來源名稱比對媒體清單，回傳 (等級, 名稱)；不在清單內回傳 None"""
+    host = urllib.parse.urlparse(url or "").netloc.lower()
+    host = host[4:] if host.startswith("www.") else host
+    if host and "news.google." not in host:
+        for m in MEDIA:
+            h = m["host"]
+            if h and (host == h or host.endswith("." + h)):
+                return m["tier"], m["name"]
+    src = _norm_media(source)
+    if len(src) >= 2:
+        for m in MEDIA:
+            core = _norm_media(m["name"])
+            if len(core) >= 2 and (core == src or core in src or src in core):
+                return m["tier"], m["name"]
+    return None
+
+
+def _norm_media(x):
+    return re.sub(r"（.*?）|\(.*?\)|新聞網|新聞雲|新聞|電子報|網|\s", "", x or "")
+
+
 QUERIES = [
     "(淹水 OR 積水 OR 豪雨 OR 大雨) (台北 OR 新北 OR 基隆 OR 桃園)",
     "(淡水河 OR 基隆河 OR 大漢溪 OR 新店溪 OR 景美溪)",
@@ -264,9 +293,14 @@ def main():
         cache = {}
     with ThreadPoolExecutor(8) as ex:
         res = list(ex.map(lambda n: verify(n, cache), cand))
-    kept, dropped, unknown = [], 0, 0
+    kept, dropped, unknown, unlisted = [], 0, 0, 0
     for n, (url, pub) in zip(cand, res):
         n["link"] = url
+        med = media_of(n.get("source", ""), url)
+        if not med:
+            unlisted += 1             # 不在媒體清單內（論壇、聊天室、內容農場等）
+            continue
+        n["tier"], n["media"] = med
         if any(k in url for k in OFF_URL):
             dropped += 1              # 娛樂、體育版面
             continue
@@ -309,6 +343,7 @@ def main():
         "alerts": [ser(a) for a in alerts[:15]],
         "news": [ser(n) for n in kept],
         "dropped_old": dropped,
+        "dropped_unlisted": unlisted,
         "errors": errors,
     }
     with open("data/news.json", "w", encoding="utf-8") as f:
