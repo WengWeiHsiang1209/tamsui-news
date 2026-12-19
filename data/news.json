@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-19T22:16+08:00",
+ "updated": "2026-12-20T02:36+08:00",
  "alerts": [
+  {
+   "title": "降雨",
+   "summary": "鋒面通過及東北季風影響，今(19日)晚至明(20日)上午北部地區及宜蘭(頭城)有局部大雨發生的機率，請注意瞬間大雨，山區請留意坍方、落石及溪水暴漲。",
+   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612192314.cap",
+   "source": "中央氣象署",
+   "time": "2026-12-19T23:14+08:00"
+  },
   {
    "title": "降雨",
    "summary": "鋒面通過及東北季風影響，易有短延時強降雨，今(19日)晚至明(20日)上午基隆北海岸、北部山區及宜蘭地區(頭城)有局部大雨發生的機率，山區請留意坍方、落石及溪水暴漲。",
@@ -67,18 +74,6 @@
    "tier": "主要",
    "media": "NOWnews今日新聞",
    "checked": false
-  },
-  {
-   "title": "影音/20261219鋒面通過+東北季風 下午基隆北海岸大雨特報",
-   "link": "https://www.thehubnews.net/archives/697345",
-   "source": "新頭條",
-   "time": "2026-12-19T17:31+08:00",
-   "places": [
-    "基隆"
-   ],
-   "tier": "其他",
-   "media": "新頭條",
-   "checked": true
   },
   {
    "title": "20261219鋒面通過+東北季風 下午基隆北海岸大雨特報",
@@ -155,6 +150,18 @@
    "checked": true
   },
   {
+   "title": "搶救水域生態！石門水庫放流8.7萬魚苗 延續活魚產業",
+   "link": "https://turnnewsapp.com/livenews/life/20261106002873-260405",
+   "source": "翻爆",
+   "time": "2026-12-19T15:31+08:00",
+   "places": [
+    "石門水庫"
+   ],
+   "tier": "其他",
+   "media": "翻爆（中國時報）",
+   "checked": false
+  },
+  {
    "title": "巴威颱風逼近 北市水門「只出不進」14時拖吊【最新快訊】",
    "link": "https://www.ttv.com.tw/videocity/video_play.asp?id=936634&sid=5&from=707",
    "source": "台視全球資訊網",
@@ -167,7 +174,7 @@
    "checked": false
   }
  ],
- "dropped_old": 1,
+ "dropped_old": 0,
  "dropped_unlisted": 1,
  "errors": []
 }
