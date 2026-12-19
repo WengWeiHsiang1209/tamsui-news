@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-20T02:36+08:00",
+ "updated": "2026-12-20T06:14+08:00",
  "alerts": [
+  {
+   "title": "降雨",
+   "summary": "東北季風影響，今(20日)清晨至上午北部地區、臺中山區及宜蘭(頭城)有局部大雨發生的機率，請注意瞬間大雨，山區請留意坍方、落石及溪水暴漲。",
+   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612200500.cap",
+   "source": "中央氣象署",
+   "time": "2026-12-20T05:00+08:00"
+  },
   {
    "title": "降雨",
    "summary": "鋒面通過及東北季風影響，今(19日)晚至明(20日)上午北部地區及宜蘭(頭城)有局部大雨發生的機率，請注意瞬間大雨，山區請留意坍方、落石及溪水暴漲。",
@@ -21,20 +28,6 @@
    "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612191535.cap",
    "source": "中央氣象署",
    "time": "2026-12-19T15:35+08:00"
-  },
-  {
-   "title": "降雨",
-   "summary": "東北季風影響，今(18)日新北、宜蘭地區及臺北山區、基隆北海岸有局部大雨發生的機率，山區請注意坍方及落石。",
-   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612180529.cap",
-   "source": "中央氣象署",
-   "time": "2026-12-18T05:29+08:00"
-  },
-  {
-   "title": "降雨",
-   "summary": "東北季風影響，今(18)日基隆北海岸及臺北山區有局部大雨發生的機率，山區請注意坍方及落石。",
-   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612180357.cap",
-   "source": "中央氣象署",
-   "time": "2026-12-18T03:57+08:00"
   }
  ],
  "news": [
@@ -125,18 +118,6 @@
    "checked": true
   },
   {
-   "title": "大雨特報擴及北部山區及宜蘭頭城 基隆北海岸仍在警戒範圍",
-   "link": "https://n.yam.com/Article/20261219189328",
-   "source": "蕃新聞",
-   "time": "2026-12-19T15:58+08:00",
-   "places": [
-    "基隆"
-   ],
-   "tier": "主要",
-   "media": "蕃新聞",
-   "checked": true
-  },
-  {
    "title": "出門要帶傘！氣象署：新北、基隆「大雨特報」 雨勢一路下到明天 | 天氣預報 | 生活",
    "link": "https://www.nownews.com/news/6902156",
    "source": "NOWnews今日新聞",
@@ -175,6 +156,6 @@
   }
  ],
  "dropped_old": 0,
- "dropped_unlisted": 1,
+ "dropped_unlisted": 2,
  "errors": []
 }
