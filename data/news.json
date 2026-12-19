@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:51+08:00",
+ "updated": "2026-12-19T10:16+08:00",
  "alerts": [
   {
    "title": "降雨",
@@ -38,7 +38,7 @@
   }
  ],
  "news": [],
- "dropped_old": 0,
+ "dropped_old": 1,
  "dropped_unlisted": 0,
  "errors": []
 }
