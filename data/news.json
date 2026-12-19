@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-19T10:16+08:00",
+ "updated": "2026-12-19T16:08+08:00",
  "alerts": [
+  {
+   "title": "降雨",
+   "summary": "鋒面通過及東北季風影響，今(19)日基隆北海岸有局部大雨發生的機率，請注意瞬間大雨，山區留意坍方及落石。",
+   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612191535.cap",
+   "source": "中央氣象署",
+   "time": "2026-12-19T15:35+08:00"
+  },
   {
    "title": "降雨",
    "summary": "東北季風影響，今(18)日新北、宜蘭地區及臺北山區、基隆北海岸有局部大雨發生的機率，山區請注意坍方及落石。",
@@ -28,17 +35,50 @@
    "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612171703.cap",
    "source": "中央氣象署",
    "time": "2026-12-17T17:03+08:00"
-  },
-  {
-   "title": "降雨",
-   "summary": "東北季風影響，今(17)日基隆北海岸有局部大雨發生的機率，請注意坍方及落石。",
-   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612171131.cap",
-   "source": "中央氣象署",
-   "time": "2026-12-17T11:31+08:00"
   }
  ],
- "news": [],
- "dropped_old": 1,
+ "news": [
+  {
+   "title": "基隆北海岸大雨特報 氣象署提醒留意瞬間大雨",
+   "link": "https://n.yam.com/Article/20261219189328",
+   "source": "蕃新聞",
+   "time": "2026-12-19T15:58+08:00",
+   "places": [
+    "基隆"
+   ],
+   "tier": "主要",
+   "media": "蕃新聞",
+   "checked": true
+  },
+  {
+   "title": "出門要帶傘！氣象署：新北、基隆「大雨特報」 雨勢一路下到明天 | 天氣預報 | 生活",
+   "link": "https://www.nownews.com/news/6902156",
+   "source": "NOWnews今日新聞",
+   "time": "2026-12-19T15:46+08:00",
+   "places": [
+    "新北",
+    "基隆"
+   ],
+   "tier": "主要",
+   "media": "NOWnews今日新聞",
+   "checked": true
+  },
+  {
+   "title": "巴威颱風逼近 北市水門「只出不進」14時拖吊【最新快訊】",
+   "link": "https://www.ttv.com.tw/videocity/video_play.asp?id=936634&sid=5&from=707",
+   "source": "台視全球資訊網",
+   "time": "2026-12-19T14:45+08:00",
+   "places": [
+    "北市"
+   ],
+   "tier": "主要",
+   "media": "台視新聞網",
+   "checked": false
+  }
+ ],
+ "dropped_old": 2,
  "dropped_unlisted": 0,
- "errors": []
+ "errors": [
+  "Google 新聞「(抽水站 OR 疏散門 OR 堤防) (台北 OR 新北)」：HTTP Error 429: Too Many Requests"
+ ]
 }
