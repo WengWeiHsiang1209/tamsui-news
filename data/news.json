@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-20T06:14+08:00",
+ "updated": "2026-12-20T09:07+08:00",
  "alerts": [
+  {
+   "title": "降雨",
+   "summary": "東北季風影響，今(20日)上午北部地區、臺中山區、宜蘭(頭城)及花蓮山區(秀林)有局部大雨發生的機率，請注意瞬間大雨，山區請留意坍方、落石及溪水暴漲。",
+   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612200749.cap",
+   "source": "中央氣象署",
+   "time": "2026-12-20T07:49+08:00"
+  },
   {
    "title": "降雨",
    "summary": "東北季風影響，今(20日)清晨至上午北部地區、臺中山區及宜蘭(頭城)有局部大雨發生的機率，請注意瞬間大雨，山區請留意坍方、落石及溪水暴漲。",
@@ -155,7 +162,7 @@
    "checked": false
   }
  ],
- "dropped_old": 0,
+ "dropped_old": 1,
  "dropped_unlisted": 2,
  "errors": []
 }
