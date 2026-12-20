@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:31+08:00",
+ "updated": "2026-12-21T06:29+08:00",
  "alerts": [
   {
    "title": "降雨",
@@ -95,23 +95,9 @@
    "tier": "主要",
    "media": "自由時報",
    "checked": true
-  },
-  {
-   "title": "影音/20261219鋒面通過+東北季風 下午基隆北海岸大雨特報",
-   "link": "https://pinnews.com.tw/archives/171409",
-   "source": "品傳媒",
-   "time": "2026-12-20T04:05+08:00",
-   "places": [
-    "基隆"
-   ],
-   "tier": "其他",
-   "media": "品傳媒",
-   "checked": true
   }
  ],
  "dropped_old": 1,
  "dropped_unlisted": 1,
- "errors": [
-  "Google 新聞「(淡水河 OR 基隆河 OR 大漢溪 OR 新店溪 OR 景美溪)」：HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
