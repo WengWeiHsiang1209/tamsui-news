@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:29+08:00",
+ "updated": "2026-12-21T10:15+08:00",
  "alerts": [
   {
    "title": "降雨",
@@ -44,60 +44,14 @@
    "time": "2026-12-19T15:35+08:00"
   }
  ],
- "news": [
-  {
-   "title": "12/20大雨特報涵蓋11縣市，幾點出門好？竹北下午3時、信義和板橋傍晚6時降雨機率降至2成",
-   "link": "https://maygoddejia.com.tw/taiwan-rainy-sunday-outings-dec-20-2026/",
-   "source": "maygoddejia.com.tw",
-   "time": "2026-12-20T13:18+08:00",
-   "places": [
-    "板橋",
-    "信義"
-   ],
-   "tier": "其他",
-   "media": "maygoddejia",
-   "checked": true
-  },
-  {
-   "title": "薔琵颱風來襲 新北淡水雨勢增加.陣風估達11級【最新快訊】",
-   "link": "https://www.ttv.com.tw/videocity/video_play.asp?id=955065&sid=5&from=707",
-   "source": "台視全球資訊網",
-   "time": "2026-12-20T13:05+08:00",
-   "places": [
-    "新北",
-    "淡水"
-   ],
-   "tier": "主要",
-   "media": "台視新聞網",
-   "checked": false
-  },
-  {
-   "title": "新北水利局「智慧防汛平台」 獲政府服務獎最高榮譽",
-   "link": "https://news.ltn.com.tw/amp/news/NewTaipei/breakingnews/5678271",
-   "source": "自由時報",
-   "time": "2026-12-20T10:22+08:00",
-   "places": [
-    "新北"
-   ],
-   "tier": "主要",
-   "media": "自由時報",
-   "checked": true
-  },
-  {
-   "title": "新北板橋自來水管破裂 道路淹水、交通受阻",
-   "link": "https://news.ltn.com.tw/news/life/breakingnews/5678244",
-   "source": "自由時報",
-   "time": "2026-12-20T09:24+08:00",
-   "places": [
-    "新北",
-    "板橋"
-   ],
-   "tier": "主要",
-   "media": "自由時報",
-   "checked": true
-  }
- ],
- "dropped_old": 1,
- "dropped_unlisted": 1,
- "errors": []
+ "news": [],
+ "dropped_old": 0,
+ "dropped_unlisted": 0,
+ "errors": [
+  "Google 新聞「(淹水 OR 積水 OR 豪雨 OR 大雨) (台北 OR 新北 OR 基隆 OR 桃園)」：HTTP Error 503: Service Unavailable",
+  "Google 新聞「(淡水河 OR 基隆河 OR 大漢溪 OR 新店溪 OR 景美溪)」：HTTP Error 503: Service Unavailable",
+  "Google 新聞「(石門水庫 OR 翡翠水庫 OR 員山子分洪)」：HTTP Error 503: Service Unavailable",
+  "Google 新聞「(颱風 OR 豪雨特報) (北部 OR 台北 OR 新北)」：HTTP Error 503: Service Unavailable",
+  "Google 新聞「(抽水站 OR 疏散門 OR 堤防) (台北 OR 新北)」：HTTP Error 429: Too Many Requests"
+ ]
 }
