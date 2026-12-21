@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:10+08:00",
+ "updated": "2026-12-22T03:07+08:00",
  "alerts": [
   {
    "title": "降雨",
@@ -21,28 +21,26 @@
    "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612200500.cap",
    "source": "中央氣象署",
    "time": "2026-12-20T05:00+08:00"
-  },
-  {
-   "title": "降雨",
-   "summary": "鋒面通過及東北季風影響，今(19日)晚至明(20日)上午北部地區及宜蘭(頭城)有局部大雨發生的機率，請注意瞬間大雨，山區請留意坍方、落石及溪水暴漲。",
-   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612192314.cap",
-   "source": "中央氣象署",
-   "time": "2026-12-19T23:14+08:00"
-  },
-  {
-   "title": "降雨",
-   "summary": "鋒面通過及東北季風影響，易有短延時強降雨，今(19日)晚至明(20日)上午基隆北海岸、北部山區及宜蘭地區(頭城)有局部大雨發生的機率，山區請留意坍方、落石及溪水暴漲。",
-   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612191736.cap",
-   "source": "中央氣象署",
-   "time": "2026-12-19T17:36+08:00"
   }
  ],
  "news": [
   {
+   "title": "AI如何助攻新北治水？網路聲量居六都之冠 從智慧防汛、河川復育看8年蛻變｜熱門話題",
+   "link": "https://dailyview.tw/popular/detail/34317",
+   "source": "網路溫度計 DailyView",
+   "time": "2026-12-21T17:00+08:00",
+   "places": [
+    "新北"
+   ],
+   "tier": "其他",
+   "media": "網路溫度計DailyView",
+   "checked": true
+  },
+  {
    "title": "水利局發表新書《六水･新北》 分享八年河川治理經驗",
    "link": "https://www.taiwanhot.net/news/1157714/%E6%B0%B4%E5%88%A9%E5%B1%80%E7%99%BC%E8%A1%A8%E6%96%B0%E6%9B%B8%E3%80%8A%E5%85%AD%E6%B0%B4%EF%BD%A5%E6%96%B0%E5%8C%97%E3%80%8B+%E5%88%86%E4%BA%AB%E5%85%AB%E5%B9%B4%E6%B2%B3%E5%B7%9D%E6%B2%BB%E7%90%86%E7%B6%93%E9%A9%97",
    "source": "台灣好新聞",
-   "time": "2026-12-21T15:57+08:00",
+   "time": "2026-12-21T16:04+08:00",
    "places": [
     "新北"
    ],
@@ -61,45 +59,9 @@
    "tier": "其他",
    "media": "報新聞",
    "checked": false
-  },
-  {
-   "title": "下雨釀禍！國道3號、關渡大橋路面積水 車輛失控釀事故",
-   "link": "https://news.ebc.net.tw/news/society/586681",
-   "source": "東森新聞",
-   "time": "2026-12-20T20:35+08:00",
-   "places": [
-    "關渡"
-   ],
-   "tier": "主要",
-   "media": "東森新聞",
-   "checked": true
-  },
-  {
-   "title": "積水路滑「打水漂」！ 關渡大橋4車連環撞2人傷- 綜合",
-   "link": "https://news.cts.com.tw/cts/general/202612/202612203113991.html",
-   "source": "華視新聞網",
-   "time": "2026-12-20T18:15+08:00",
-   "places": [
-    "關渡"
-   ],
-   "tier": "主要",
-   "media": "華視新聞網",
-   "checked": false
-  },
-  {
-   "title": "截油槽排水管堵塞！ 新莊宏匯廣場地下停車場嚴重積水",
-   "link": "https://www.ftvnews.com.tw/news/detail/2026C20S04M1",
-   "source": "民視新聞網",
-   "time": "2026-12-20T17:47+08:00",
-   "places": [
-    "新莊"
-   ],
-   "tier": "主要",
-   "media": "民視新聞網",
-   "checked": false
   }
  ],
  "dropped_old": 1,
- "dropped_unlisted": 1,
+ "dropped_unlisted": 0,
  "errors": []
 }
