@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:15+08:00",
+ "updated": "2026-12-21T17:10+08:00",
  "alerts": [
   {
    "title": "降雨",
@@ -35,23 +35,71 @@
    "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612191736.cap",
    "source": "中央氣象署",
    "time": "2026-12-19T17:36+08:00"
-  },
-  {
-   "title": "降雨",
-   "summary": "鋒面通過及東北季風影響，今(19)日基隆北海岸有局部大雨發生的機率，請注意瞬間大雨，山區留意坍方及落石。",
-   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612191535.cap",
-   "source": "中央氣象署",
-   "time": "2026-12-19T15:35+08:00"
   }
  ],
- "news": [],
- "dropped_old": 0,
- "dropped_unlisted": 0,
- "errors": [
-  "Google 新聞「(淹水 OR 積水 OR 豪雨 OR 大雨) (台北 OR 新北 OR 基隆 OR 桃園)」：HTTP Error 503: Service Unavailable",
-  "Google 新聞「(淡水河 OR 基隆河 OR 大漢溪 OR 新店溪 OR 景美溪)」：HTTP Error 503: Service Unavailable",
-  "Google 新聞「(石門水庫 OR 翡翠水庫 OR 員山子分洪)」：HTTP Error 503: Service Unavailable",
-  "Google 新聞「(颱風 OR 豪雨特報) (北部 OR 台北 OR 新北)」：HTTP Error 503: Service Unavailable",
-  "Google 新聞「(抽水站 OR 疏散門 OR 堤防) (台北 OR 新北)」：HTTP Error 429: Too Many Requests"
- ]
+ "news": [
+  {
+   "title": "水利局發表新書《六水･新北》 分享八年河川治理經驗",
+   "link": "https://www.taiwanhot.net/news/1157714/%E6%B0%B4%E5%88%A9%E5%B1%80%E7%99%BC%E8%A1%A8%E6%96%B0%E6%9B%B8%E3%80%8A%E5%85%AD%E6%B0%B4%EF%BD%A5%E6%96%B0%E5%8C%97%E3%80%8B+%E5%88%86%E4%BA%AB%E5%85%AB%E5%B9%B4%E6%B2%B3%E5%B7%9D%E6%B2%BB%E7%90%86%E7%B6%93%E9%A9%97",
+   "source": "台灣好新聞",
+   "time": "2026-12-21T15:57+08:00",
+   "places": [
+    "新北"
+   ],
+   "tier": "主要",
+   "media": "台灣好新聞",
+   "checked": false
+  },
+  {
+   "title": "八年治水寫下河川與城市共生歷程 《六水･新北》記錄工程背後守護故事",
+   "link": "https://www.contentplatform.info/articles/630780/%E5%85%AB%E5%B9%B4%E6%B2%BB%E6%B0%B4%E5%AF%AB%E4%B8%8B%E6%B2%B3%E5%B7%9D%E8%88%87%E5%9F%8E%E5%B8%82%E5%85%B1%E7%94%9F%E6%AD%B7%E7%A8%8B-%E3%80%8A%E5%85%AD%E6%B0%B4%EF%BD%A5%E6%96%B0%E5%8C%97/",
+   "source": "報新聞 Mega News",
+   "time": "2026-12-21T15:00+08:00",
+   "places": [
+    "新北"
+   ],
+   "tier": "其他",
+   "media": "報新聞",
+   "checked": false
+  },
+  {
+   "title": "下雨釀禍！國道3號、關渡大橋路面積水 車輛失控釀事故",
+   "link": "https://news.ebc.net.tw/news/society/586681",
+   "source": "東森新聞",
+   "time": "2026-12-20T20:35+08:00",
+   "places": [
+    "關渡"
+   ],
+   "tier": "主要",
+   "media": "東森新聞",
+   "checked": true
+  },
+  {
+   "title": "積水路滑「打水漂」！ 關渡大橋4車連環撞2人傷- 綜合",
+   "link": "https://news.cts.com.tw/cts/general/202612/202612203113991.html",
+   "source": "華視新聞網",
+   "time": "2026-12-20T18:15+08:00",
+   "places": [
+    "關渡"
+   ],
+   "tier": "主要",
+   "media": "華視新聞網",
+   "checked": false
+  },
+  {
+   "title": "截油槽排水管堵塞！ 新莊宏匯廣場地下停車場嚴重積水",
+   "link": "https://www.ftvnews.com.tw/news/detail/2026C20S04M1",
+   "source": "民視新聞網",
+   "time": "2026-12-20T17:47+08:00",
+   "places": [
+    "新莊"
+   ],
+   "tier": "主要",
+   "media": "民視新聞網",
+   "checked": false
+  }
+ ],
+ "dropped_old": 1,
+ "dropped_unlisted": 1,
+ "errors": []
 }
