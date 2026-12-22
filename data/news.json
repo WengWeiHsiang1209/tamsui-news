@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:01+08:00",
+ "updated": "2026-12-23T00:53+08:00",
  "alerts": [],
  "news": [
   {
@@ -28,9 +28,9 @@
    "checked": true
   }
  ],
- "dropped_old": 0,
+ "dropped_old": 3,
  "dropped_unlisted": 0,
  "errors": [
-  "Google 新聞「(石門水庫 OR 翡翠水庫 OR 員山子分洪)」：HTTP Error 429: Too Many Requests"
+  "Google 新聞「(淡水河 OR 基隆河 OR 大漢溪 OR 新店溪 OR 景美溪)」：HTTP Error 429: Too Many Requests"
  ]
 }
