@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:53+08:00",
+ "updated": "2026-12-23T06:04+08:00",
  "alerts": [],
  "news": [
   {
@@ -16,7 +16,7 @@
   },
   {
    "title": "AI如何助攻新北治水？網路聲量居六都之冠從智慧防汛、河川復育看8年蛻變| 大台北| 地方",
-   "link": "https://udn.com/news/story/7323/9954518?from=udn-ch1_breaknews-1-0-news",
+   "link": "https://udn.com/news/story/7323/9954518?from=udn-ch1_breaknews-1-cate3-news",
    "source": "UDN",
    "time": "2026-12-22T08:41+08:00",
    "places": [
@@ -28,9 +28,7 @@
    "checked": true
   }
  ],
- "dropped_old": 3,
+ "dropped_old": 2,
  "dropped_unlisted": 0,
- "errors": [
-  "Google 新聞「(淡水河 OR 基隆河 OR 大漢溪 OR 新店溪 OR 景美溪)」：HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
