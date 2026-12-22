@@ -1,41 +1,36 @@
 {
- "updated": "2026-12-22T09:30+08:00",
- "alerts": [
-  {
-   "title": "降雨",
-   "summary": "東北季風影響，今(20)日北部地區、臺中及南投山區、宜蘭(頭城)及花蓮山區(秀林)有局部大雨發生的機率，請注意瞬間大雨，山區請留意坍方、落石及溪水暴漲。",
-   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612201147.cap",
-   "source": "中央氣象署",
-   "time": "2026-12-20T11:47+08:00"
-  }
- ],
+ "updated": "2026-12-22T17:01+08:00",
+ "alerts": [],
  "news": [
   {
-   "title": "水利局發表新書《六水･新北》 分享八年河川治理經驗",
-   "link": "https://www.taiwanhot.net/news/1157714/%E6%B0%B4%E5%88%A9%E5%B1%80%E7%99%BC%E8%A1%A8%E6%96%B0%E6%9B%B8%E3%80%8A%E5%85%AD%E6%B0%B4%EF%BD%A5%E6%96%B0%E5%8C%97%E3%80%8B+%E5%88%86%E4%BA%AB%E5%85%AB%E5%B9%B4%E6%B2%B3%E5%B7%9D%E6%B2%BB%E7%90%86%E7%B6%93%E9%A9%97",
-   "source": "台灣好新聞",
-   "time": "2026-12-21T16:04+08:00",
+   "title": "【台北大學都市計劃所】給洪水空間：台美土地策略交流會",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44U0xHazhEM3lieFlCa21xVHRqMU0yODAwVjh2Y3BBdTgzRFBTSEtWdnh0OGYtN3JRVnduWi1pOHFoU1AyQ1NSQW5FVU5QdHM?oc=5",
+   "source": "環境資訊中心",
+   "time": "2026-12-22T14:06+08:00",
    "places": [
-    "新北"
+    "台北"
    ],
    "tier": "主要",
-   "media": "台灣好新聞",
+   "media": "環境資訊中心",
    "checked": false
   },
   {
-   "title": "八年治水寫下河川與城市共生歷程 《六水･新北》記錄工程背後守護故事",
-   "link": "https://www.contentplatform.info/articles/630780/%E5%85%AB%E5%B9%B4%E6%B2%BB%E6%B0%B4%E5%AF%AB%E4%B8%8B%E6%B2%B3%E5%B7%9D%E8%88%87%E5%9F%8E%E5%B8%82%E5%85%B1%E7%94%9F%E6%AD%B7%E7%A8%8B-%E3%80%8A%E5%85%AD%E6%B0%B4%EF%BD%A5%E6%96%B0%E5%8C%97/",
-   "source": "報新聞 Mega News",
-   "time": "2026-12-21T15:00+08:00",
+   "title": "AI如何助攻新北治水？網路聲量居六都之冠從智慧防汛、河川復育看8年蛻變| 大台北| 地方",
+   "link": "https://udn.com/news/story/7323/9954518?from=udn-ch1_breaknews-1-0-news",
+   "source": "UDN",
+   "time": "2026-12-22T08:41+08:00",
    "places": [
+    "台北",
     "新北"
    ],
-   "tier": "其他",
-   "media": "報新聞",
-   "checked": false
+   "tier": "主要",
+   "media": "聯合新聞網（聯合報）",
+   "checked": true
   }
  ],
- "dropped_old": 1,
- "dropped_unlisted": 1,
- "errors": []
+ "dropped_old": 0,
+ "dropped_unlisted": 0,
+ "errors": [
+  "Google 新聞「(石門水庫 OR 翡翠水庫 OR 員山子分洪)」：HTTP Error 429: Too Many Requests"
+ ]
 }
