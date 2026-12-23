@@ -1,33 +1,21 @@
 {
- "updated": "2026-12-23T10:29+08:00",
+ "updated": "2026-12-23T18:16+08:00",
  "alerts": [],
  "news": [
   {
-   "title": "【台北大學都市計劃所】給洪水空間：台美土地策略交流會",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44U0xHazhEM3lieFlCa21xVHRqMU0yODAwVjh2Y3BBdTgzRFBTSEtWdnh0OGYtN3JRVnduWi1pOHFoU1AyQ1NSQW5FVU5QdHM?oc=5",
-   "source": "環境資訊中心",
-   "time": "2026-12-22T14:06+08:00",
+   "title": "耶誕寒流急凍！颱風論壇1圖曝氣溫走勢 台北恐下探個位數低溫",
+   "link": "https://news.ltn.com.tw/news/life/breakingnews/5681332",
+   "source": "自由時報",
+   "time": "2026-12-23T13:46+08:00",
    "places": [
     "台北"
    ],
    "tier": "主要",
-   "media": "環境資訊中心",
-   "checked": false
-  },
-  {
-   "title": "過去惡臭「黑龍江」如何華麗轉身？新北治水讓河川重新呼吸",
-   "link": "https://truemii.chinatimes.com/content/20261222001133-265003",
-   "source": "觸mii",
-   "time": "2026-12-22T10:59+08:00",
-   "places": [
-    "新北"
-   ],
-   "tier": "主要",
-   "media": "中時新聞網（中國時報）",
+   "media": "自由時報",
    "checked": true
   }
  ],
- "dropped_old": 3,
+ "dropped_old": 1,
  "dropped_unlisted": 0,
  "errors": []
 }
