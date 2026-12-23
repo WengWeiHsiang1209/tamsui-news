@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:27+08:00",
+ "updated": "2026-12-24T07:07+08:00",
  "alerts": [],
  "news": [
   {
@@ -15,7 +15,7 @@
    "checked": true
   }
  ],
- "dropped_old": 1,
+ "dropped_old": 0,
  "dropped_unlisted": 0,
  "errors": []
 }
