@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:04+08:00",
+ "updated": "2026-12-23T10:29+08:00",
  "alerts": [],
  "news": [
   {
@@ -15,20 +15,19 @@
    "checked": false
   },
   {
-   "title": "AI如何助攻新北治水？網路聲量居六都之冠從智慧防汛、河川復育看8年蛻變| 大台北| 地方",
-   "link": "https://udn.com/news/story/7323/9954518?from=udn-ch1_breaknews-1-cate3-news",
-   "source": "UDN",
-   "time": "2026-12-22T08:41+08:00",
+   "title": "過去惡臭「黑龍江」如何華麗轉身？新北治水讓河川重新呼吸",
+   "link": "https://truemii.chinatimes.com/content/20261222001133-265003",
+   "source": "觸mii",
+   "time": "2026-12-22T10:59+08:00",
    "places": [
-    "台北",
     "新北"
    ],
    "tier": "主要",
-   "media": "聯合新聞網（聯合報）",
+   "media": "中時新聞網（中國時報）",
    "checked": true
   }
  ],
- "dropped_old": 2,
+ "dropped_old": 3,
  "dropped_unlisted": 0,
  "errors": []
 }
