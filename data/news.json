@@ -1,30 +1,18 @@
 {
- "updated": "2026-12-24T11:23+08:00",
+ "updated": "2026-12-24T19:36+08:00",
  "alerts": [],
  "news": [
   {
    "title": "從跑贏暴雨到讓河川重回生活，新北的六道治水課題",
    "link": "https://csr.cw.com.tw/article/44978",
    "source": "CSR@天下",
-   "time": "2026-12-24T10:06+08:00",
+   "time": "2026-12-24T00:00+08:00",
    "places": [
     "新北"
    ],
    "tier": "主要",
    "media": "天下雜誌",
    "checked": false
-  },
-  {
-   "title": "耶誕寒流急凍！颱風論壇1圖曝氣溫走勢 台北恐下探個位數低溫",
-   "link": "https://news.ltn.com.tw/news/life/breakingnews/5681332",
-   "source": "自由時報",
-   "time": "2026-12-23T13:46+08:00",
-   "places": [
-    "台北"
-   ],
-   "tier": "主要",
-   "media": "自由時報",
-   "checked": true
   }
  ],
  "dropped_old": 0,
