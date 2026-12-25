@@ -1,10 +1,21 @@
 {
- "updated": "2026-12-25T22:04+08:00",
+ "updated": "2026-12-26T03:55+08:00",
  "alerts": [],
- "news": [],
+ "news": [
+  {
+   "title": "蔣萬安找白這人掌翡翠水庫！康仁俊酸酬庸到難看：選前把水庫說得多重要",
+   "link": "https://www.setn.com/news/1961634",
+   "source": "三立新聞",
+   "time": "2026-12-26T01:49+08:00",
+   "places": [
+    "翡翠水庫"
+   ],
+   "tier": "主要",
+   "media": "三立新聞網",
+   "checked": true
+  }
+ ],
  "dropped_old": 0,
  "dropped_unlisted": 0,
- "errors": [
-  "Google 新聞「(石門水庫 OR 翡翠水庫 OR 員山子分洪)」：HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
