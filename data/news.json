@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-26T08:09+08:00",
+ "updated": "2026-12-26T14:03+08:00",
  "alerts": [
+  {
+   "title": "降雨",
+   "summary": "東北季風影響，今(26)日北海岸、臺北山區及花蓮山區有局部大雨發生的機率，請慎防坍方及落石。",
+   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612261023.cap",
+   "source": "中央氣象署",
+   "time": "2026-12-26T10:23+08:00"
+  },
   {
    "title": "降雨",
    "summary": "東北季風影響，今(26)日北海岸、臺北山區及花蓮山區有局部大雨發生的機率，請慎防坍方及落石。",
@@ -10,6 +17,18 @@
   }
  ],
  "news": [
+  {
+   "title": "寒流發威！太平山下雪了 大台北、宜花山區防大雨",
+   "link": "https://news.ebc.net.tw/news/living/587582",
+   "source": "東森新聞",
+   "time": "2026-12-26T08:07+08:00",
+   "places": [
+    "台北"
+   ],
+   "tier": "主要",
+   "media": "東森新聞",
+   "checked": true
+  },
   {
    "title": "蔣萬安找白這人掌翡翠水庫！康仁俊酸酬庸到難看：選前把水庫說得多重要",
    "link": "https://www.setn.com/news/1961634",
