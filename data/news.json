@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-26T03:55+08:00",
- "alerts": [],
+ "updated": "2026-12-26T08:09+08:00",
+ "alerts": [
+  {
+   "title": "降雨",
+   "summary": "東北季風影響，今(26)日北海岸、臺北山區及花蓮山區有局部大雨發生的機率，請慎防坍方及落石。",
+   "link": "https://alerts.ncdr.nat.gov.tw/Capstorage/CWA/2026/Weather_warnings_RAIN/fifows_extremely-rain_202612260444.cap",
+   "source": "中央氣象署",
+   "time": "2026-12-26T04:44+08:00"
+  }
+ ],
  "news": [
   {
    "title": "蔣萬安找白這人掌翡翠水庫！康仁俊酸酬庸到難看：選前把水庫說得多重要",
