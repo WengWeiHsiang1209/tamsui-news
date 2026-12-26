@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:03+08:00",
+ "updated": "2026-12-26T21:18+08:00",
  "alerts": [
   {
    "title": "降雨",
@@ -28,21 +28,9 @@
    "tier": "主要",
    "media": "東森新聞",
    "checked": true
-  },
-  {
-   "title": "蔣萬安找白這人掌翡翠水庫！康仁俊酸酬庸到難看：選前把水庫說得多重要",
-   "link": "https://www.setn.com/news/1961634",
-   "source": "三立新聞",
-   "time": "2026-12-26T01:49+08:00",
-   "places": [
-    "翡翠水庫"
-   ],
-   "tier": "主要",
-   "media": "三立新聞網",
-   "checked": true
   }
  ],
- "dropped_old": 0,
+ "dropped_old": 1,
  "dropped_unlisted": 0,
  "errors": []
 }
