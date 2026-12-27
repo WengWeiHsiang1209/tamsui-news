@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:49+08:00",
+ "updated": "2026-12-27T10:38+08:00",
  "alerts": [
   {
    "title": "降雨",
@@ -16,20 +16,7 @@
    "time": "2026-12-26T04:44+08:00"
   }
  ],
- "news": [
-  {
-   "title": "寒流發威！太平山下雪了 大台北、宜花山區防大雨",
-   "link": "https://news.ebc.net.tw/news/living/587582",
-   "source": "東森新聞",
-   "time": "2026-12-26T08:07+08:00",
-   "places": [
-    "台北"
-   ],
-   "tier": "主要",
-   "media": "東森新聞",
-   "checked": true
-  }
- ],
+ "news": [],
  "dropped_old": 0,
  "dropped_unlisted": 0,
  "errors": []
