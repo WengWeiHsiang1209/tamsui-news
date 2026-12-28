@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-28T10:53+08:00",
+ "updated": "2026-12-28T19:43+08:00",
  "alerts": [],
- "news": [],
+ "news": [
+  {
+   "title": "地震、颱風來襲怎麼吃？中山醫大營養系教你聰明備糧",
+   "link": "https://n.yam.com/Article/20261228366409",
+   "source": "蕃新聞",
+   "time": "2026-12-28T10:29+08:00",
+   "places": [
+    "中山"
+   ],
+   "tier": "主要",
+   "media": "蕃新聞",
+   "checked": true
+  }
+ ],
  "dropped_old": 0,
  "dropped_unlisted": 0,
  "errors": []
