@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-29T21:37+08:00",
+ "updated": "2026-12-30T05:15+08:00",
  "alerts": [],
- "news": [],
+ "news": [
+  {
+   "title": "新北北海岸防局部大雨 氣象署特報原定至30日上午11時",
+   "link": "https://n.yam.com/Article/20261229740030",
+   "source": "蕃新聞",
+   "time": "2026-12-29T23:14+08:00",
+   "places": [
+    "新北"
+   ],
+   "tier": "主要",
+   "media": "蕃新聞",
+   "checked": true
+  }
+ ],
  "dropped_old": 0,
  "dropped_unlisted": 0,
  "errors": []
