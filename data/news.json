@@ -1,20 +1,7 @@
 {
- "updated": "2026-12-30T17:26+08:00",
+ "updated": "2026-12-31T01:42+08:00",
  "alerts": [],
- "news": [
-  {
-   "title": "新北北海岸雨勢趨緩 氣象署上午7時35分解除大雨特報",
-   "link": "https://n.yam.com/Article/20261229740030",
-   "source": "蕃新聞",
-   "time": "2026-12-29T23:14+08:00",
-   "places": [
-    "新北"
-   ],
-   "tier": "主要",
-   "media": "蕃新聞",
-   "checked": true
-  }
- ],
+ "news": [],
  "dropped_old": 0,
  "dropped_unlisted": 0,
  "errors": []
