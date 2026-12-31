@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-31T23:22+08:00",
+ "updated": "2027-01-01T05:53+08:00",
  "alerts": [],
  "news": [
+  {
+   "title": "台北跨年｜大雨澆不熄熱情！12.3萬人嗨翻信義區 北捷周邊4站運量21萬人次",
+   "link": "https://www.knews.com.tw/news/A4750CCB86051499E3812DF5AA6BE5E6",
+   "source": "知新聞",
+   "time": "2026-12-31T17:52+08:00",
+   "places": [
+    "台北",
+    "信義"
+   ],
+   "tier": "主要",
+   "media": "知新聞",
+   "checked": true
+  },
   {
    "title": "聯華富岡物流領照用「颱風修繕」解套？ 桃園建管處神邏輯遭疑雙重標準",
    "link": "https://tw.news.yahoo.com/%E8%81%AF%E8%8F%AF%E5%AF%8C%E5%B2%A1%E7%89%A9%E6%B5%81%E9%A0%98%E7%85%A7%E7%94%A8-%E9%A2%B1%E9%A2%A8%E4%BF%AE%E7%B9%95-%E8%A7%A3%E5%A5%97-%E6%A1%83%E5%9C%92%E5%BB%BA%E7%AE%A1%E8%99%95%E7%A5%9E%E9%82%8F%E8%BC%AF%E9%81%AD%E7%96%91%E9%9B%99%E9%87%8D%E6%A8%99%E6%BA%96-045500645.html",
@@ -13,11 +26,21 @@
    "tier": "主要",
    "media": "Yahoo奇摩新聞",
    "checked": true
+  },
+  {
+   "title": "石門水庫滿庫迎新年 5年來僅2023年底蓄水率低於9成",
+   "link": "https://news.ltn.com.tw/news/life/breakingnews/5688692",
+   "source": "自由時報",
+   "time": "2026-12-31T10:20+08:00",
+   "places": [
+    "石門水庫"
+   ],
+   "tier": "主要",
+   "media": "自由時報",
+   "checked": true
   }
  ],
  "dropped_old": 1,
  "dropped_unlisted": 0,
- "errors": [
-  "Google 新聞「(石門水庫 OR 翡翠水庫 OR 員山子分洪)」：HTTP Error 429: Too Many Requests"
- ]
+ "errors": []
 }
