@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:37+08:00",
+ "updated": "2026-12-31T23:22+08:00",
  "alerts": [],
  "news": [
   {
@@ -13,33 +13,11 @@
    "tier": "主要",
    "media": "Yahoo奇摩新聞",
    "checked": true
-  },
-  {
-   "title": "石門水庫清淤量達標創歷史新高　桃竹三水庫「滿庫跨新年」",
-   "link": "https://www.ettoday.net/news/20261231/3297670.htm",
-   "source": "ETtoday新聞雲",
-   "time": "2026-12-31T12:55+08:00",
-   "places": [
-    "石門水庫"
-   ],
-   "tier": "主要",
-   "media": "ETtoday新聞雲",
-   "checked": true
-  },
-  {
-   "title": "石門水庫滿庫迎新年 5年來僅2023年底蓄水率低於9成",
-   "link": "https://news.ltn.com.tw/news/life/breakingnews/5688692",
-   "source": "自由時報",
-   "time": "2026-12-31T10:20+08:00",
-   "places": [
-    "石門水庫"
-   ],
-   "tier": "主要",
-   "media": "自由時報",
-   "checked": true
   }
  ],
  "dropped_old": 1,
  "dropped_unlisted": 0,
- "errors": []
+ "errors": [
+  "Google 新聞「(石門水庫 OR 翡翠水庫 OR 員山子分洪)」：HTTP Error 429: Too Many Requests"
+ ]
 }
