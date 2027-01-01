@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:53+08:00",
+ "updated": "2027-01-01T10:48+08:00",
  "alerts": [],
  "news": [
   {
@@ -26,21 +26,9 @@
    "tier": "主要",
    "media": "Yahoo奇摩新聞",
    "checked": true
-  },
-  {
-   "title": "石門水庫滿庫迎新年 5年來僅2023年底蓄水率低於9成",
-   "link": "https://news.ltn.com.tw/news/life/breakingnews/5688692",
-   "source": "自由時報",
-   "time": "2026-12-31T10:20+08:00",
-   "places": [
-    "石門水庫"
-   ],
-   "tier": "主要",
-   "media": "自由時報",
-   "checked": true
   }
  ],
- "dropped_old": 1,
+ "dropped_old": 0,
  "dropped_unlisted": 0,
  "errors": []
 }
