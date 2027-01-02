@@ -1,7 +1,20 @@
 {
- "updated": "2027-01-02T08:46+08:00",
+ "updated": "2027-01-02T15:48+08:00",
  "alerts": [],
- "news": [],
+ "news": [
+  {
+   "title": "蓋露台排水漫流害慘樓下 鄰居拗「基隆下雨才潮濕」法院不埋單",
+   "link": "https://news.ltn.com.tw/news/Keelung/breakingnews/5690088",
+   "source": "自由時報",
+   "time": "2027-01-02T10:10+08:00",
+   "places": [
+    "基隆"
+   ],
+   "tier": "主要",
+   "media": "自由時報",
+   "checked": true
+  }
+ ],
  "dropped_old": 0,
  "dropped_unlisted": 0,
  "errors": []
